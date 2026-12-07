@@ -6,8 +6,8 @@
 #
 # The raw files are not redistributed in this repository. Bitcoin-OTC, Bitcoin-Alpha and AS-733 come from
 # SNAP, UCI-Message from KONECT. SBM50 was distributed inside the IBM/EvolveGCN repository (Apache-2.0),
-# which is no longer reachable on GitHub. The byte-identical archive is fetched from this repository's v1.0.0
-# release, falling back to the Software Heritage archive of IBM/EvolveGCN; a local copy can be given with
+# which is no longer reachable on GitHub. The byte-identical archive is fetched from the Software Heritage
+# archive of IBM/EvolveGCN (it is not redistributed by this repository); a local copy can be given with
 #   SBM_ARCHIVE=/path/to/sbm_50t_1000n_adj.csv.tar.gz bash scripts/download_data.sh sbm50
 # Every final file is checked against the SHA-256 of the exact file used for the reported experiments.
 set -euo pipefail
@@ -15,7 +15,6 @@ cd "$(dirname "$0")/.."
 RAW=data/raw
 mkdir -p "$RAW"
 
-SBM_RELEASE_URL=https://github.com/MadeehaKanwal/adaptive-temporal-graph-compression/releases/download/v1.0.0/sbm_50t_1000n_adj.csv.tar.gz
 SBM_SWH_URL=https://archive.softwareheritage.org/api/1/content/sha256:19953ff707b36dbfae1290baf63f071748363373816cad89294af04fe8a91403/raw/
 
 declare -A SHA=(
@@ -59,7 +58,7 @@ do_one() {
     sbm50)
       if [[ ! -f "$RAW/sbm_50t_1000n_adj.csv" ]]; then
         if [[ -n "${SBM_ARCHIVE:-}" ]]; then cp "$SBM_ARCHIVE" "$RAW/sbm_50t_1000n_adj.csv.tar.gz"; fi
-        for url in "$SBM_RELEASE_URL" "$SBM_SWH_URL"; do
+        for url in "$SBM_SWH_URL"; do
           [[ -f "$RAW/sbm_50t_1000n_adj.csv.tar.gz" ]] && break
           fetch "$url" sbm_50t_1000n_adj.csv.tar.gz || echo "SBM50: $url unavailable, trying next source"
         done

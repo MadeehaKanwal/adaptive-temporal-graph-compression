@@ -12,7 +12,7 @@ This repository contains material under two different terms.
    course project "Temporal Graph Learning via Adaptive Snapshot Compression" (CSC 8851, Fall 2026)
    can be inspected and verified. GitHub's Terms of Service allow viewing and forking this public
    repository on GitHub; any other copying, modification or redistribution requires the author's
-   written permission. The same applies to the BGRL checkpoint files published as release assets.
+   written permission.
 
 2. THIRD-PARTY MATERIAL -- APACHE LICENSE 2.0
 
@@ -20,7 +20,7 @@ This repository contains material under two different terms.
    https://github.com/IBM/EvolveGCN, commit 9086906) remain under the Apache License, Version 2.0:
 
      original/*.py, models/egcn_o.py, models/egcn_h.py, models/classifier.py,
-     configs/original_yaml/*.yaml, and the SBM50 data archive published as a release asset.
+     configs/original_yaml/*.yaml.
 
    The full license text is in original/LICENSE. Modifications are stated in each modified file and in
    NOTICE. Nothing in section 1 restricts the rights granted by the Apache License for these files.

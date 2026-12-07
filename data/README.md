@@ -15,15 +15,14 @@ The full hashes are in `scripts/download_data.sh`. All URLs answered on 2026-12-
 
 **SBM50.** The only official source, the IBM/EvolveGCN GitHub repository, was unreachable (HTTP 404) on 2026-12-07.
 `download_data.sh` therefore fetches the **unmodified** archive `sbm_50t_1000n_adj.csv.tar.gz`
-(SHA-256 `19953ff707b36dbfae1290baf63f071748363373816cad89294af04fe8a91403`) from two places:
-1. this repository's v1.0.0 release:
-   https://github.com/MadeehaKanwal/adaptive-temporal-graph-compression/releases/download/v1.0.0/sbm_50t_1000n_adj.csv.tar.gz
-2. as a fallback, Software Heritage, which archived IBM/EvolveGCN (revision 90869062bbc98d56935e3d92e1d9b1b4c25be593):
-   https://archive.softwareheritage.org/api/1/content/sha256:19953ff707b36dbfae1290baf63f071748363373816cad89294af04fe8a91403/raw/
+(SHA-256 `19953ff707b36dbfae1290baf63f071748363373816cad89294af04fe8a91403`) from Software Heritage, which archived
+IBM/EvolveGCN (revision 90869062bbc98d56935e3d92e1d9b1b4c25be593):
+https://archive.softwareheritage.org/api/1/content/sha256:19953ff707b36dbfae1290baf63f071748363373816cad89294af04fe8a91403/raw/
+This repository does not redistribute the file.
 
 The archive was added to EvolveGCN in commit 8ab8469 ("EvolveGCN code release", 2019-11-18), and the upstream README
 directs users to it ("stochastic block model: See the 'data' folder"). It is distributed under the Apache License 2.0 that covers
-that repository; the release ships it with that licence and the NOTICE. No generator script or generation parameters
+that repository. No generator script or generation parameters
 were published upstream beyond what the file name and `original/sbm_dl.py` show (50 snapshots, 1000 nodes).
 A local copy can be used with `SBM_ARCHIVE=/path/to/archive bash scripts/download_data.sh sbm50`.
 

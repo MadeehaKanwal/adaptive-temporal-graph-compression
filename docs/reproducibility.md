@@ -16,12 +16,9 @@ bash scripts/reproduce.sh baseline validation test tables
 bash scripts/reproduce.sh all            # data bgrl similarity q75 widths baseline validation test tables
 ```
 
-**Optional middle route.** Download the BGRL encoders and recompute everything downstream of them:
-```bash
-curl -fLO https://github.com/MadeehaKanwal/adaptive-temporal-graph-compression/releases/download/v1.0.0/bgrl_checkpoints.tar.gz
-BGRL_TARBALL=bgrl_checkpoints.tar.gz bash scripts/use_frozen_artifacts.sh
-bash scripts/reproduce.sh similarity q75 ...
-``` This recomputes every intermediate stage from the reported encoders. It was verified to regenerate `reference/` byte-identically (see the validation report below).
+**No pretrained model is required by either route.** Route B trains BGRL itself. Route A needs no BGRL at all,
+because the similarity scores derived from the reported encoders are shipped in `reference/`. The BGRL encoders of the
+reported runs are not distributed; their provenance and SHA-256 checksums are recorded in `reference/bgrl_checkpoints/`.
 
 **Rebuilding the reported tables and figures** needs no GPU and no training:
 ```bash
@@ -37,8 +34,8 @@ To compare your own reproduction, pass `--runs outputs/q75_runs/results` to the 
 | Stage | Expected agreement | Evidence |
 |---|---|---|
 | Data files | identical (SHA-256) | `scripts/download_data.sh` |
-| Similarity, Q75 θ, groups, widths **from the released BGRL encoders** | byte-identical (computed on CPU) | validation report below |
-| BGRL retrained from scratch | **not** bit-identical (GPU nondeterminism). SBM50 retrain: θ changes in the 6th decimal, groups identical for all six configurations. Other datasets not retrained | validation report |
+| Similarity, Q75 θ, groups, widths **from the reported BGRL encoders** (author's copies, not distributed) | byte-identical (computed on CPU) | validation report below |
+| BGRL retrained from scratch (`reproduce.sh bgrl similarity q75 widths`, all five datasets) | **not** bit-identical (GPU nondeterminism). Input widths identical. θ differs by at most 1e-6 (SBM50), 7e-5 (AS-733), 1e-3 to 2e-3 (UCI, Bitcoin). Grouping identical in **18 of 30** configurations: SBM50 6/6, UCI 5/6, AS-733 4/6 (**mult_b32** and soft_b32 differ by one group), Bitcoin-OTC 3/6, Bitcoin-Alpha 0/6 (101–112 of 110–114 groups shared). **Use route A to train on exactly the reported inputs** | validation report |
 | EvolveGCN training and evaluation | **statistical only.** An identical rerun diverges from epoch 0 because GPU sparse operations are nondeterministic and no deterministic flags are set. Compare means and standard deviations over seeds 1234–1236 | validation report |
 | Tables and figures from result JSONs | identical | validation report |
 
@@ -72,7 +69,7 @@ Every reported number comes from a result JSON or a frozen artifact. The table b
   - For reference, the 92-job overnight queue (B, extra seeds) took 9 h wall-clock on two GPUs.
   - Expect several days of wall-clock time on one GPU for `reproduce.sh validation`.
 - **Fast stages.**
-  - BGRL: 71 s for SBM50 on one L40S (5,000 steps). The other datasets have 89–138 snapshots (8,900–13,800 steps) and were not timed.
+  - BGRL: all five datasets in 9 min 22 s on one L40S (SBM50 alone: 71 s).
   - Similarity + Q75: about 4 min on CPU.
   - Tables and figures: seconds.
 - **CPU-only.** All non-training stages and all tests run on CPU. EvolveGCN training was only run on GPU: `run_experiments.py` uses `cuda:<gpu>`, and the scheduler calls `nvidia-smi`.
@@ -88,15 +85,16 @@ Every check was run on the prepared repository, not on the research workspace.
 | Fresh `git clone` + clean venv from `requirements.txt` (torch 2.6.0+cu124, PyYAML 6.0.2), then `pytest` | clean | **107 passed** |
 | `download_data.sh` (fresh downloads from SNAP / KONECT; SBM50 from a local archive) | clean clone | all SHA-256 match the research files |
 | `q75_compression.py` from frozen similarity inputs | research env | 9/9 outputs byte-identical; built-in assertions "ALL CHECKS PASSED" |
-| Full chain from the released BGRL encoders (diagnostics → pooling → churn → fusion → Q75 → reconstruction diagnostics → edge-overlap diagnostic), CPU | research env | every CSV byte-identical; `.csv.gz` identical after decompression |
+| Full chain from the reported BGRL encoders, author's private copies (diagnostics → pooling → churn → fusion → Q75 → reconstruction diagnostics → edge-overlap diagnostic), CPU | research env | every CSV byte-identical; `.csv.gz` identical after decompression |
 | `run_experiments.py widths` | research env | `feature_widths.json` identical |
 | GPU smoke: 8-epoch `one` + `test` for C (SBM50-O), D (UCI-H), B (AS-733-O), baseline (SBM50-H); D (SBM50-H) in the clean clone | both | all ran; width, parameters, θ, groups and effective compression identical to the full runs |
 | Scheduler path `baseline --gpus 0,1` (2 jobs) | research env | 2/2 finished |
 | Identical rerun of one smoke job | research env | **not identical**: loss differs at epoch 0 (≈2e-7); val MAP 0.1994 vs 0.1983 |
 | SBM50 BGRL retrained from scratch → similarity → Q75 | clean clone | new checkpoint hash; θ differ ≤ 1e-6; SBM50 groups identical (6/6 configurations) |
+| Full from-scratch upstream run on a fresh clone of the published repository: BGRL for all five datasets → similarity → Q75 → widths (13 min 49 s on one L40S + CPU) | research env | completed; built-in checks passed; widths identical; groups identical in 18/30 configurations (see the table above) |
 | `aggregate_results.py` vs the workspace's `all_experiments_master.csv` / `multiseed_shortlist_summary.csv` | both | 234/234 rows identical on all numeric fields (8 later runs added); shortlist identical |
 | Poster figures (6) and similarity-over-time figure | both | pixel-identical |
 | `edge_agreement.py` vs the 2026-12-02 terminal output | research env | identical |
 | `dataset_stats.py` vs the workspace CSV | research env | identical values (Reddit row dropped) |
 
-**Not rerun.** No full-length EvolveGCN experiment (100–1000 epochs) and no full BGRL retraining except SBM50. Every reported metric therefore comes from the existing experiment records, aggregated by the scripts above. **The numbers have not been independently reproduced by retraining.**
+**Not rerun.** No full-length EvolveGCN experiment (100–1000 epochs). Every reported metric therefore comes from the existing experiment records, aggregated by the scripts above. **The numbers have not been independently reproduced by retraining.**

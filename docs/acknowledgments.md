@@ -8,7 +8,7 @@
 | PyTorch, PyTorch Geometric, NumPy, SciPy, pandas, scikit-learn, Matplotlib, PyYAML, pytest | open-source libraries | their own licences | installed dependencies, not redistributed |
 | Bitcoin-OTC, Bitcoin-Alpha, AS-733 | SNAP (Kumar et al. 2016, 2018; Leskovec et al. 2005) | research use | downloaded, not redistributed |
 | UCI-Message | KONECT `opsahl-ucsocial` (Opsahl & Panzarasa 2009) | research use | downloaded, not redistributed |
-| SBM50 | EvolveGCN repository `data/` (commit 8ab8469) | Apache-2.0 (as part of that repository) | redistributed unmodified as release asset v1.0.0, with the licence and NOTICE; also on Software Heritage |
+| SBM50 | EvolveGCN repository `data/` (commit 8ab8469) | Apache-2.0 (as part of that repository) | downloaded from the Software Heritage archive of IBM/EvolveGCN; not redistributed |
 
 AI assistance (Anthropic's Claude, via Claude Code) was used, as permitted by the course, for implementing and debugging the pipeline code, running and verifying experiments, auditing the code against the report, and preparing this repository and its documentation. Research decisions, experimental design and interpretation are the author's.
 

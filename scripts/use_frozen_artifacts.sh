@@ -3,12 +3,11 @@
 # EvolveGCN training/evaluation uses exactly the same similarity scores, Q75 thresholds and groups.
 #
 #   bash scripts/use_frozen_artifacts.sh                  # into outputs/ (or $EGCN_OUT)
-#   BGRL_TARBALL=bgrl_checkpoints.tar.gz bash scripts/use_frozen_artifacts.sh   # also install BGRL encoders
 #
 # Copies reference/<stage>/ -> $OUT/<stage>/ for every stage below and
 # reference/feature_widths.json -> $OUT/q75_runs/feature_widths.json. Existing files are never overwritten.
-# The optional BGRL tarball (GitHub release asset) unpacks to checkpoints/<dataset>/bgrl.pt and is
-# checked against reference/bgrl_checkpoints/SHA256SUMS.
+# No trained model is needed or installed: EvolveGCN trains from these inputs, and BGRL is only needed to
+# recompute them from scratch (scripts/reproduce.sh bgrl similarity q75).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 OUT="${EGCN_OUT:-outputs}"
@@ -22,8 +21,3 @@ done
 mkdir -p "$OUT/q75_runs"
 cp -n reference/feature_widths.json "$OUT/q75_runs/feature_widths.json"
 echo "installed $OUT/q75_runs/feature_widths.json"
-if [[ -n "${BGRL_TARBALL:-}" ]]; then
-  mkdir -p "$OUT"
-  tar -xzf "$BGRL_TARBALL" -C "$OUT" --skip-old-files
-  (cd "$OUT" && sha256sum -c "$OLDPWD/reference/bgrl_checkpoints/SHA256SUMS")
-fi

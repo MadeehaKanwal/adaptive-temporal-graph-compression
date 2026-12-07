@@ -713,7 +713,13 @@ Each validation JSON records `train_seconds` and `peak_gpu_mb`. These runs share
   - Width, parameter count, θ, group count and effective compression all match the full runs.
 - **Determinism:**
   - An identical 8-epoch rerun differs from epoch 0 (loss Δ ≈ 2e-7) and ends at a different validation MAP (0.1994 vs 0.1983).
-  - Retraining the SBM50 BGRL encoder from scratch gives a different checkpoint and θ values that differ in the 6th decimal, but **identical SBM50 groups for all six configurations**. Other datasets were not retrained.
+  - Retraining the SBM50 BGRL encoder from scratch gives a different checkpoint and θ values that differ in the 6th decimal, but **identical SBM50 groups for all six configurations**.
+  - **Full from-scratch upstream run** on a fresh clone of the published repository: BGRL retrained for all five datasets → similarity → Q75 → widths. It took 13 min 49 s and its built-in checks passed. Results:
+    - Input widths identical.
+    - θ differs from the reported values by at most 1e-6 (SBM50), 7e-5 (AS-733) and 1e-3 to 2e-3 (UCI, Bitcoin-OTC, Bitcoin-Alpha).
+    - Grouping identical in **18 of 30** configurations: SBM50 6/6, UCI-Message 5/6, AS-733 4/6, Bitcoin-OTC 3/6, Bitcoin-Alpha 0/6.
+    - AS-733 **mult_b32**, used in Table 1, differs by one group (75 of 76 shared). AS-733 soft_mean is identical.
+  - Exact reproduction of the reported compression inputs therefore requires the shipped frozen artifacts (`reference/`).
 - **Not rerun:** none of the full 100–1000-epoch experiments was rerun.
 
 ---
@@ -733,6 +739,8 @@ Each validation JSON records `train_seconds` and `peak_gpu_mb`. These runs share
 4. **Selection is validation-based.** Configurations and the test arms were chosen after inspecting validation results. The full grid is single-seed (1234); only the shortlist has 3 seeds.
 5. **Three seeds and high variance.** Many differences lie within one standard deviation, especially on AS-733; Table 1 shows standard deviations up to 0.10 in MAP. With three seeds, a paired "3/3 seeds" outcome is weak evidence.
 6. **GPU nondeterminism.** No deterministic flags are set. An identical rerun diverges from epoch 0 (§F), so results reproduce statistically, not bit-for-bit.
+   - The nondeterminism extends to BGRL: retraining from scratch changes θ slightly and the grouping in 12 of 30 configurations (§F).
+   - The reported groups are therefore one realisation of a stochastic encoder. Exact reproduction of the reported inputs needs the frozen artifacts.
 7. **Model capacity is not matched on two datasets.**
    - The compressed C/D input width is larger than the baseline width on Bitcoin-Alpha (67 → 86) and UCI-Message (167 → 192).
    - That gives the compressed models 10.7–28.1% more trainable parameters than the baseline (§D).
@@ -744,8 +752,7 @@ Each validation JSON records `train_seconds` and `peak_gpu_mb`. These runs share
 12. **Compression is modest and uneven.** Whole-sequence reduction is 13–26%. Test-window reduction is 0% for SBM50 mult_b32, so SBM50 test differences reflect training-time compression only.
 13. **The published baselines are not comparable** (Table S3 note).
 14. **The upstream EvolveGCN repository is no longer reachable.** `github.com/IBM/EvolveGCN` returned 404 on 2026-12-07.
-    - SBM50 is redistributed as a release asset of this repository under the upstream Apache-2.0 licence. It is byte-identical (SHA-256 `19953ff7…a91403`) to the file in IBM/EvolveGCN commit 9086906.
-    - Software Heritage holds the same content and that commit, so the file remains independently retrievable.
+    - SBM50 is not redistributed by this repository. Software Heritage holds the byte-identical file (SHA-256 `19953ff7…a91403`) and IBM/EvolveGCN commit 9086906, and `scripts/download_data.sh` fetches it from there.
     - No generator script for SBM50 exists, so its generation parameters cannot be documented beyond "50 snapshots, 1000 nodes" (file name and `sbm_dl.py`).
 
 ---
@@ -777,6 +784,6 @@ The LaTeX source was not available to me. The first rows below are claims you qu
 | EvolveGCN baseline numbers vs the paper | Not a controlled comparison (different selection metric, versions, seeds) | Table S3 note | Present as external reference only. |
 | Encoder details (dims, epochs, augmentation) | Input one-hot node identity; GCN 2 layers, hidden 256 → embedding 128; edge-drop 0.2 / 0.3; no feature masking; 100 epochs; AdamW 5e-4; τ 0.99 → 1; seed 1234 | §A.3 | Use §A.3. |
 | γ (gamma) as a tuned or reported hyperparameter of the final method | No γ in the final pipeline. mult = S_P·J_V^0.5 (fixed). γ ∈ {0.5, 1, 2} belonged only to the superseded churn-aware sweep | §B.0 | Remove γ, or state "exponent 0.5 (fixed)" for mult. Do not report γ-sweep results. |
-| SBM50 "available from the EvolveGCN repository" | Upstream repository unreachable; this repository's v1.0.0 release and Software Heritage provide the byte-identical archive | §G14; `data/README.md` | Cite the EvolveGCN paper as the source; point to this repository's release for access. |
+| SBM50 "available from the EvolveGCN repository" | Upstream repository unreachable; Software Heritage provides the byte-identical archive (fetched by `scripts/download_data.sh`) | §G14; `data/README.md` | Cite the EvolveGCN paper as the source; state that the data are obtained from the Software Heritage archive of the EvolveGCN repository. |
 | Method B results (if missing or approximate) | Validation: Table S4(c). Test: B rows of Table 1 and S5 | §E | Copy from §E. |
-| Code availability statement | Repository: https://github.com/MadeehaKanwal/adaptive-temporal-graph-compression (tag v1.0.0) | this repository | Insert the URL (verified after publication). |
+| Code availability statement | Repository: https://github.com/MadeehaKanwal/adaptive-temporal-graph-compression (public; tag v1.0.0 = code at submission). Trained BGRL encoders and EvolveGCN checkpoints are not distributed | this repository | Insert the URL. Do not claim that trained models or datasets are distributed. |

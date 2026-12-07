@@ -23,9 +23,9 @@ Files adapted from EvolveGCN semantics but rewritten (no upstream code copied ve
   evaluation/link_prediction.py negative sampling following taskers_utils.get_non_existing_edges
   data/dataset_registry.py      _build_original mirrors run_exp.build_dataset (loader dispatch)
 
-SBM50 data (release asset sbm_50t_1000n_adj.csv.tar.gz) is redistributed unmodified from EvolveGCN
-data/sbm_50t_1000n_adj.csv.tar.gz (added in commit 8ab8469, "EvolveGCN code release", 2019-11-18) under the
-Apache License 2.0 that covers that repository; SHA-256
+SBM50 data are NOT redistributed here. scripts/download_data.sh fetches the unmodified EvolveGCN file
+data/sbm_50t_1000n_adj.csv.tar.gz (added in commit 8ab8469, "EvolveGCN code release", 2019-11-18; Apache License 2.0)
+from Software Heritage and verifies its SHA-256
 19953ff707b36dbfae1290baf63f071748363373816cad89294af04fe8a91403. Software Heritage archives the same content
 (swh content sha256 as above; origin https://github.com/IBM/EvolveGCN, revision 90869062bbc98d56935e3d92e1d9b1b4c25be593).
 
