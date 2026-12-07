@@ -1,0 +1,11 @@
+dataset,t,t1,from_split,to_split
+sbm50,33,34,train,val
+sbm50,38,39,val,test
+bitcoinotc,94,95,train,val
+bitcoinotc,108,109,val,test
+bitcoinalpha,94,95,train,val
+bitcoinalpha,107,108,val,test
+uc_irv_mess,61,62,train,val
+uc_irv_mess,70,71,val,test
+autonomous_syst,68,69,train,val
+autonomous_syst,78,79,val,test

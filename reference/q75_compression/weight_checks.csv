@@ -1,0 +1,6 @@
+dataset,supersnapshots_built,empty,orig_w_min,orig_w_max,super_w_min,super_w_max,super_w_non_integer_pct,super_w_all_1,super_w_all_2,vote_checked_bruteforce,prepared_inputs_checked_finite,inputs_with_clamped_degree,max_clamped_nodes
+sbm50,19,0,1.0,1.0,1.0,1.0,0.0,True,False,12,65,0,0
+bitcoinotc,67,8,1.0,2.0,1.0,1.0,0.0,True,False,51,201,0,0
+bitcoinalpha,53,4,1.0,2.0,1.0,1.0,0.0,True,False,43,186,0,0
+uc_irv_mess,33,0,1.0,95.0,1.0,46.5,46.74936825178038,False,False,27,119,0,0
+autonomous_syst,31,0,2.0,2.0,2.0,2.0,0.0,False,True,20,124,0,0

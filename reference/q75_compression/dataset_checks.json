@@ -1,0 +1,97 @@
+{
+ "sbm50": {
+  "orig_weight_min": 1.0,
+  "orig_weight_max": 1.0,
+  "T": 50,
+  "regions": {
+   "train": [
+    0,
+    33
+   ],
+   "val": [
+    34,
+    38
+   ],
+   "test": [
+    39,
+    49
+   ]
+  }
+ },
+ "bitcoinotc": {
+  "orig_weight_min": 1.0,
+  "orig_weight_max": 2.0,
+  "T": 138,
+  "regions": {
+   "train": [
+    0,
+    94
+   ],
+   "val": [
+    95,
+    108
+   ],
+   "test": [
+    109,
+    137
+   ]
+  }
+ },
+ "bitcoinalpha": {
+  "orig_weight_min": 1.0,
+  "orig_weight_max": 2.0,
+  "T": 137,
+  "regions": {
+   "train": [
+    0,
+    94
+   ],
+   "val": [
+    95,
+    107
+   ],
+   "test": [
+    108,
+    136
+   ]
+  }
+ },
+ "uc_irv_mess": {
+  "orig_weight_min": 1.0,
+  "orig_weight_max": 95.0,
+  "T": 89,
+  "regions": {
+   "train": [
+    0,
+    61
+   ],
+   "val": [
+    62,
+    70
+   ],
+   "test": [
+    71,
+    88
+   ]
+  }
+ },
+ "autonomous_syst": {
+  "orig_weight_min": 2.0,
+  "orig_weight_max": 2.0,
+  "T": 100,
+  "regions": {
+   "train": [
+    0,
+    68
+   ],
+   "val": [
+    69,
+    78
+   ],
+   "test": [
+    79,
+    99
+   ]
+  }
+ }
+}

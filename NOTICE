@@ -1,0 +1,35 @@
+Temporal Graph Learning via Adaptive Snapshot Compression
+Copyright 2026 Madeeha Kanwal
+
+This repository includes files copied or adapted from EvolveGCN:
+  A. Pareja, G. Domeniconi, J. Chen, T. Ma, T. Suzumura, H. Kanezashi, T. Kaler, T. B. Schardl,
+  C. E. Leiserson. "EvolveGCN: Evolving Graph Convolutional Networks for Dynamic Graphs", AAAI 2020.
+  Code: https://github.com/IBM/EvolveGCN (commit 9086906; repository unreachable as of 2026-12-07)
+  Licensed under the Apache License, Version 2.0; the full licence text is in original/LICENSE.
+
+Files from EvolveGCN in this repository:
+  original/*.py                 copied; package-relative imports; original/utils.py also uses the tensor's
+                                device in pad_with_last_val and yaml.safe_load
+  models/egcn_o.py              copied; package-relative imports
+  models/egcn_h.py              copied; package-relative imports; TopK handles an all-masked graph and
+                                -inf scores
+  models/classifier.py          copied Classifier class, experiment_type branch removed
+  configs/original_yaml/*.yaml  copied unchanged (byte-identical to the upstream experiments/ folder)
+Each modified Python file carries a header stating that it was modified.
+
+Files adapted from EvolveGCN semantics but rewritten (no upstream code copied verbatim):
+  models/trainer.py             training loop following the upstream trainer.py
+  evaluation/metrics.py         MAP / MRR with the upstream logger definitions, vectorised
+  evaluation/link_prediction.py negative sampling following taskers_utils.get_non_existing_edges
+  data/dataset_registry.py      _build_original mirrors run_exp.build_dataset (loader dispatch)
+
+SBM50 data (release asset sbm_50t_1000n_adj.csv.tar.gz) is redistributed unmodified from EvolveGCN
+data/sbm_50t_1000n_adj.csv.tar.gz (added in commit 8ab8469, "EvolveGCN code release", 2019-11-18) under the
+Apache License 2.0 that covers that repository; SHA-256
+19953ff707b36dbfae1290baf63f071748363373816cad89294af04fe8a91403. Software Heritage archives the same content
+(swh content sha256 as above; origin https://github.com/IBM/EvolveGCN, revision 90869062bbc98d56935e3d92e1d9b1b4c25be593).
+
+All other code (bgrl/, compression/, windowing/, data/, scripts/, run_experiments.py, paths.py, tests/)
+was written for this project and is not licensed (all rights reserved; see LICENSE). bgrl/ implements the method of Thakoor et al., "Large-Scale Representation
+Learning on Graphs via Bootstrapping" (ICLR 2022); it was written for this project from the paper, and no
+third-party code was identified in it (it was not compared line by line with the authors' release).

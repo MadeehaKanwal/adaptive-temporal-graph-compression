@@ -1,0 +1,4 @@
+name: bitcoinalpha
+original_yaml: {egcn_o: parameters_bitcoin_alpha_linkpred_egcn_o.yaml, egcn_h: parameters_bitcoin_alpha_linkpred_egcn_h.yaml}
+overrides:
+  bitcoinalpha_args: {folder: data/raw}

@@ -1,0 +1,4 @@
+dataset,group,edge,present,S1,S2,S3,B,C,D
+autonomous_syst,21-23,0->2,3 of 3,2.0,2.0,2.0,2.0,2.0,2.0
+autonomous_syst,21-23,0->1544,2 of 3,,2.0,2.0,2.0,2.0,1.3333333730697632
+autonomous_syst,21-23,0->591,1 of 3,2.0,,,,2.0,0.6666666865348816

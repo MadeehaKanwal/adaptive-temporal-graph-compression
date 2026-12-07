@@ -1,0 +1,12 @@
+{
+ "test_map": 0.18666510988708657,
+ "test_mrr": 0.012728417258581943,
+ "best_epoch": 60,
+ "stage": "test",
+ "dataset": "sbm50",
+ "variant": "egcn_h",
+ "recon": "none",
+ "sim": "-",
+ "seed": 1234,
+ "feats_per_node": 162
+}

@@ -1,0 +1,23 @@
+# generated outputs (every stage writes under $EGCN_OUT, default outputs/)
+outputs/
+outputs_*/
+# raw datasets are downloaded by scripts/download_data.sh, never committed
+data/raw/
+# model checkpoints (BGRL encoders are a release asset, see README)
+*.pt
+*.pth
+*.tar.gz
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+*.swp

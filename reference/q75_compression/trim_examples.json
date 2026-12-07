@@ -1,0 +1,2416 @@
+{
+ "sbm50|mult_mean": {
+  "global_group": [
+   13,
+   15
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_13": {
+   "window": [
+    8,
+    13
+   ],
+   "target": 14,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "original[13..13]"
+   ]
+  },
+  "sample_20": {
+   "window": [
+    15,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[15..15] (trimmed_to_1)",
+   "history": [
+    "original[15..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_14": {
+   "window": [
+    9,
+    14
+   ],
+   "target": 15,
+   "group_items": "super[13..14] (trimmed_to_2)",
+   "history": [
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..14]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    14,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[14..15] (trimmed_to_2)",
+   "history": [
+    "super[14..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]"
+   ]
+  },
+  "sample_15": {
+   "window": [
+    10,
+    15
+   ],
+   "target": 16,
+   "group_items": "super[13..15] (contained)",
+   "history": [
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..15]"
+   ]
+  }
+ },
+ "sbm50|add_mean": {
+  "global_group": [
+   13,
+   15
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_13": {
+   "window": [
+    8,
+    13
+   ],
+   "target": 14,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "original[13..13]"
+   ]
+  },
+  "sample_20": {
+   "window": [
+    15,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[15..15] (trimmed_to_1)",
+   "history": [
+    "original[15..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_14": {
+   "window": [
+    9,
+    14
+   ],
+   "target": 15,
+   "group_items": "super[13..14] (trimmed_to_2)",
+   "history": [
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..14]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    14,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[14..15] (trimmed_to_2)",
+   "history": [
+    "super[14..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]"
+   ]
+  },
+  "sample_15": {
+   "window": [
+    10,
+    15
+   ],
+   "target": 16,
+   "group_items": "super[13..15] (contained)",
+   "history": [
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..15]"
+   ]
+  }
+ },
+ "sbm50|soft_mean": {
+  "global_group": [
+   13,
+   15
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_13": {
+   "window": [
+    8,
+    13
+   ],
+   "target": 14,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "original[13..13]"
+   ]
+  },
+  "sample_20": {
+   "window": [
+    15,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[15..15] (trimmed_to_1)",
+   "history": [
+    "original[15..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_14": {
+   "window": [
+    9,
+    14
+   ],
+   "target": 15,
+   "group_items": "super[13..14] (trimmed_to_2)",
+   "history": [
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..14]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    14,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[14..15] (trimmed_to_2)",
+   "history": [
+    "super[14..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]"
+   ]
+  },
+  "sample_15": {
+   "window": [
+    10,
+    15
+   ],
+   "target": 16,
+   "group_items": "super[13..15] (contained)",
+   "history": [
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..15]"
+   ]
+  }
+ },
+ "sbm50|mult_b32": {
+  "global_group": [
+   13,
+   15
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_13": {
+   "window": [
+    8,
+    13
+   ],
+   "target": 14,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "original[13..13]"
+   ]
+  },
+  "sample_20": {
+   "window": [
+    15,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[15..15] (trimmed_to_1)",
+   "history": [
+    "original[15..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_14": {
+   "window": [
+    9,
+    14
+   ],
+   "target": 15,
+   "group_items": "super[13..14] (trimmed_to_2)",
+   "history": [
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..14]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    14,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[14..15] (trimmed_to_2)",
+   "history": [
+    "super[14..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]"
+   ]
+  },
+  "sample_15": {
+   "window": [
+    10,
+    15
+   ],
+   "target": 16,
+   "group_items": "super[13..15] (contained)",
+   "history": [
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..15]"
+   ]
+  }
+ },
+ "sbm50|add_b32": {
+  "global_group": [
+   13,
+   15
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_13": {
+   "window": [
+    8,
+    13
+   ],
+   "target": 14,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "original[13..13]"
+   ]
+  },
+  "sample_20": {
+   "window": [
+    15,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[15..15] (trimmed_to_1)",
+   "history": [
+    "original[15..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_14": {
+   "window": [
+    9,
+    14
+   ],
+   "target": 15,
+   "group_items": "super[13..14] (trimmed_to_2)",
+   "history": [
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..14]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    14,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[14..15] (trimmed_to_2)",
+   "history": [
+    "super[14..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]"
+   ]
+  },
+  "sample_15": {
+   "window": [
+    10,
+    15
+   ],
+   "target": 16,
+   "group_items": "super[13..15] (contained)",
+   "history": [
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..15]"
+   ]
+  }
+ },
+ "sbm50|soft_b32": {
+  "global_group": [
+   13,
+   15
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_13": {
+   "window": [
+    8,
+    13
+   ],
+   "target": 14,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "original[13..13]"
+   ]
+  },
+  "sample_20": {
+   "window": [
+    15,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[15..15] (trimmed_to_1)",
+   "history": [
+    "original[15..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_14": {
+   "window": [
+    9,
+    14
+   ],
+   "target": 15,
+   "group_items": "super[13..14] (trimmed_to_2)",
+   "history": [
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..14]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    14,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[14..15] (trimmed_to_2)",
+   "history": [
+    "super[14..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]"
+   ]
+  },
+  "sample_15": {
+   "window": [
+    10,
+    15
+   ],
+   "target": 16,
+   "group_items": "super[13..15] (contained)",
+   "history": [
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]",
+    "super[13..15]"
+   ]
+  }
+ },
+ "bitcoinotc|mult_mean": {
+  "global_group": [
+   11,
+   13
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "original[11..11] (trimmed_to_1)",
+   "history": [
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    13,
+    23
+   ],
+   "target": 24,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[13..13]",
+    "super[14..15]",
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "original[22..22]",
+    "original[23..23]"
+   ]
+  },
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "super[11..12] (trimmed_to_2)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..12]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    12,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[12..13] (trimmed_to_2)",
+   "history": [
+    "super[12..13]",
+    "super[14..15]",
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "original[22..22]"
+   ]
+  },
+  "sample_13": {
+   "window": [
+    3,
+    13
+   ],
+   "target": 14,
+   "group_items": "super[11..13] (contained)",
+   "history": [
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..13]"
+   ]
+  }
+ },
+ "bitcoinotc|add_mean": {
+  "global_group": [
+   11,
+   13
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "original[11..11] (trimmed_to_1)",
+   "history": [
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    13,
+    23
+   ],
+   "target": 24,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[13..13]",
+    "super[14..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "super[22..23]"
+   ]
+  },
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "super[11..12] (trimmed_to_2)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..12]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    12,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[12..13] (trimmed_to_2)",
+   "history": [
+    "super[12..13]",
+    "super[14..15]",
+    "super[16..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "original[22..22]"
+   ]
+  },
+  "sample_13": {
+   "window": [
+    3,
+    13
+   ],
+   "target": 14,
+   "group_items": "super[11..13] (contained)",
+   "history": [
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..13]"
+   ]
+  }
+ },
+ "bitcoinotc|soft_mean": {
+  "global_group": [
+   11,
+   13
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "original[11..11] (trimmed_to_1)",
+   "history": [
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    13,
+    23
+   ],
+   "target": 24,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[13..13]",
+    "super[14..15]",
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "super[22..23]"
+   ]
+  },
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "super[11..12] (trimmed_to_2)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..12]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    12,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[12..13] (trimmed_to_2)",
+   "history": [
+    "super[12..13]",
+    "super[14..15]",
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "original[22..22]"
+   ]
+  },
+  "sample_13": {
+   "window": [
+    3,
+    13
+   ],
+   "target": 14,
+   "group_items": "super[11..13] (contained)",
+   "history": [
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..13]"
+   ]
+  }
+ },
+ "bitcoinotc|mult_b32": {
+  "global_group": [
+   11,
+   13
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "original[11..11] (trimmed_to_1)",
+   "history": [
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    13,
+    23
+   ],
+   "target": 24,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[13..13]",
+    "super[14..15]",
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "super[22..23]"
+   ]
+  },
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "super[11..12] (trimmed_to_2)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..12]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    12,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[12..13] (trimmed_to_2)",
+   "history": [
+    "super[12..13]",
+    "super[14..15]",
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "original[22..22]"
+   ]
+  },
+  "sample_13": {
+   "window": [
+    3,
+    13
+   ],
+   "target": 14,
+   "group_items": "super[11..13] (contained)",
+   "history": [
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..13]"
+   ]
+  }
+ },
+ "bitcoinotc|add_b32": {
+  "global_group": [
+   0,
+   2
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "original[2..2] (trimmed_to_1)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]"
+   ]
+  },
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "super[1..2] (trimmed_to_2)",
+   "history": [
+    "super[1..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[0..2] (contained)",
+   "history": [
+    "super[0..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]"
+   ]
+  }
+ },
+ "bitcoinotc|soft_b32": {
+  "global_group": [
+   11,
+   13
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "original[11..11] (trimmed_to_1)",
+   "history": [
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    13,
+    23
+   ],
+   "target": 24,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[13..13]",
+    "super[14..15]",
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "super[22..23]"
+   ]
+  },
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "super[11..12] (trimmed_to_2)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..12]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    12,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[12..13] (trimmed_to_2)",
+   "history": [
+    "super[12..13]",
+    "super[14..15]",
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "super[19..20]",
+    "original[21..21]",
+    "original[22..22]"
+   ]
+  },
+  "sample_13": {
+   "window": [
+    3,
+    13
+   ],
+   "target": 14,
+   "group_items": "super[11..13] (contained)",
+   "history": [
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..13]"
+   ]
+  }
+ },
+ "bitcoinalpha|mult_mean": {
+  "global_group": [
+   0,
+   2
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "original[2..2] (trimmed_to_1)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]"
+   ]
+  },
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "super[1..2] (trimmed_to_2)",
+   "history": [
+    "super[1..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[0..2] (contained)",
+   "history": [
+    "super[0..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]"
+   ]
+  }
+ },
+ "bitcoinalpha|add_mean": {
+  "global_group": [
+   0,
+   2
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "original[2..2] (trimmed_to_1)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]"
+   ]
+  },
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "super[1..2] (trimmed_to_2)",
+   "history": [
+    "super[1..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[0..2] (contained)",
+   "history": [
+    "super[0..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]"
+   ]
+  }
+ },
+ "bitcoinalpha|soft_mean": {
+  "global_group": [
+   0,
+   2
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "original[2..2] (trimmed_to_1)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]"
+   ]
+  },
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "super[1..2] (trimmed_to_2)",
+   "history": [
+    "super[1..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[0..2] (contained)",
+   "history": [
+    "super[0..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]"
+   ]
+  }
+ },
+ "bitcoinalpha|mult_b32": {
+  "global_group": [
+   0,
+   2
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "original[2..2] (trimmed_to_1)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]",
+    "original[12..12]"
+   ]
+  },
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "super[1..2] (trimmed_to_2)",
+   "history": [
+    "super[1..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[0..2] (contained)",
+   "history": [
+    "super[0..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]"
+   ]
+  }
+ },
+ "bitcoinalpha|add_b32": {
+  "global_group": [
+   1,
+   3
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_13": {
+   "window": [
+    3,
+    13
+   ],
+   "target": 14,
+   "group_items": "original[3..3] (trimmed_to_1)",
+   "history": [
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..12]",
+    "original[13..13]"
+   ]
+  },
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "super[2..3] (trimmed_to_2)",
+   "history": [
+    "super[2..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..12]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[1..3] (contained)",
+   "history": [
+    "original[0..0]",
+    "super[1..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "original[7..7]",
+    "original[8..8]",
+    "original[9..9]",
+    "original[10..10]"
+   ]
+  }
+ },
+ "bitcoinalpha|soft_b32": {
+  "global_group": [
+   0,
+   2
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "original[2..2] (trimmed_to_1)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "super[11..12]"
+   ]
+  },
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "super[1..2] (trimmed_to_2)",
+   "history": [
+    "super[1..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[0..2] (contained)",
+   "history": [
+    "super[0..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "super[5..6]",
+    "super[7..8]",
+    "original[9..9]",
+    "original[10..10]"
+   ]
+  }
+ },
+ "uc_irv_mess|mult_mean": {
+  "global_group": [
+   8,
+   10
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_20": {
+   "window": [
+    10,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[10..10] (trimmed_to_1)",
+   "history": [
+    "original[10..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..17]",
+    "super[18..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    9,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[9..10] (trimmed_to_2)",
+   "history": [
+    "super[9..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..17]",
+    "super[18..19]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[8..10] (contained)",
+   "history": [
+    "original[0..0]",
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "super[6..7]",
+    "super[8..10]"
+   ]
+  }
+ },
+ "uc_irv_mess|add_mean": {
+  "global_group": [
+   15,
+   17
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_15": {
+   "window": [
+    5,
+    15
+   ],
+   "target": 16,
+   "group_items": "original[15..15] (trimmed_to_1)",
+   "history": [
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "super[8..9]",
+    "original[10..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "original[15..15]"
+   ]
+  },
+  "sample_27": {
+   "window": [
+    17,
+    27
+   ],
+   "target": 28,
+   "group_items": "original[17..17] (trimmed_to_1)",
+   "history": [
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]",
+    "original[22..22]",
+    "original[23..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]"
+   ]
+  },
+  "sample_16": {
+   "window": [
+    6,
+    16
+   ],
+   "target": 17,
+   "group_items": "super[15..16] (trimmed_to_2)",
+   "history": [
+    "original[6..6]",
+    "original[7..7]",
+    "super[8..9]",
+    "original[10..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..16]"
+   ]
+  },
+  "sample_26": {
+   "window": [
+    16,
+    26
+   ],
+   "target": 27,
+   "group_items": "super[16..17] (trimmed_to_2)",
+   "history": [
+    "super[16..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]",
+    "original[22..22]",
+    "original[23..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]"
+   ]
+  },
+  "sample_17": {
+   "window": [
+    7,
+    17
+   ],
+   "target": 18,
+   "group_items": "super[15..17] (contained)",
+   "history": [
+    "original[7..7]",
+    "super[8..9]",
+    "original[10..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..17]"
+   ]
+  }
+ },
+ "uc_irv_mess|soft_mean": {
+  "global_group": [
+   8,
+   10
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_20": {
+   "window": [
+    10,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[10..10] (trimmed_to_1)",
+   "history": [
+    "original[10..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..17]",
+    "super[18..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    9,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[9..10] (trimmed_to_2)",
+   "history": [
+    "super[9..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..17]",
+    "super[18..19]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[8..10] (contained)",
+   "history": [
+    "original[0..0]",
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "super[6..7]",
+    "super[8..10]"
+   ]
+  }
+ },
+ "uc_irv_mess|mult_b32": {
+  "global_group": [
+   8,
+   10
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_20": {
+   "window": [
+    10,
+    20
+   ],
+   "target": 21,
+   "group_items": "original[10..10] (trimmed_to_1)",
+   "history": [
+    "original[10..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..17]",
+    "super[18..19]",
+    "original[20..20]"
+   ]
+  },
+  "sample_19": {
+   "window": [
+    9,
+    19
+   ],
+   "target": 20,
+   "group_items": "super[9..10] (trimmed_to_2)",
+   "history": [
+    "super[9..10]",
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..17]",
+    "super[18..19]"
+   ]
+  },
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "super[8..10] (contained)",
+   "history": [
+    "original[0..0]",
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "super[6..7]",
+    "super[8..10]"
+   ]
+  }
+ },
+ "uc_irv_mess|add_b32": {
+  "global_group": [
+   11,
+   13
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "original[11..11] (trimmed_to_1)",
+   "history": [
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "super[8..9]",
+    "original[10..10]",
+    "original[11..11]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    13,
+    23
+   ],
+   "target": 24,
+   "group_items": "original[13..13] (trimmed_to_1)",
+   "history": [
+    "original[13..13]",
+    "original[14..14]",
+    "super[15..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]",
+    "original[22..22]",
+    "original[23..23]"
+   ]
+  },
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "super[11..12] (trimmed_to_2)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "super[8..9]",
+    "original[10..10]",
+    "super[11..12]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    12,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[12..13] (trimmed_to_2)",
+   "history": [
+    "super[12..13]",
+    "original[14..14]",
+    "super[15..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]",
+    "original[22..22]"
+   ]
+  },
+  "sample_13": {
+   "window": [
+    3,
+    13
+   ],
+   "target": 14,
+   "group_items": "super[11..13] (contained)",
+   "history": [
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "original[6..6]",
+    "original[7..7]",
+    "super[8..9]",
+    "original[10..10]",
+    "super[11..13]"
+   ]
+  }
+ },
+ "uc_irv_mess|soft_b32": {
+  "global_group": [
+   10,
+   12
+  ],
+  "split": "train",
+  "num_hist_steps": 10,
+  "sample_10": {
+   "window": [
+    0,
+    10
+   ],
+   "target": 11,
+   "group_items": "original[10..10] (trimmed_to_1)",
+   "history": [
+    "original[0..0]",
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "super[6..7]",
+    "super[8..9]",
+    "original[10..10]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    12,
+    22
+   ],
+   "target": 23,
+   "group_items": "original[12..12] (trimmed_to_1)",
+   "history": [
+    "original[12..12]",
+    "super[13..14]",
+    "super[15..17]",
+    "super[18..19]",
+    "original[20..20]",
+    "original[21..21]",
+    "original[22..22]"
+   ]
+  },
+  "sample_11": {
+   "window": [
+    1,
+    11
+   ],
+   "target": 12,
+   "group_items": "super[10..11] (trimmed_to_2)",
+   "history": [
+    "original[1..1]",
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "super[6..7]",
+    "super[8..9]",
+    "super[10..11]"
+   ]
+  },
+  "sample_21": {
+   "window": [
+    11,
+    21
+   ],
+   "target": 22,
+   "group_items": "super[11..12] (trimmed_to_2)",
+   "history": [
+    "super[11..12]",
+    "super[13..14]",
+    "super[15..17]",
+    "super[18..19]",
+    "original[20..20]",
+    "original[21..21]"
+   ]
+  },
+  "sample_12": {
+   "window": [
+    2,
+    12
+   ],
+   "target": 13,
+   "group_items": "super[10..12] (contained)",
+   "history": [
+    "original[2..2]",
+    "original[3..3]",
+    "original[4..4]",
+    "original[5..5]",
+    "super[6..7]",
+    "super[8..9]",
+    "super[10..12]"
+   ]
+  }
+ },
+ "autonomous_syst|mult_mean": {
+  "global_group": [
+   21,
+   23
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_21": {
+   "window": [
+    16,
+    21
+   ],
+   "target": 22,
+   "group_items": "original[21..21] (trimmed_to_1)",
+   "history": [
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]"
+   ]
+  },
+  "sample_28": {
+   "window": [
+    23,
+    28
+   ],
+   "target": 29,
+   "group_items": "original[23..23] (trimmed_to_1)",
+   "history": [
+    "original[23..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]",
+    "original[28..28]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    17,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[21..22] (trimmed_to_2)",
+   "history": [
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..22]"
+   ]
+  },
+  "sample_27": {
+   "window": [
+    22,
+    27
+   ],
+   "target": 28,
+   "group_items": "super[22..23] (trimmed_to_2)",
+   "history": [
+    "super[22..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    18,
+    23
+   ],
+   "target": 24,
+   "group_items": "super[21..23] (contained)",
+   "history": [
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..23]"
+   ]
+  }
+ },
+ "autonomous_syst|add_mean": {
+  "global_group": [
+   21,
+   23
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_21": {
+   "window": [
+    16,
+    21
+   ],
+   "target": 22,
+   "group_items": "original[21..21] (trimmed_to_1)",
+   "history": [
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]"
+   ]
+  },
+  "sample_28": {
+   "window": [
+    23,
+    28
+   ],
+   "target": 29,
+   "group_items": "original[23..23] (trimmed_to_1)",
+   "history": [
+    "original[23..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]",
+    "original[28..28]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    17,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[21..22] (trimmed_to_2)",
+   "history": [
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..22]"
+   ]
+  },
+  "sample_27": {
+   "window": [
+    22,
+    27
+   ],
+   "target": 28,
+   "group_items": "super[22..23] (trimmed_to_2)",
+   "history": [
+    "super[22..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    18,
+    23
+   ],
+   "target": 24,
+   "group_items": "super[21..23] (contained)",
+   "history": [
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..23]"
+   ]
+  }
+ },
+ "autonomous_syst|soft_mean": {
+  "global_group": [
+   21,
+   23
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_21": {
+   "window": [
+    16,
+    21
+   ],
+   "target": 22,
+   "group_items": "original[21..21] (trimmed_to_1)",
+   "history": [
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]"
+   ]
+  },
+  "sample_28": {
+   "window": [
+    23,
+    28
+   ],
+   "target": 29,
+   "group_items": "original[23..23] (trimmed_to_1)",
+   "history": [
+    "original[23..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]",
+    "original[28..28]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    17,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[21..22] (trimmed_to_2)",
+   "history": [
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..22]"
+   ]
+  },
+  "sample_27": {
+   "window": [
+    22,
+    27
+   ],
+   "target": 28,
+   "group_items": "super[22..23] (trimmed_to_2)",
+   "history": [
+    "super[22..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    18,
+    23
+   ],
+   "target": 24,
+   "group_items": "super[21..23] (contained)",
+   "history": [
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..23]"
+   ]
+  }
+ },
+ "autonomous_syst|mult_b32": {
+  "global_group": [
+   21,
+   23
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_21": {
+   "window": [
+    16,
+    21
+   ],
+   "target": 22,
+   "group_items": "original[21..21] (trimmed_to_1)",
+   "history": [
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]"
+   ]
+  },
+  "sample_28": {
+   "window": [
+    23,
+    28
+   ],
+   "target": 29,
+   "group_items": "original[23..23] (trimmed_to_1)",
+   "history": [
+    "original[23..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]",
+    "original[28..28]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    17,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[21..22] (trimmed_to_2)",
+   "history": [
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..22]"
+   ]
+  },
+  "sample_27": {
+   "window": [
+    22,
+    27
+   ],
+   "target": 28,
+   "group_items": "super[22..23] (trimmed_to_2)",
+   "history": [
+    "super[22..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    18,
+    23
+   ],
+   "target": 24,
+   "group_items": "super[21..23] (contained)",
+   "history": [
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..23]"
+   ]
+  }
+ },
+ "autonomous_syst|add_b32": {
+  "global_group": [
+   21,
+   23
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_21": {
+   "window": [
+    16,
+    21
+   ],
+   "target": 22,
+   "group_items": "original[21..21] (trimmed_to_1)",
+   "history": [
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]"
+   ]
+  },
+  "sample_28": {
+   "window": [
+    23,
+    28
+   ],
+   "target": 29,
+   "group_items": "original[23..23] (trimmed_to_1)",
+   "history": [
+    "original[23..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]",
+    "original[28..28]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    17,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[21..22] (trimmed_to_2)",
+   "history": [
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..22]"
+   ]
+  },
+  "sample_27": {
+   "window": [
+    22,
+    27
+   ],
+   "target": 28,
+   "group_items": "super[22..23] (trimmed_to_2)",
+   "history": [
+    "super[22..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    18,
+    23
+   ],
+   "target": 24,
+   "group_items": "super[21..23] (contained)",
+   "history": [
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..23]"
+   ]
+  }
+ },
+ "autonomous_syst|soft_b32": {
+  "global_group": [
+   21,
+   23
+  ],
+  "split": "train",
+  "num_hist_steps": 5,
+  "sample_21": {
+   "window": [
+    16,
+    21
+   ],
+   "target": 22,
+   "group_items": "original[21..21] (trimmed_to_1)",
+   "history": [
+    "original[16..16]",
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "original[21..21]"
+   ]
+  },
+  "sample_28": {
+   "window": [
+    23,
+    28
+   ],
+   "target": 29,
+   "group_items": "original[23..23] (trimmed_to_1)",
+   "history": [
+    "original[23..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]",
+    "original[28..28]"
+   ]
+  },
+  "sample_22": {
+   "window": [
+    17,
+    22
+   ],
+   "target": 23,
+   "group_items": "super[21..22] (trimmed_to_2)",
+   "history": [
+    "original[17..17]",
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..22]"
+   ]
+  },
+  "sample_27": {
+   "window": [
+    22,
+    27
+   ],
+   "target": 28,
+   "group_items": "super[22..23] (trimmed_to_2)",
+   "history": [
+    "super[22..23]",
+    "original[24..24]",
+    "original[25..25]",
+    "original[26..26]",
+    "original[27..27]"
+   ]
+  },
+  "sample_23": {
+   "window": [
+    18,
+    23
+   ],
+   "target": 24,
+   "group_items": "super[21..23] (contained)",
+   "history": [
+    "original[18..18]",
+    "original[19..19]",
+    "original[20..20]",
+    "super[21..23]"
+   ]
+  }
+ }
+}

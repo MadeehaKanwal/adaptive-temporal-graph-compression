@@ -1,0 +1,2472 @@
+dataset,method,split,group_id,start,end,size,members,distinct_edges,retained_edges,retained_pct,is_empty,w_min,w_max
+sbm50,mult_mean,train,0,0,0,1,0,105358,105358,100.0,False,1.0,1.0
+sbm50,mult_mean,train,1,1,1,1,1,104798,104798,100.0,False,1.0,1.0
+sbm50,mult_mean,train,2,2,2,1,2,104246,104246,100.0,False,1.0,1.0
+sbm50,mult_mean,train,3,3,3,1,3,103836,103836,100.0,False,1.0,1.0
+sbm50,mult_mean,train,4,4,4,1,4,103372,103372,100.0,False,1.0,1.0
+sbm50,mult_mean,train,5,5,5,1,5,102934,102934,100.0,False,1.0,1.0
+sbm50,mult_mean,train,6,6,6,1,6,102482,102482,100.0,False,1.0,1.0
+sbm50,mult_mean,train,7,7,7,1,7,102038,102038,100.0,False,1.0,1.0
+sbm50,mult_mean,train,8,8,8,1,8,101614,101614,100.0,False,1.0,1.0
+sbm50,mult_mean,train,9,9,9,1,9,101254,101254,100.0,False,1.0,1.0
+sbm50,mult_mean,train,10,10,10,1,10,100812,100812,100.0,False,1.0,1.0
+sbm50,mult_mean,train,11,11,11,1,11,100404,100404,100.0,False,1.0,1.0
+sbm50,mult_mean,train,12,12,12,1,12,99994,99994,100.0,False,1.0,1.0
+sbm50,mult_mean,train,13,13,15,3,13 14 15,100626,99228,98.61069703655119,False,1.0,1.0
+sbm50,mult_mean,train,14,16,17,2,16 17,99114,97768,98.64196783501826,False,1.0,1.0
+sbm50,mult_mean,train,15,18,18,1,18,97874,97874,100.0,False,1.0,1.0
+sbm50,mult_mean,train,16,19,19,1,19,97630,97630,100.0,False,1.0,1.0
+sbm50,mult_mean,train,17,20,20,1,20,97354,97354,100.0,False,1.0,1.0
+sbm50,mult_mean,train,18,21,21,1,21,97060,97060,100.0,False,1.0,1.0
+sbm50,mult_mean,train,19,22,22,1,22,96776,96776,100.0,False,1.0,1.0
+sbm50,mult_mean,train,20,23,23,1,23,96552,96552,100.0,False,1.0,1.0
+sbm50,mult_mean,train,21,24,25,2,24 25,96772,95510,98.69590377381887,False,1.0,1.0
+sbm50,mult_mean,train,22,26,26,1,26,95798,95798,100.0,False,1.0,1.0
+sbm50,mult_mean,train,23,27,29,3,27 28 29,96685,95452,98.72472462119254,False,1.0,1.0
+sbm50,mult_mean,train,24,30,30,1,30,95133,95133,100.0,False,1.0,1.0
+sbm50,mult_mean,train,25,31,33,3,31 32 33,96066,94876,98.76126829471406,False,1.0,1.0
+sbm50,mult_mean,val,26,34,36,3,34 35 36,95657,94487,98.77687989378718,False,1.0,1.0
+sbm50,mult_mean,val,27,37,38,2,37 38,94814,93645,98.76705971691945,False,1.0,1.0
+sbm50,mult_mean,test,28,39,39,1,39,94150,94150,100.0,False,1.0,1.0
+sbm50,mult_mean,test,29,40,40,1,40,94095,94095,100.0,False,1.0,1.0
+sbm50,mult_mean,test,30,41,41,1,41,94017,94017,100.0,False,1.0,1.0
+sbm50,mult_mean,test,31,42,42,1,42,93939,93939,100.0,False,1.0,1.0
+sbm50,mult_mean,test,32,43,43,1,43,93857,93857,100.0,False,1.0,1.0
+sbm50,mult_mean,test,33,44,44,1,44,93835,93835,100.0,False,1.0,1.0
+sbm50,mult_mean,test,34,45,45,1,45,93889,93889,100.0,False,1.0,1.0
+sbm50,mult_mean,test,35,46,47,2,46 47,94531,93377,98.77923644095587,False,1.0,1.0
+sbm50,mult_mean,test,36,48,49,2,48 49,94623,93527,98.84171924373567,False,1.0,1.0
+sbm50,add_mean,train,0,0,0,1,0,105358,105358,100.0,False,1.0,1.0
+sbm50,add_mean,train,1,1,1,1,1,104798,104798,100.0,False,1.0,1.0
+sbm50,add_mean,train,2,2,2,1,2,104246,104246,100.0,False,1.0,1.0
+sbm50,add_mean,train,3,3,3,1,3,103836,103836,100.0,False,1.0,1.0
+sbm50,add_mean,train,4,4,4,1,4,103372,103372,100.0,False,1.0,1.0
+sbm50,add_mean,train,5,5,5,1,5,102934,102934,100.0,False,1.0,1.0
+sbm50,add_mean,train,6,6,6,1,6,102482,102482,100.0,False,1.0,1.0
+sbm50,add_mean,train,7,7,7,1,7,102038,102038,100.0,False,1.0,1.0
+sbm50,add_mean,train,8,8,8,1,8,101614,101614,100.0,False,1.0,1.0
+sbm50,add_mean,train,9,9,9,1,9,101254,101254,100.0,False,1.0,1.0
+sbm50,add_mean,train,10,10,10,1,10,100812,100812,100.0,False,1.0,1.0
+sbm50,add_mean,train,11,11,11,1,11,100404,100404,100.0,False,1.0,1.0
+sbm50,add_mean,train,12,12,12,1,12,99994,99994,100.0,False,1.0,1.0
+sbm50,add_mean,train,13,13,15,3,13 14 15,100626,99228,98.61069703655119,False,1.0,1.0
+sbm50,add_mean,train,14,16,17,2,16 17,99114,97768,98.64196783501826,False,1.0,1.0
+sbm50,add_mean,train,15,18,18,1,18,97874,97874,100.0,False,1.0,1.0
+sbm50,add_mean,train,16,19,19,1,19,97630,97630,100.0,False,1.0,1.0
+sbm50,add_mean,train,17,20,20,1,20,97354,97354,100.0,False,1.0,1.0
+sbm50,add_mean,train,18,21,21,1,21,97060,97060,100.0,False,1.0,1.0
+sbm50,add_mean,train,19,22,22,1,22,96776,96776,100.0,False,1.0,1.0
+sbm50,add_mean,train,20,23,23,1,23,96552,96552,100.0,False,1.0,1.0
+sbm50,add_mean,train,21,24,25,2,24 25,96772,95510,98.69590377381887,False,1.0,1.0
+sbm50,add_mean,train,22,26,26,1,26,95798,95798,100.0,False,1.0,1.0
+sbm50,add_mean,train,23,27,29,3,27 28 29,96685,95452,98.72472462119254,False,1.0,1.0
+sbm50,add_mean,train,24,30,30,1,30,95133,95133,100.0,False,1.0,1.0
+sbm50,add_mean,train,25,31,33,3,31 32 33,96066,94876,98.76126829471406,False,1.0,1.0
+sbm50,add_mean,val,26,34,36,3,34 35 36,95657,94487,98.77687989378718,False,1.0,1.0
+sbm50,add_mean,val,27,37,38,2,37 38,94814,93645,98.76705971691945,False,1.0,1.0
+sbm50,add_mean,test,28,39,39,1,39,94150,94150,100.0,False,1.0,1.0
+sbm50,add_mean,test,29,40,40,1,40,94095,94095,100.0,False,1.0,1.0
+sbm50,add_mean,test,30,41,41,1,41,94017,94017,100.0,False,1.0,1.0
+sbm50,add_mean,test,31,42,42,1,42,93939,93939,100.0,False,1.0,1.0
+sbm50,add_mean,test,32,43,43,1,43,93857,93857,100.0,False,1.0,1.0
+sbm50,add_mean,test,33,44,44,1,44,93835,93835,100.0,False,1.0,1.0
+sbm50,add_mean,test,34,45,45,1,45,93889,93889,100.0,False,1.0,1.0
+sbm50,add_mean,test,35,46,47,2,46 47,94531,93377,98.77923644095587,False,1.0,1.0
+sbm50,add_mean,test,36,48,49,2,48 49,94623,93527,98.84171924373567,False,1.0,1.0
+sbm50,soft_mean,train,0,0,0,1,0,105358,105358,100.0,False,1.0,1.0
+sbm50,soft_mean,train,1,1,1,1,1,104798,104798,100.0,False,1.0,1.0
+sbm50,soft_mean,train,2,2,2,1,2,104246,104246,100.0,False,1.0,1.0
+sbm50,soft_mean,train,3,3,3,1,3,103836,103836,100.0,False,1.0,1.0
+sbm50,soft_mean,train,4,4,4,1,4,103372,103372,100.0,False,1.0,1.0
+sbm50,soft_mean,train,5,5,5,1,5,102934,102934,100.0,False,1.0,1.0
+sbm50,soft_mean,train,6,6,6,1,6,102482,102482,100.0,False,1.0,1.0
+sbm50,soft_mean,train,7,7,7,1,7,102038,102038,100.0,False,1.0,1.0
+sbm50,soft_mean,train,8,8,8,1,8,101614,101614,100.0,False,1.0,1.0
+sbm50,soft_mean,train,9,9,9,1,9,101254,101254,100.0,False,1.0,1.0
+sbm50,soft_mean,train,10,10,10,1,10,100812,100812,100.0,False,1.0,1.0
+sbm50,soft_mean,train,11,11,11,1,11,100404,100404,100.0,False,1.0,1.0
+sbm50,soft_mean,train,12,12,12,1,12,99994,99994,100.0,False,1.0,1.0
+sbm50,soft_mean,train,13,13,15,3,13 14 15,100626,99228,98.61069703655119,False,1.0,1.0
+sbm50,soft_mean,train,14,16,17,2,16 17,99114,97768,98.64196783501826,False,1.0,1.0
+sbm50,soft_mean,train,15,18,18,1,18,97874,97874,100.0,False,1.0,1.0
+sbm50,soft_mean,train,16,19,19,1,19,97630,97630,100.0,False,1.0,1.0
+sbm50,soft_mean,train,17,20,20,1,20,97354,97354,100.0,False,1.0,1.0
+sbm50,soft_mean,train,18,21,21,1,21,97060,97060,100.0,False,1.0,1.0
+sbm50,soft_mean,train,19,22,22,1,22,96776,96776,100.0,False,1.0,1.0
+sbm50,soft_mean,train,20,23,23,1,23,96552,96552,100.0,False,1.0,1.0
+sbm50,soft_mean,train,21,24,25,2,24 25,96772,95510,98.69590377381887,False,1.0,1.0
+sbm50,soft_mean,train,22,26,26,1,26,95798,95798,100.0,False,1.0,1.0
+sbm50,soft_mean,train,23,27,29,3,27 28 29,96685,95452,98.72472462119254,False,1.0,1.0
+sbm50,soft_mean,train,24,30,30,1,30,95133,95133,100.0,False,1.0,1.0
+sbm50,soft_mean,train,25,31,33,3,31 32 33,96066,94876,98.76126829471406,False,1.0,1.0
+sbm50,soft_mean,val,26,34,36,3,34 35 36,95657,94487,98.77687989378718,False,1.0,1.0
+sbm50,soft_mean,val,27,37,38,2,37 38,94814,93645,98.76705971691945,False,1.0,1.0
+sbm50,soft_mean,test,28,39,39,1,39,94150,94150,100.0,False,1.0,1.0
+sbm50,soft_mean,test,29,40,40,1,40,94095,94095,100.0,False,1.0,1.0
+sbm50,soft_mean,test,30,41,41,1,41,94017,94017,100.0,False,1.0,1.0
+sbm50,soft_mean,test,31,42,42,1,42,93939,93939,100.0,False,1.0,1.0
+sbm50,soft_mean,test,32,43,43,1,43,93857,93857,100.0,False,1.0,1.0
+sbm50,soft_mean,test,33,44,44,1,44,93835,93835,100.0,False,1.0,1.0
+sbm50,soft_mean,test,34,45,45,1,45,93889,93889,100.0,False,1.0,1.0
+sbm50,soft_mean,test,35,46,47,2,46 47,94531,93377,98.77923644095587,False,1.0,1.0
+sbm50,soft_mean,test,36,48,49,2,48 49,94623,93527,98.84171924373567,False,1.0,1.0
+sbm50,mult_b32,train,0,0,1,2,0 1,105838,104318,98.56384285417336,False,1.0,1.0
+sbm50,mult_b32,train,1,2,3,2,2 3,104722,103360,98.69941368575849,False,1.0,1.0
+sbm50,mult_b32,train,2,4,4,1,4,103372,103372,100.0,False,1.0,1.0
+sbm50,mult_b32,train,3,5,5,1,5,102934,102934,100.0,False,1.0,1.0
+sbm50,mult_b32,train,4,6,6,1,6,102482,102482,100.0,False,1.0,1.0
+sbm50,mult_b32,train,5,7,7,1,7,102038,102038,100.0,False,1.0,1.0
+sbm50,mult_b32,train,6,8,8,1,8,101614,101614,100.0,False,1.0,1.0
+sbm50,mult_b32,train,7,9,9,1,9,101254,101254,100.0,False,1.0,1.0
+sbm50,mult_b32,train,8,10,10,1,10,100812,100812,100.0,False,1.0,1.0
+sbm50,mult_b32,train,9,11,11,1,11,100404,100404,100.0,False,1.0,1.0
+sbm50,mult_b32,train,10,12,12,1,12,99994,99994,100.0,False,1.0,1.0
+sbm50,mult_b32,train,11,13,15,3,13 14 15,100626,99228,98.61069703655119,False,1.0,1.0
+sbm50,mult_b32,train,12,16,17,2,16 17,99114,97768,98.64196783501826,False,1.0,1.0
+sbm50,mult_b32,train,13,18,18,1,18,97874,97874,100.0,False,1.0,1.0
+sbm50,mult_b32,train,14,19,19,1,19,97630,97630,100.0,False,1.0,1.0
+sbm50,mult_b32,train,15,20,20,1,20,97354,97354,100.0,False,1.0,1.0
+sbm50,mult_b32,train,16,21,21,1,21,97060,97060,100.0,False,1.0,1.0
+sbm50,mult_b32,train,17,22,22,1,22,96776,96776,100.0,False,1.0,1.0
+sbm50,mult_b32,train,18,23,23,1,23,96552,96552,100.0,False,1.0,1.0
+sbm50,mult_b32,train,19,24,25,2,24 25,96772,95510,98.69590377381887,False,1.0,1.0
+sbm50,mult_b32,train,20,26,26,1,26,95798,95798,100.0,False,1.0,1.0
+sbm50,mult_b32,train,21,27,29,3,27 28 29,96685,95452,98.72472462119254,False,1.0,1.0
+sbm50,mult_b32,train,22,30,30,1,30,95133,95133,100.0,False,1.0,1.0
+sbm50,mult_b32,train,23,31,32,2,31 32,95520,94337,98.76151591289782,False,1.0,1.0
+sbm50,mult_b32,train,24,33,33,1,33,94706,94706,100.0,False,1.0,1.0
+sbm50,mult_b32,val,25,34,34,1,34,94575,94575,100.0,False,1.0,1.0
+sbm50,mult_b32,val,26,35,35,1,35,94487,94487,100.0,False,1.0,1.0
+sbm50,mult_b32,val,27,36,36,1,36,94343,94343,100.0,False,1.0,1.0
+sbm50,mult_b32,val,28,37,37,1,37,94259,94259,100.0,False,1.0,1.0
+sbm50,mult_b32,val,29,38,38,1,38,94200,94200,100.0,False,1.0,1.0
+sbm50,mult_b32,test,30,39,39,1,39,94150,94150,100.0,False,1.0,1.0
+sbm50,mult_b32,test,31,40,40,1,40,94095,94095,100.0,False,1.0,1.0
+sbm50,mult_b32,test,32,41,41,1,41,94017,94017,100.0,False,1.0,1.0
+sbm50,mult_b32,test,33,42,42,1,42,93939,93939,100.0,False,1.0,1.0
+sbm50,mult_b32,test,34,43,43,1,43,93857,93857,100.0,False,1.0,1.0
+sbm50,mult_b32,test,35,44,44,1,44,93835,93835,100.0,False,1.0,1.0
+sbm50,mult_b32,test,36,45,45,1,45,93889,93889,100.0,False,1.0,1.0
+sbm50,mult_b32,test,37,46,46,1,46,93911,93911,100.0,False,1.0,1.0
+sbm50,mult_b32,test,38,47,47,1,47,93997,93997,100.0,False,1.0,1.0
+sbm50,mult_b32,test,39,48,48,1,48,94033,94033,100.0,False,1.0,1.0
+sbm50,mult_b32,test,40,49,49,1,49,94117,94117,100.0,False,1.0,1.0
+sbm50,add_b32,train,0,0,1,2,0 1,105838,104318,98.56384285417336,False,1.0,1.0
+sbm50,add_b32,train,1,2,3,2,2 3,104722,103360,98.69941368575849,False,1.0,1.0
+sbm50,add_b32,train,2,4,4,1,4,103372,103372,100.0,False,1.0,1.0
+sbm50,add_b32,train,3,5,5,1,5,102934,102934,100.0,False,1.0,1.0
+sbm50,add_b32,train,4,6,6,1,6,102482,102482,100.0,False,1.0,1.0
+sbm50,add_b32,train,5,7,7,1,7,102038,102038,100.0,False,1.0,1.0
+sbm50,add_b32,train,6,8,8,1,8,101614,101614,100.0,False,1.0,1.0
+sbm50,add_b32,train,7,9,9,1,9,101254,101254,100.0,False,1.0,1.0
+sbm50,add_b32,train,8,10,10,1,10,100812,100812,100.0,False,1.0,1.0
+sbm50,add_b32,train,9,11,11,1,11,100404,100404,100.0,False,1.0,1.0
+sbm50,add_b32,train,10,12,12,1,12,99994,99994,100.0,False,1.0,1.0
+sbm50,add_b32,train,11,13,15,3,13 14 15,100626,99228,98.61069703655119,False,1.0,1.0
+sbm50,add_b32,train,12,16,17,2,16 17,99114,97768,98.64196783501826,False,1.0,1.0
+sbm50,add_b32,train,13,18,18,1,18,97874,97874,100.0,False,1.0,1.0
+sbm50,add_b32,train,14,19,19,1,19,97630,97630,100.0,False,1.0,1.0
+sbm50,add_b32,train,15,20,20,1,20,97354,97354,100.0,False,1.0,1.0
+sbm50,add_b32,train,16,21,21,1,21,97060,97060,100.0,False,1.0,1.0
+sbm50,add_b32,train,17,22,22,1,22,96776,96776,100.0,False,1.0,1.0
+sbm50,add_b32,train,18,23,23,1,23,96552,96552,100.0,False,1.0,1.0
+sbm50,add_b32,train,19,24,25,2,24 25,96772,95510,98.69590377381887,False,1.0,1.0
+sbm50,add_b32,train,20,26,26,1,26,95798,95798,100.0,False,1.0,1.0
+sbm50,add_b32,train,21,27,29,3,27 28 29,96685,95452,98.72472462119254,False,1.0,1.0
+sbm50,add_b32,train,22,30,30,1,30,95133,95133,100.0,False,1.0,1.0
+sbm50,add_b32,train,23,31,32,2,31 32,95520,94337,98.76151591289782,False,1.0,1.0
+sbm50,add_b32,train,24,33,33,1,33,94706,94706,100.0,False,1.0,1.0
+sbm50,add_b32,val,25,34,34,1,34,94575,94575,100.0,False,1.0,1.0
+sbm50,add_b32,val,26,35,35,1,35,94487,94487,100.0,False,1.0,1.0
+sbm50,add_b32,val,27,36,36,1,36,94343,94343,100.0,False,1.0,1.0
+sbm50,add_b32,val,28,37,37,1,37,94259,94259,100.0,False,1.0,1.0
+sbm50,add_b32,val,29,38,38,1,38,94200,94200,100.0,False,1.0,1.0
+sbm50,add_b32,test,30,39,39,1,39,94150,94150,100.0,False,1.0,1.0
+sbm50,add_b32,test,31,40,40,1,40,94095,94095,100.0,False,1.0,1.0
+sbm50,add_b32,test,32,41,41,1,41,94017,94017,100.0,False,1.0,1.0
+sbm50,add_b32,test,33,42,42,1,42,93939,93939,100.0,False,1.0,1.0
+sbm50,add_b32,test,34,43,43,1,43,93857,93857,100.0,False,1.0,1.0
+sbm50,add_b32,test,35,44,44,1,44,93835,93835,100.0,False,1.0,1.0
+sbm50,add_b32,test,36,45,45,1,45,93889,93889,100.0,False,1.0,1.0
+sbm50,add_b32,test,37,46,46,1,46,93911,93911,100.0,False,1.0,1.0
+sbm50,add_b32,test,38,47,47,1,47,93997,93997,100.0,False,1.0,1.0
+sbm50,add_b32,test,39,48,48,1,48,94033,94033,100.0,False,1.0,1.0
+sbm50,add_b32,test,40,49,49,1,49,94117,94117,100.0,False,1.0,1.0
+sbm50,soft_b32,train,0,0,1,2,0 1,105838,104318,98.56384285417336,False,1.0,1.0
+sbm50,soft_b32,train,1,2,3,2,2 3,104722,103360,98.69941368575849,False,1.0,1.0
+sbm50,soft_b32,train,2,4,4,1,4,103372,103372,100.0,False,1.0,1.0
+sbm50,soft_b32,train,3,5,5,1,5,102934,102934,100.0,False,1.0,1.0
+sbm50,soft_b32,train,4,6,6,1,6,102482,102482,100.0,False,1.0,1.0
+sbm50,soft_b32,train,5,7,7,1,7,102038,102038,100.0,False,1.0,1.0
+sbm50,soft_b32,train,6,8,8,1,8,101614,101614,100.0,False,1.0,1.0
+sbm50,soft_b32,train,7,9,9,1,9,101254,101254,100.0,False,1.0,1.0
+sbm50,soft_b32,train,8,10,10,1,10,100812,100812,100.0,False,1.0,1.0
+sbm50,soft_b32,train,9,11,11,1,11,100404,100404,100.0,False,1.0,1.0
+sbm50,soft_b32,train,10,12,12,1,12,99994,99994,100.0,False,1.0,1.0
+sbm50,soft_b32,train,11,13,15,3,13 14 15,100626,99228,98.61069703655119,False,1.0,1.0
+sbm50,soft_b32,train,12,16,17,2,16 17,99114,97768,98.64196783501826,False,1.0,1.0
+sbm50,soft_b32,train,13,18,18,1,18,97874,97874,100.0,False,1.0,1.0
+sbm50,soft_b32,train,14,19,19,1,19,97630,97630,100.0,False,1.0,1.0
+sbm50,soft_b32,train,15,20,20,1,20,97354,97354,100.0,False,1.0,1.0
+sbm50,soft_b32,train,16,21,21,1,21,97060,97060,100.0,False,1.0,1.0
+sbm50,soft_b32,train,17,22,22,1,22,96776,96776,100.0,False,1.0,1.0
+sbm50,soft_b32,train,18,23,23,1,23,96552,96552,100.0,False,1.0,1.0
+sbm50,soft_b32,train,19,24,25,2,24 25,96772,95510,98.69590377381887,False,1.0,1.0
+sbm50,soft_b32,train,20,26,26,1,26,95798,95798,100.0,False,1.0,1.0
+sbm50,soft_b32,train,21,27,29,3,27 28 29,96685,95452,98.72472462119254,False,1.0,1.0
+sbm50,soft_b32,train,22,30,30,1,30,95133,95133,100.0,False,1.0,1.0
+sbm50,soft_b32,train,23,31,32,2,31 32,95520,94337,98.76151591289782,False,1.0,1.0
+sbm50,soft_b32,train,24,33,33,1,33,94706,94706,100.0,False,1.0,1.0
+sbm50,soft_b32,val,25,34,34,1,34,94575,94575,100.0,False,1.0,1.0
+sbm50,soft_b32,val,26,35,35,1,35,94487,94487,100.0,False,1.0,1.0
+sbm50,soft_b32,val,27,36,36,1,36,94343,94343,100.0,False,1.0,1.0
+sbm50,soft_b32,val,28,37,37,1,37,94259,94259,100.0,False,1.0,1.0
+sbm50,soft_b32,val,29,38,38,1,38,94200,94200,100.0,False,1.0,1.0
+sbm50,soft_b32,test,30,39,39,1,39,94150,94150,100.0,False,1.0,1.0
+sbm50,soft_b32,test,31,40,40,1,40,94095,94095,100.0,False,1.0,1.0
+sbm50,soft_b32,test,32,41,41,1,41,94017,94017,100.0,False,1.0,1.0
+sbm50,soft_b32,test,33,42,42,1,42,93939,93939,100.0,False,1.0,1.0
+sbm50,soft_b32,test,34,43,43,1,43,93857,93857,100.0,False,1.0,1.0
+sbm50,soft_b32,test,35,44,44,1,44,93835,93835,100.0,False,1.0,1.0
+sbm50,soft_b32,test,36,45,45,1,45,93889,93889,100.0,False,1.0,1.0
+sbm50,soft_b32,test,37,46,46,1,46,93911,93911,100.0,False,1.0,1.0
+sbm50,soft_b32,test,38,47,47,1,47,93997,93997,100.0,False,1.0,1.0
+sbm50,soft_b32,test,39,48,48,1,48,94033,94033,100.0,False,1.0,1.0
+sbm50,soft_b32,test,40,49,49,1,49,94117,94117,100.0,False,1.0,1.0
+bitcoinotc,mult_mean,train,0,0,1,2,0 1,100,2,2.0,False,1.0,1.0
+bitcoinotc,mult_mean,train,1,2,2,1,2,42,42,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,2,3,3,1,3,50,50,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,3,4,4,1,4,58,58,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,4,5,6,2,5 6,162,8,4.938271604938271,False,1.0,1.0
+bitcoinotc,mult_mean,train,5,7,7,1,7,148,148,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,6,8,8,1,8,116,116,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,7,9,9,1,9,112,112,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,8,10,10,1,10,190,190,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,9,11,13,3,11 12 13,2112,54,2.5568181818181817,False,1.0,1.0
+bitcoinotc,mult_mean,train,10,14,15,2,14 15,2854,30,1.051156271899089,False,1.0,1.0
+bitcoinotc,mult_mean,train,11,16,16,1,16,606,606,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,12,17,17,1,17,326,326,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,13,18,18,1,18,262,262,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,14,19,20,2,19 20,510,8,1.5686274509803921,False,1.0,1.0
+bitcoinotc,mult_mean,train,15,21,21,1,21,214,214,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,16,22,22,1,22,174,174,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,17,23,23,1,23,130,130,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,18,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,19,25,25,1,25,166,166,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,20,26,26,1,26,204,204,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,21,27,27,1,27,158,158,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,22,28,28,1,28,228,228,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,23,29,30,2,29 30,472,14,2.9661016949152543,False,1.0,1.0
+bitcoinotc,mult_mean,train,24,31,31,1,31,232,232,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,25,32,34,3,32 33 34,856,22,2.5700934579439254,False,1.0,1.0
+bitcoinotc,mult_mean,train,26,35,35,1,35,372,372,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,27,36,38,3,36 37 38,944,26,2.7542372881355934,False,1.0,1.0
+bitcoinotc,mult_mean,train,28,39,41,3,39 40 41,1170,22,1.8803418803418803,False,1.0,1.0
+bitcoinotc,mult_mean,train,29,42,42,1,42,504,504,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,30,43,45,3,43 44 45,1410,40,2.8368794326241136,False,1.0,1.0
+bitcoinotc,mult_mean,train,31,46,47,2,46 47,1090,30,2.7522935779816513,False,1.0,1.0
+bitcoinotc,mult_mean,train,32,48,48,1,48,818,818,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,33,49,50,2,49 50,1612,24,1.488833746898263,False,1.0,1.0
+bitcoinotc,mult_mean,train,34,51,52,2,51 52,1134,46,4.056437389770723,False,1.0,1.0
+bitcoinotc,mult_mean,train,35,53,53,1,53,600,600,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,36,54,54,1,54,696,696,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,37,55,55,1,55,538,538,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,38,56,56,1,56,568,568,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,39,57,57,1,57,510,510,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,40,58,58,1,58,522,522,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,41,59,59,1,59,492,492,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,42,60,60,1,60,616,616,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,43,61,61,1,61,650,650,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,44,62,62,1,62,1088,1088,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,45,63,63,1,63,1374,1374,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,46,64,64,1,64,810,810,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,47,65,65,1,65,754,754,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,48,66,66,1,66,600,600,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,49,67,68,2,67 68,1092,18,1.6483516483516483,False,1.0,1.0
+bitcoinotc,mult_mean,train,50,69,69,1,69,554,554,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,51,70,70,1,70,776,776,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,52,71,71,1,71,622,622,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,53,72,72,1,72,1998,1998,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,54,73,73,1,73,822,822,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,55,74,74,1,74,420,420,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,56,75,75,1,75,326,326,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,57,76,76,1,76,338,338,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,58,77,77,1,77,420,420,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,59,78,78,1,78,342,342,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,60,79,79,1,79,572,572,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,61,80,80,1,80,704,704,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,62,81,81,1,81,602,602,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,63,82,82,1,82,346,346,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,64,83,83,1,83,304,304,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,65,84,84,1,84,310,310,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,66,85,85,1,85,354,354,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,67,86,86,1,86,362,362,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,68,87,87,1,87,196,196,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,69,88,88,1,88,238,238,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,70,89,91,3,89 90 91,1008,22,2.1825396825396823,False,1.0,1.0
+bitcoinotc,mult_mean,train,71,92,92,1,92,190,190,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,train,72,93,94,2,93 94,462,10,2.1645021645021645,False,1.0,1.0
+bitcoinotc,mult_mean,val,73,95,95,1,95,338,338,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,74,96,96,1,96,176,176,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,75,97,97,1,97,208,208,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,76,98,98,1,98,342,342,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,77,99,99,1,99,266,266,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,78,100,100,1,100,206,206,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,79,101,101,1,101,150,150,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,80,102,102,1,102,156,156,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,81,103,104,2,103 104,322,6,1.8633540372670807,False,1.0,1.0
+bitcoinotc,mult_mean,val,82,105,105,1,105,110,110,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,83,106,106,1,106,150,150,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,84,107,107,1,107,104,104,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,val,85,108,108,1,108,144,144,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,86,109,109,1,109,118,118,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,87,110,110,1,110,100,100,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,88,111,111,1,111,84,84,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,89,112,112,1,112,104,104,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,90,113,114,2,113 114,96,2,2.0833333333333335,False,1.0,1.0
+bitcoinotc,mult_mean,test,91,115,115,1,115,66,66,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,92,116,116,1,116,64,64,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,93,117,117,1,117,56,56,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,94,118,118,1,118,154,154,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,95,119,119,1,119,74,74,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,96,120,120,1,120,68,68,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,97,121,122,2,121 122,60,6,10.0,False,1.0,1.0
+bitcoinotc,mult_mean,test,98,123,123,1,123,54,54,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,99,124,124,1,124,52,52,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,100,125,125,1,125,54,54,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,101,126,126,1,126,58,58,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,102,127,127,1,127,34,34,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,103,128,128,1,128,18,18,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,104,129,129,1,129,10,10,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,105,130,130,1,130,28,28,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,106,131,131,1,131,24,24,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,107,132,132,1,132,10,10,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,108,133,133,1,133,22,22,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,109,134,134,1,134,32,32,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,110,135,135,1,135,34,34,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,111,136,136,1,136,26,26,100.0,False,1.0,2.0
+bitcoinotc,mult_mean,test,112,137,137,1,137,6,6,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,0,0,1,2,0 1,100,2,2.0,False,1.0,1.0
+bitcoinotc,add_mean,train,1,2,2,1,2,42,42,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,2,3,3,1,3,50,50,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,3,4,4,1,4,58,58,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,4,5,6,2,5 6,162,8,4.938271604938271,False,1.0,1.0
+bitcoinotc,add_mean,train,5,7,7,1,7,148,148,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,6,8,8,1,8,116,116,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,7,9,9,1,9,112,112,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,8,10,10,1,10,190,190,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,9,11,13,3,11 12 13,2112,54,2.5568181818181817,False,1.0,1.0
+bitcoinotc,add_mean,train,10,14,15,2,14 15,2854,30,1.051156271899089,False,1.0,1.0
+bitcoinotc,add_mean,train,11,16,17,2,16 17,908,24,2.643171806167401,False,1.0,1.0
+bitcoinotc,add_mean,train,12,18,18,1,18,262,262,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,13,19,20,2,19 20,510,8,1.5686274509803921,False,1.0,1.0
+bitcoinotc,add_mean,train,14,21,21,1,21,214,214,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,15,22,23,2,22 23,292,12,4.109589041095891,False,1.0,1.0
+bitcoinotc,add_mean,train,16,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,17,25,25,1,25,166,166,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,18,26,26,1,26,204,204,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,19,27,27,1,27,158,158,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,20,28,28,1,28,228,228,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,21,29,30,2,29 30,472,14,2.9661016949152543,False,1.0,1.0
+bitcoinotc,add_mean,train,22,31,31,1,31,232,232,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,23,32,34,3,32 33 34,856,22,2.5700934579439254,False,1.0,1.0
+bitcoinotc,add_mean,train,24,35,35,1,35,372,372,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,25,36,38,3,36 37 38,944,26,2.7542372881355934,False,1.0,1.0
+bitcoinotc,add_mean,train,26,39,39,1,39,308,308,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,27,40,40,1,40,432,432,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,28,41,41,1,41,452,452,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,29,42,42,1,42,504,504,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,30,43,45,3,43 44 45,1410,40,2.8368794326241136,False,1.0,1.0
+bitcoinotc,add_mean,train,31,46,47,2,46 47,1090,30,2.7522935779816513,False,1.0,1.0
+bitcoinotc,add_mean,train,32,48,48,1,48,818,818,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,33,49,50,2,49 50,1612,24,1.488833746898263,False,1.0,1.0
+bitcoinotc,add_mean,train,34,51,52,2,51 52,1134,46,4.056437389770723,False,1.0,1.0
+bitcoinotc,add_mean,train,35,53,53,1,53,600,600,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,36,54,54,1,54,696,696,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,37,55,57,3,55 56 57,1568,48,3.061224489795918,False,1.0,1.0
+bitcoinotc,add_mean,train,38,58,58,1,58,522,522,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,39,59,59,1,59,492,492,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,40,60,60,1,60,616,616,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,41,61,61,1,61,650,650,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,42,62,62,1,62,1088,1088,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,43,63,63,1,63,1374,1374,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,44,64,64,1,64,810,810,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,45,65,65,1,65,754,754,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,46,66,66,1,66,600,600,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,47,67,68,2,67 68,1092,18,1.6483516483516483,False,1.0,1.0
+bitcoinotc,add_mean,train,48,69,69,1,69,554,554,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,49,70,70,1,70,776,776,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,50,71,72,2,71 72,2582,38,1.471727343144849,False,1.0,1.0
+bitcoinotc,add_mean,train,51,73,73,1,73,822,822,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,52,74,75,2,74 75,734,12,1.6348773841961852,False,1.0,1.0
+bitcoinotc,add_mean,train,53,76,76,1,76,338,338,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,54,77,77,1,77,420,420,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,55,78,78,1,78,342,342,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,56,79,79,1,79,572,572,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,57,80,80,1,80,704,704,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,58,81,81,1,81,602,602,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,59,82,82,1,82,346,346,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,60,83,83,1,83,304,304,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,61,84,84,1,84,310,310,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,62,85,85,1,85,354,354,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,63,86,86,1,86,362,362,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,64,87,87,1,87,196,196,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,65,88,88,1,88,238,238,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,66,89,89,1,89,264,264,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,67,90,90,1,90,432,432,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,68,91,91,1,91,334,334,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,69,92,92,1,92,190,190,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,70,93,93,1,93,234,234,100.0,False,1.0,2.0
+bitcoinotc,add_mean,train,71,94,94,1,94,238,238,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,72,95,95,1,95,338,338,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,73,96,96,1,96,176,176,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,74,97,97,1,97,208,208,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,75,98,98,1,98,342,342,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,76,99,99,1,99,266,266,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,77,100,100,1,100,206,206,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,78,101,102,2,101 102,298,8,2.684563758389262,False,1.0,1.0
+bitcoinotc,add_mean,val,79,103,103,1,103,176,176,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,80,104,104,1,104,152,152,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,81,105,105,1,105,110,110,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,82,106,106,1,106,150,150,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,83,107,107,1,107,104,104,100.0,False,1.0,2.0
+bitcoinotc,add_mean,val,84,108,108,1,108,144,144,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,85,109,109,1,109,118,118,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,86,110,110,1,110,100,100,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,87,111,111,1,111,84,84,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,88,112,112,1,112,104,104,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,89,113,113,1,113,46,46,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,90,114,114,1,114,52,52,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,91,115,115,1,115,66,66,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,92,116,116,1,116,64,64,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,93,117,117,1,117,56,56,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,94,118,119,2,118 119,224,4,1.7857142857142858,False,1.0,1.0
+bitcoinotc,add_mean,test,95,120,120,1,120,68,68,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,96,121,122,2,121 122,60,6,10.0,False,1.0,1.0
+bitcoinotc,add_mean,test,97,123,123,1,123,54,54,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,98,124,124,1,124,52,52,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,99,125,125,1,125,54,54,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,100,126,126,1,126,58,58,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,101,127,127,1,127,34,34,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,102,128,130,3,128 129 130,56,0,0.0,True,,
+bitcoinotc,add_mean,test,103,131,131,1,131,24,24,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,104,132,132,1,132,10,10,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,105,133,133,1,133,22,22,100.0,False,1.0,2.0
+bitcoinotc,add_mean,test,106,134,136,3,134 135 136,88,4,4.545454545454546,False,1.0,1.0
+bitcoinotc,add_mean,test,107,137,137,1,137,6,6,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,0,0,1,2,0 1,100,2,2.0,False,1.0,1.0
+bitcoinotc,soft_mean,train,1,2,2,1,2,42,42,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,2,3,3,1,3,50,50,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,3,4,4,1,4,58,58,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,4,5,6,2,5 6,162,8,4.938271604938271,False,1.0,1.0
+bitcoinotc,soft_mean,train,5,7,7,1,7,148,148,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,6,8,8,1,8,116,116,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,7,9,9,1,9,112,112,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,8,10,10,1,10,190,190,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,9,11,13,3,11 12 13,2112,54,2.5568181818181817,False,1.0,1.0
+bitcoinotc,soft_mean,train,10,14,15,2,14 15,2854,30,1.051156271899089,False,1.0,1.0
+bitcoinotc,soft_mean,train,11,16,16,1,16,606,606,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,12,17,17,1,17,326,326,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,13,18,18,1,18,262,262,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,14,19,20,2,19 20,510,8,1.5686274509803921,False,1.0,1.0
+bitcoinotc,soft_mean,train,15,21,21,1,21,214,214,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,16,22,23,2,22 23,292,12,4.109589041095891,False,1.0,1.0
+bitcoinotc,soft_mean,train,17,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,18,25,25,1,25,166,166,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,19,26,26,1,26,204,204,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,20,27,27,1,27,158,158,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,21,28,28,1,28,228,228,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,22,29,30,2,29 30,472,14,2.9661016949152543,False,1.0,1.0
+bitcoinotc,soft_mean,train,23,31,31,1,31,232,232,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,24,32,34,3,32 33 34,856,22,2.5700934579439254,False,1.0,1.0
+bitcoinotc,soft_mean,train,25,35,35,1,35,372,372,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,26,36,38,3,36 37 38,944,26,2.7542372881355934,False,1.0,1.0
+bitcoinotc,soft_mean,train,27,39,40,2,39 40,730,10,1.36986301369863,False,1.0,1.0
+bitcoinotc,soft_mean,train,28,41,41,1,41,452,452,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,29,42,42,1,42,504,504,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,30,43,45,3,43 44 45,1410,40,2.8368794326241136,False,1.0,1.0
+bitcoinotc,soft_mean,train,31,46,47,2,46 47,1090,30,2.7522935779816513,False,1.0,1.0
+bitcoinotc,soft_mean,train,32,48,48,1,48,818,818,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,33,49,50,2,49 50,1612,24,1.488833746898263,False,1.0,1.0
+bitcoinotc,soft_mean,train,34,51,52,2,51 52,1134,46,4.056437389770723,False,1.0,1.0
+bitcoinotc,soft_mean,train,35,53,53,1,53,600,600,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,36,54,54,1,54,696,696,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,37,55,55,1,55,538,538,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,38,56,57,2,56 57,1058,20,1.890359168241966,False,1.0,1.0
+bitcoinotc,soft_mean,train,39,58,58,1,58,522,522,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,40,59,59,1,59,492,492,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,41,60,60,1,60,616,616,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,42,61,61,1,61,650,650,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,43,62,62,1,62,1088,1088,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,44,63,63,1,63,1374,1374,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,45,64,64,1,64,810,810,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,46,65,65,1,65,754,754,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,47,66,66,1,66,600,600,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,48,67,68,2,67 68,1092,18,1.6483516483516483,False,1.0,1.0
+bitcoinotc,soft_mean,train,49,69,69,1,69,554,554,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,50,70,70,1,70,776,776,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,51,71,71,1,71,622,622,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,52,72,72,1,72,1998,1998,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,53,73,73,1,73,822,822,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,54,74,74,1,74,420,420,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,55,75,75,1,75,326,326,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,56,76,76,1,76,338,338,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,57,77,77,1,77,420,420,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,58,78,78,1,78,342,342,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,59,79,79,1,79,572,572,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,60,80,80,1,80,704,704,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,61,81,81,1,81,602,602,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,62,82,82,1,82,346,346,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,63,83,83,1,83,304,304,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,64,84,84,1,84,310,310,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,65,85,85,1,85,354,354,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,66,86,86,1,86,362,362,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,67,87,87,1,87,196,196,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,68,88,88,1,88,238,238,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,69,89,90,2,89 90,686,10,1.4577259475218658,False,1.0,1.0
+bitcoinotc,soft_mean,train,70,91,91,1,91,334,334,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,71,92,92,1,92,190,190,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,train,72,93,94,2,93 94,462,10,2.1645021645021645,False,1.0,1.0
+bitcoinotc,soft_mean,val,73,95,95,1,95,338,338,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,74,96,96,1,96,176,176,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,75,97,97,1,97,208,208,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,76,98,98,1,98,342,342,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,77,99,99,1,99,266,266,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,78,100,100,1,100,206,206,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,79,101,102,2,101 102,298,8,2.684563758389262,False,1.0,1.0
+bitcoinotc,soft_mean,val,80,103,103,1,103,176,176,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,81,104,104,1,104,152,152,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,82,105,105,1,105,110,110,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,83,106,106,1,106,150,150,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,84,107,107,1,107,104,104,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,val,85,108,108,1,108,144,144,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,86,109,109,1,109,118,118,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,87,110,110,1,110,100,100,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,88,111,111,1,111,84,84,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,89,112,112,1,112,104,104,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,90,113,113,1,113,46,46,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,91,114,114,1,114,52,52,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,92,115,115,1,115,66,66,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,93,116,116,1,116,64,64,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,94,117,117,1,117,56,56,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,95,118,118,1,118,154,154,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,96,119,119,1,119,74,74,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,97,120,120,1,120,68,68,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,98,121,122,2,121 122,60,6,10.0,False,1.0,1.0
+bitcoinotc,soft_mean,test,99,123,123,1,123,54,54,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,100,124,124,1,124,52,52,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,101,125,125,1,125,54,54,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,102,126,126,1,126,58,58,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,103,127,127,1,127,34,34,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,104,128,129,2,128 129,28,0,0.0,True,,
+bitcoinotc,soft_mean,test,105,130,130,1,130,28,28,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,106,131,131,1,131,24,24,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,107,132,132,1,132,10,10,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,108,133,133,1,133,22,22,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,109,134,134,1,134,32,32,100.0,False,1.0,2.0
+bitcoinotc,soft_mean,test,110,135,136,2,135 136,56,4,7.142857142857143,False,1.0,1.0
+bitcoinotc,soft_mean,test,111,137,137,1,137,6,6,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,0,0,1,2,0 1,100,2,2.0,False,1.0,1.0
+bitcoinotc,mult_b32,train,1,2,2,1,2,42,42,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,2,3,3,1,3,50,50,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,3,4,4,1,4,58,58,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,4,5,6,2,5 6,162,8,4.938271604938271,False,1.0,1.0
+bitcoinotc,mult_b32,train,5,7,7,1,7,148,148,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,6,8,8,1,8,116,116,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,7,9,9,1,9,112,112,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,8,10,10,1,10,190,190,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,9,11,13,3,11 12 13,2112,54,2.5568181818181817,False,1.0,1.0
+bitcoinotc,mult_b32,train,10,14,15,2,14 15,2854,30,1.051156271899089,False,1.0,1.0
+bitcoinotc,mult_b32,train,11,16,16,1,16,606,606,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,12,17,17,1,17,326,326,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,13,18,18,1,18,262,262,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,14,19,20,2,19 20,510,8,1.5686274509803921,False,1.0,1.0
+bitcoinotc,mult_b32,train,15,21,21,1,21,214,214,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,16,22,23,2,22 23,292,12,4.109589041095891,False,1.0,1.0
+bitcoinotc,mult_b32,train,17,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,18,25,25,1,25,166,166,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,19,26,26,1,26,204,204,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,20,27,27,1,27,158,158,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,21,28,28,1,28,228,228,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,22,29,30,2,29 30,472,14,2.9661016949152543,False,1.0,1.0
+bitcoinotc,mult_b32,train,23,31,31,1,31,232,232,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,24,32,34,3,32 33 34,856,22,2.5700934579439254,False,1.0,1.0
+bitcoinotc,mult_b32,train,25,35,35,1,35,372,372,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,26,36,38,3,36 37 38,944,26,2.7542372881355934,False,1.0,1.0
+bitcoinotc,mult_b32,train,27,39,39,1,39,308,308,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,28,40,41,2,40 41,876,8,0.91324200913242,False,1.0,1.0
+bitcoinotc,mult_b32,train,29,42,42,1,42,504,504,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,30,43,45,3,43 44 45,1410,40,2.8368794326241136,False,1.0,1.0
+bitcoinotc,mult_b32,train,31,46,47,2,46 47,1090,30,2.7522935779816513,False,1.0,1.0
+bitcoinotc,mult_b32,train,32,48,48,1,48,818,818,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,33,49,50,2,49 50,1612,24,1.488833746898263,False,1.0,1.0
+bitcoinotc,mult_b32,train,34,51,52,2,51 52,1134,46,4.056437389770723,False,1.0,1.0
+bitcoinotc,mult_b32,train,35,53,53,1,53,600,600,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,36,54,54,1,54,696,696,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,37,55,55,1,55,538,538,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,38,56,56,1,56,568,568,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,39,57,57,1,57,510,510,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,40,58,58,1,58,522,522,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,41,59,59,1,59,492,492,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,42,60,60,1,60,616,616,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,43,61,61,1,61,650,650,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,44,62,62,1,62,1088,1088,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,45,63,63,1,63,1374,1374,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,46,64,64,1,64,810,810,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,47,65,65,1,65,754,754,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,48,66,66,1,66,600,600,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,49,67,68,2,67 68,1092,18,1.6483516483516483,False,1.0,1.0
+bitcoinotc,mult_b32,train,50,69,69,1,69,554,554,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,51,70,70,1,70,776,776,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,52,71,71,1,71,622,622,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,53,72,72,1,72,1998,1998,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,54,73,73,1,73,822,822,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,55,74,74,1,74,420,420,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,56,75,75,1,75,326,326,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,57,76,76,1,76,338,338,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,58,77,77,1,77,420,420,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,59,78,78,1,78,342,342,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,60,79,79,1,79,572,572,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,61,80,80,1,80,704,704,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,62,81,81,1,81,602,602,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,63,82,82,1,82,346,346,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,64,83,83,1,83,304,304,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,65,84,84,1,84,310,310,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,66,85,85,1,85,354,354,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,67,86,86,1,86,362,362,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,68,87,87,1,87,196,196,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,69,88,88,1,88,238,238,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,70,89,89,1,89,264,264,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,71,90,91,2,90 91,758,8,1.0554089709762533,False,1.0,1.0
+bitcoinotc,mult_b32,train,72,92,92,1,92,190,190,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,train,73,93,94,2,93 94,462,10,2.1645021645021645,False,1.0,1.0
+bitcoinotc,mult_b32,val,74,95,95,1,95,338,338,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,75,96,96,1,96,176,176,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,76,97,97,1,97,208,208,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,77,98,98,1,98,342,342,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,78,99,99,1,99,266,266,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,79,100,100,1,100,206,206,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,80,101,102,2,101 102,298,8,2.684563758389262,False,1.0,1.0
+bitcoinotc,mult_b32,val,81,103,103,1,103,176,176,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,82,104,104,1,104,152,152,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,83,105,105,1,105,110,110,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,84,106,106,1,106,150,150,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,85,107,107,1,107,104,104,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,val,86,108,108,1,108,144,144,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,87,109,109,1,109,118,118,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,88,110,110,1,110,100,100,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,89,111,111,1,111,84,84,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,90,112,112,1,112,104,104,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,91,113,114,2,113 114,96,2,2.0833333333333335,False,1.0,1.0
+bitcoinotc,mult_b32,test,92,115,115,1,115,66,66,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,93,116,116,1,116,64,64,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,94,117,117,1,117,56,56,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,95,118,118,1,118,154,154,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,96,119,119,1,119,74,74,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,97,120,120,1,120,68,68,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,98,121,122,2,121 122,60,6,10.0,False,1.0,1.0
+bitcoinotc,mult_b32,test,99,123,123,1,123,54,54,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,100,124,124,1,124,52,52,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,101,125,125,1,125,54,54,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,102,126,126,1,126,58,58,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,103,127,127,1,127,34,34,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,104,128,129,2,128 129,28,0,0.0,True,,
+bitcoinotc,mult_b32,test,105,130,130,1,130,28,28,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,106,131,131,1,131,24,24,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,107,132,132,1,132,10,10,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,108,133,134,2,133 134,54,0,0.0,True,,
+bitcoinotc,mult_b32,test,109,135,135,1,135,34,34,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,110,136,136,1,136,26,26,100.0,False,1.0,2.0
+bitcoinotc,mult_b32,test,111,137,137,1,137,6,6,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,0,0,2,3,0 1 2,138,6,4.3478260869565215,False,1.0,1.0
+bitcoinotc,add_b32,train,1,3,3,1,3,50,50,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,2,4,4,1,4,58,58,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,3,5,5,1,5,46,46,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,4,6,6,1,6,124,124,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,5,7,7,1,7,148,148,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,6,8,8,1,8,116,116,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,7,9,9,1,9,112,112,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,8,10,10,1,10,190,190,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,9,11,11,1,11,318,318,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,10,12,12,1,12,784,784,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,11,13,15,3,13 14 15,3868,80,2.0682523267838677,False,1.0,1.0
+bitcoinotc,add_b32,train,12,16,16,1,16,606,606,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,13,17,17,1,17,326,326,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,14,18,18,1,18,262,262,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,15,19,20,2,19 20,510,8,1.5686274509803921,False,1.0,1.0
+bitcoinotc,add_b32,train,16,21,21,1,21,214,214,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,17,22,23,2,22 23,292,12,4.109589041095891,False,1.0,1.0
+bitcoinotc,add_b32,train,18,24,26,3,24 25 26,492,22,4.471544715447155,False,1.0,1.0
+bitcoinotc,add_b32,train,19,27,27,1,27,158,158,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,20,28,28,1,28,228,228,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,21,29,30,2,29 30,472,14,2.9661016949152543,False,1.0,1.0
+bitcoinotc,add_b32,train,22,31,31,1,31,232,232,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,23,32,32,1,32,268,268,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,24,33,34,2,33 34,606,4,0.6600660066006601,False,1.0,1.0
+bitcoinotc,add_b32,train,25,35,35,1,35,372,372,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,26,36,38,3,36 37 38,944,26,2.7542372881355934,False,1.0,1.0
+bitcoinotc,add_b32,train,27,39,39,1,39,308,308,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,28,40,40,1,40,432,432,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,29,41,41,1,41,452,452,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,30,42,42,1,42,504,504,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,31,43,45,3,43 44 45,1410,40,2.8368794326241136,False,1.0,1.0
+bitcoinotc,add_b32,train,32,46,47,2,46 47,1090,30,2.7522935779816513,False,1.0,1.0
+bitcoinotc,add_b32,train,33,48,48,1,48,818,818,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,34,49,50,2,49 50,1612,24,1.488833746898263,False,1.0,1.0
+bitcoinotc,add_b32,train,35,51,53,3,51 52 53,1700,80,4.705882352941177,False,1.0,1.0
+bitcoinotc,add_b32,train,36,54,54,1,54,696,696,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,37,55,57,3,55 56 57,1568,48,3.061224489795918,False,1.0,1.0
+bitcoinotc,add_b32,train,38,58,58,1,58,522,522,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,39,59,59,1,59,492,492,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,40,60,60,1,60,616,616,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,41,61,61,1,61,650,650,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,42,62,62,1,62,1088,1088,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,43,63,63,1,63,1374,1374,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,44,64,64,1,64,810,810,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,45,65,65,1,65,754,754,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,46,66,68,3,66 67 68,1666,44,2.6410564225690276,False,1.0,1.0
+bitcoinotc,add_b32,train,47,69,69,1,69,554,554,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,48,70,70,1,70,776,776,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,49,71,71,1,71,622,622,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,50,72,72,1,72,1998,1998,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,51,73,73,1,73,822,822,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,52,74,74,1,74,420,420,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,53,75,75,1,75,326,326,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,54,76,76,1,76,338,338,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,55,77,77,1,77,420,420,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,56,78,78,1,78,342,342,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,57,79,79,1,79,572,572,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,58,80,80,1,80,704,704,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,59,81,81,1,81,602,602,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,60,82,82,1,82,346,346,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,61,83,83,1,83,304,304,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,62,84,84,1,84,310,310,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,63,85,85,1,85,354,354,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,64,86,86,1,86,362,362,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,65,87,89,3,87 88 89,682,16,2.346041055718475,False,1.0,1.0
+bitcoinotc,add_b32,train,66,90,90,1,90,432,432,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,67,91,91,1,91,334,334,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,68,92,92,1,92,190,190,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,69,93,93,1,93,234,234,100.0,False,1.0,2.0
+bitcoinotc,add_b32,train,70,94,94,1,94,238,238,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,71,95,95,1,95,338,338,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,72,96,96,1,96,176,176,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,73,97,97,1,97,208,208,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,74,98,98,1,98,342,342,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,75,99,99,1,99,266,266,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,76,100,100,1,100,206,206,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,77,101,102,2,101 102,298,8,2.684563758389262,False,1.0,1.0
+bitcoinotc,add_b32,val,78,103,103,1,103,176,176,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,79,104,104,1,104,152,152,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,80,105,105,1,105,110,110,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,81,106,106,1,106,150,150,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,82,107,107,1,107,104,104,100.0,False,1.0,2.0
+bitcoinotc,add_b32,val,83,108,108,1,108,144,144,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,84,109,109,1,109,118,118,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,85,110,110,1,110,100,100,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,86,111,111,1,111,84,84,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,87,112,112,1,112,104,104,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,88,113,113,1,113,46,46,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,89,114,114,1,114,52,52,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,90,115,115,1,115,66,66,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,91,116,117,2,116 117,116,4,3.4482758620689653,False,1.0,1.0
+bitcoinotc,add_b32,test,92,118,118,1,118,154,154,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,93,119,120,2,119 120,140,2,1.4285714285714286,False,1.0,1.0
+bitcoinotc,add_b32,test,94,121,123,3,121 122 123,114,6,5.2631578947368425,False,1.0,1.0
+bitcoinotc,add_b32,test,95,124,124,1,124,52,52,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,96,125,125,1,125,54,54,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,97,126,127,2,126 127,92,0,0.0,True,,
+bitcoinotc,add_b32,test,98,128,130,3,128 129 130,56,0,0.0,True,,
+bitcoinotc,add_b32,test,99,131,131,1,131,24,24,100.0,False,1.0,2.0
+bitcoinotc,add_b32,test,100,132,133,2,132 133,32,0,0.0,True,,
+bitcoinotc,add_b32,test,101,134,136,3,134 135 136,88,4,4.545454545454546,False,1.0,1.0
+bitcoinotc,add_b32,test,102,137,137,1,137,6,6,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,0,0,1,2,0 1,100,2,2.0,False,1.0,1.0
+bitcoinotc,soft_b32,train,1,2,2,1,2,42,42,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,2,3,3,1,3,50,50,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,3,4,4,1,4,58,58,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,4,5,5,1,5,46,46,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,5,6,6,1,6,124,124,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,6,7,7,1,7,148,148,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,7,8,8,1,8,116,116,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,8,9,9,1,9,112,112,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,9,10,10,1,10,190,190,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,10,11,13,3,11 12 13,2112,54,2.5568181818181817,False,1.0,1.0
+bitcoinotc,soft_b32,train,11,14,15,2,14 15,2854,30,1.051156271899089,False,1.0,1.0
+bitcoinotc,soft_b32,train,12,16,16,1,16,606,606,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,13,17,17,1,17,326,326,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,14,18,18,1,18,262,262,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,15,19,20,2,19 20,510,8,1.5686274509803921,False,1.0,1.0
+bitcoinotc,soft_b32,train,16,21,21,1,21,214,214,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,17,22,23,2,22 23,292,12,4.109589041095891,False,1.0,1.0
+bitcoinotc,soft_b32,train,18,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,19,25,26,2,25 26,358,12,3.35195530726257,False,1.0,1.0
+bitcoinotc,soft_b32,train,20,27,27,1,27,158,158,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,21,28,28,1,28,228,228,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,22,29,30,2,29 30,472,14,2.9661016949152543,False,1.0,1.0
+bitcoinotc,soft_b32,train,23,31,31,1,31,232,232,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,24,32,34,3,32 33 34,856,22,2.5700934579439254,False,1.0,1.0
+bitcoinotc,soft_b32,train,25,35,35,1,35,372,372,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,26,36,38,3,36 37 38,944,26,2.7542372881355934,False,1.0,1.0
+bitcoinotc,soft_b32,train,27,39,39,1,39,308,308,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,28,40,40,1,40,432,432,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,29,41,41,1,41,452,452,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,30,42,42,1,42,504,504,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,31,43,45,3,43 44 45,1410,40,2.8368794326241136,False,1.0,1.0
+bitcoinotc,soft_b32,train,32,46,47,2,46 47,1090,30,2.7522935779816513,False,1.0,1.0
+bitcoinotc,soft_b32,train,33,48,48,1,48,818,818,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,34,49,50,2,49 50,1612,24,1.488833746898263,False,1.0,1.0
+bitcoinotc,soft_b32,train,35,51,52,2,51 52,1134,46,4.056437389770723,False,1.0,1.0
+bitcoinotc,soft_b32,train,36,53,53,1,53,600,600,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,37,54,54,1,54,696,696,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,38,55,55,1,55,538,538,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,39,56,56,1,56,568,568,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,40,57,57,1,57,510,510,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,41,58,58,1,58,522,522,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,42,59,59,1,59,492,492,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,43,60,60,1,60,616,616,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,44,61,61,1,61,650,650,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,45,62,62,1,62,1088,1088,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,46,63,63,1,63,1374,1374,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,47,64,64,1,64,810,810,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,48,65,65,1,65,754,754,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,49,66,68,3,66 67 68,1666,44,2.6410564225690276,False,1.0,1.0
+bitcoinotc,soft_b32,train,50,69,69,1,69,554,554,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,51,70,70,1,70,776,776,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,52,71,71,1,71,622,622,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,53,72,72,1,72,1998,1998,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,54,73,73,1,73,822,822,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,55,74,74,1,74,420,420,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,56,75,75,1,75,326,326,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,57,76,76,1,76,338,338,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,58,77,77,1,77,420,420,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,59,78,78,1,78,342,342,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,60,79,79,1,79,572,572,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,61,80,80,1,80,704,704,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,62,81,81,1,81,602,602,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,63,82,82,1,82,346,346,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,64,83,83,1,83,304,304,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,65,84,84,1,84,310,310,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,66,85,85,1,85,354,354,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,67,86,86,1,86,362,362,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,68,87,87,1,87,196,196,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,69,88,89,2,88 89,498,4,0.8032128514056225,False,1.0,1.0
+bitcoinotc,soft_b32,train,70,90,90,1,90,432,432,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,71,91,91,1,91,334,334,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,72,92,92,1,92,190,190,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,train,73,93,94,2,93 94,462,10,2.1645021645021645,False,1.0,1.0
+bitcoinotc,soft_b32,val,74,95,95,1,95,338,338,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,75,96,96,1,96,176,176,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,76,97,97,1,97,208,208,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,77,98,98,1,98,342,342,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,78,99,99,1,99,266,266,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,79,100,100,1,100,206,206,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,80,101,102,2,101 102,298,8,2.684563758389262,False,1.0,1.0
+bitcoinotc,soft_b32,val,81,103,103,1,103,176,176,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,82,104,104,1,104,152,152,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,83,105,105,1,105,110,110,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,84,106,106,1,106,150,150,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,85,107,107,1,107,104,104,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,val,86,108,108,1,108,144,144,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,87,109,109,1,109,118,118,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,88,110,110,1,110,100,100,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,89,111,111,1,111,84,84,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,90,112,112,1,112,104,104,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,91,113,113,1,113,46,46,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,92,114,114,1,114,52,52,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,93,115,115,1,115,66,66,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,94,116,117,2,116 117,116,4,3.4482758620689653,False,1.0,1.0
+bitcoinotc,soft_b32,test,95,118,118,1,118,154,154,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,96,119,119,1,119,74,74,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,97,120,120,1,120,68,68,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,98,121,122,2,121 122,60,6,10.0,False,1.0,1.0
+bitcoinotc,soft_b32,test,99,123,123,1,123,54,54,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,100,124,124,1,124,52,52,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,101,125,125,1,125,54,54,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,102,126,126,1,126,58,58,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,103,127,127,1,127,34,34,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,104,128,130,3,128 129 130,56,0,0.0,True,,
+bitcoinotc,soft_b32,test,105,131,131,1,131,24,24,100.0,False,1.0,2.0
+bitcoinotc,soft_b32,test,106,132,134,3,132 133 134,64,0,0.0,True,,
+bitcoinotc,soft_b32,test,107,135,136,2,135 136,56,4,7.142857142857143,False,1.0,1.0
+bitcoinotc,soft_b32,test,108,137,137,1,137,6,6,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,0,0,2,3,0 1 2,88,6,6.818181818181818,False,1.0,1.0
+bitcoinalpha,mult_mean,train,1,3,3,1,3,40,40,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,2,4,4,1,4,36,36,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,3,5,6,2,5 6,128,8,6.25,False,1.0,1.0
+bitcoinalpha,mult_mean,train,4,7,8,2,7 8,196,6,3.061224489795918,False,1.0,1.0
+bitcoinalpha,mult_mean,train,5,9,9,1,9,98,98,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,6,10,10,1,10,188,188,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,7,11,11,1,11,288,288,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,8,12,13,2,12 13,1802,26,1.4428412874583796,False,1.0,1.0
+bitcoinalpha,mult_mean,train,9,14,15,2,14 15,2858,30,1.0496850944716585,False,1.0,1.0
+bitcoinalpha,mult_mean,train,10,16,16,1,16,596,596,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,11,17,17,1,17,328,328,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,12,18,18,1,18,252,252,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,13,19,20,2,19 20,502,8,1.593625498007968,False,1.0,1.0
+bitcoinalpha,mult_mean,train,14,21,21,1,21,222,222,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,15,22,22,1,22,176,176,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,16,23,23,1,23,130,130,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,17,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,18,25,25,1,25,168,168,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,19,26,26,1,26,194,194,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,20,27,27,1,27,162,162,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,21,28,28,1,28,226,226,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,22,29,30,2,29 30,468,12,2.5641025641025643,False,1.0,1.0
+bitcoinalpha,mult_mean,train,23,31,31,1,31,234,234,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,24,32,33,2,32 33,560,14,2.5,False,1.0,1.0
+bitcoinalpha,mult_mean,train,25,34,34,1,34,306,306,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,26,35,35,1,35,368,368,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,27,36,38,3,36 37 38,930,28,3.010752688172043,False,1.0,1.0
+bitcoinalpha,mult_mean,train,28,39,39,1,39,304,304,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,29,40,42,3,40 41 42,1250,30,2.4,False,1.0,1.0
+bitcoinalpha,mult_mean,train,30,43,45,3,43 44 45,1050,24,2.2857142857142856,False,1.0,1.0
+bitcoinalpha,mult_mean,train,31,46,47,2,46 47,774,26,3.359173126614987,False,1.0,1.0
+bitcoinalpha,mult_mean,train,32,48,48,1,48,490,490,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,33,49,50,2,49 50,840,14,1.6666666666666667,False,1.0,1.0
+bitcoinalpha,mult_mean,train,34,51,52,2,51 52,672,38,5.654761904761905,False,1.0,1.0
+bitcoinalpha,mult_mean,train,35,53,54,2,53 54,860,20,2.3255813953488373,False,1.0,1.0
+bitcoinalpha,mult_mean,train,36,55,55,1,55,392,392,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,37,56,57,2,56 57,698,14,2.005730659025788,False,1.0,1.0
+bitcoinalpha,mult_mean,train,38,58,58,1,58,328,328,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,39,59,59,1,59,328,328,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,40,60,60,1,60,332,332,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,41,61,61,1,61,374,374,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,42,62,62,1,62,676,676,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,43,63,63,1,63,546,546,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,44,64,64,1,64,414,414,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,45,65,65,1,65,408,408,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,46,66,66,1,66,312,312,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,47,67,68,2,67 68,538,8,1.486988847583643,False,1.0,1.0
+bitcoinalpha,mult_mean,train,48,69,69,1,69,232,232,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,49,70,70,1,70,364,364,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,50,71,72,2,71 72,514,22,4.280155642023346,False,1.0,1.0
+bitcoinalpha,mult_mean,train,51,73,73,1,73,228,228,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,52,74,74,1,74,200,200,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,53,75,75,1,75,168,168,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,54,76,76,1,76,208,208,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,55,77,77,1,77,180,180,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,56,78,78,1,78,198,198,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,57,79,79,1,79,302,302,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,58,80,80,1,80,376,376,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,59,81,81,1,81,262,262,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,60,82,82,1,82,140,140,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,61,83,83,1,83,142,142,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,62,84,84,1,84,174,174,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,63,85,85,1,85,230,230,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,64,86,86,1,86,210,210,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,65,87,87,1,87,116,116,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,66,88,88,1,88,172,172,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,67,89,89,1,89,154,154,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,68,90,90,1,90,278,278,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,69,91,91,1,91,212,212,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,70,92,92,1,92,102,102,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,71,93,93,1,93,156,156,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,train,72,94,94,1,94,180,180,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,val,73,95,95,1,95,212,212,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,val,74,96,96,1,96,130,130,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,val,75,97,97,1,97,154,154,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,val,76,98,98,1,98,226,226,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,val,77,99,99,1,99,202,202,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,val,78,100,100,1,100,154,154,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,val,79,101,102,2,101 102,238,6,2.5210084033613445,False,1.0,1.0
+bitcoinalpha,mult_mean,val,80,103,105,3,103 104 105,328,12,3.658536585365854,False,1.0,1.0
+bitcoinalpha,mult_mean,val,81,106,106,1,106,110,110,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,val,82,107,107,1,107,96,96,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,83,108,108,1,108,90,90,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,84,109,109,1,109,44,44,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,85,110,110,1,110,26,26,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,86,111,111,1,111,38,38,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,87,112,112,1,112,20,20,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,88,113,113,1,113,14,14,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,89,114,114,1,114,14,14,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,90,115,115,1,115,24,24,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,91,116,116,1,116,8,8,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,92,117,117,1,117,104,104,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,93,118,118,1,118,38,38,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,94,119,119,1,119,50,50,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,95,120,120,1,120,12,12,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,96,121,121,1,121,38,38,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,97,122,122,1,122,28,28,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,98,123,123,1,123,24,24,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,99,124,124,1,124,22,22,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,100,125,125,1,125,8,8,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,101,126,126,1,126,26,26,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,102,127,127,1,127,22,22,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,103,128,128,1,128,22,22,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,104,129,129,1,129,12,12,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,105,130,130,1,130,22,22,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,106,131,131,1,131,4,4,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,107,132,132,1,132,8,8,100.0,False,1.0,1.0
+bitcoinalpha,mult_mean,test,108,133,133,1,133,12,12,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,109,134,134,1,134,32,32,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,110,135,135,1,135,32,32,100.0,False,1.0,2.0
+bitcoinalpha,mult_mean,test,111,136,136,1,136,24,24,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,0,0,2,3,0 1 2,88,6,6.818181818181818,False,1.0,1.0
+bitcoinalpha,add_mean,train,1,3,3,1,3,40,40,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,2,4,4,1,4,36,36,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,3,5,6,2,5 6,128,8,6.25,False,1.0,1.0
+bitcoinalpha,add_mean,train,4,7,7,1,7,120,120,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,5,8,8,1,8,82,82,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,6,9,9,1,9,98,98,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,7,10,10,1,10,188,188,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,8,11,11,1,11,288,288,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,9,12,13,2,12 13,1802,26,1.4428412874583796,False,1.0,1.0
+bitcoinalpha,add_mean,train,10,14,15,2,14 15,2858,30,1.0496850944716585,False,1.0,1.0
+bitcoinalpha,add_mean,train,11,16,17,2,16 17,904,20,2.2123893805309733,False,1.0,1.0
+bitcoinalpha,add_mean,train,12,18,18,1,18,252,252,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,13,19,19,1,19,274,274,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,14,20,20,1,20,236,236,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,15,21,21,1,21,222,222,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,16,22,22,1,22,176,176,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,17,23,23,1,23,130,130,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,18,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,19,25,25,1,25,168,168,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,20,26,26,1,26,194,194,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,21,27,27,1,27,162,162,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,22,28,28,1,28,226,226,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,23,29,30,2,29 30,468,12,2.5641025641025643,False,1.0,1.0
+bitcoinalpha,add_mean,train,24,31,31,1,31,234,234,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,25,32,32,1,32,266,266,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,26,33,33,1,33,308,308,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,27,34,34,1,34,306,306,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,28,35,35,1,35,368,368,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,29,36,38,3,36 37 38,930,28,3.010752688172043,False,1.0,1.0
+bitcoinalpha,add_mean,train,30,39,39,1,39,304,304,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,31,40,40,1,40,432,432,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,32,41,42,2,41 42,826,22,2.6634382566585955,False,1.0,1.0
+bitcoinalpha,add_mean,train,33,43,44,2,43 44,756,8,1.0582010582010581,False,1.0,1.0
+bitcoinalpha,add_mean,train,34,45,47,3,45 46 47,1064,46,4.323308270676692,False,1.0,1.0
+bitcoinalpha,add_mean,train,35,48,48,1,48,490,490,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,36,49,50,2,49 50,840,14,1.6666666666666667,False,1.0,1.0
+bitcoinalpha,add_mean,train,37,51,53,3,51 52 53,1036,62,5.984555984555985,False,1.0,1.0
+bitcoinalpha,add_mean,train,38,54,54,1,54,492,492,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,39,55,55,1,55,392,392,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,40,56,57,2,56 57,698,14,2.005730659025788,False,1.0,1.0
+bitcoinalpha,add_mean,train,41,58,58,1,58,328,328,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,42,59,59,1,59,328,328,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,43,60,60,1,60,332,332,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,44,61,61,1,61,374,374,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,45,62,62,1,62,676,676,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,46,63,63,1,63,546,546,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,47,64,64,1,64,414,414,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,48,65,65,1,65,408,408,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,49,66,66,1,66,312,312,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,50,67,68,2,67 68,538,8,1.486988847583643,False,1.0,1.0
+bitcoinalpha,add_mean,train,51,69,69,1,69,232,232,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,52,70,70,1,70,364,364,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,53,71,72,2,71 72,514,22,4.280155642023346,False,1.0,1.0
+bitcoinalpha,add_mean,train,54,73,73,1,73,228,228,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,55,74,74,1,74,200,200,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,56,75,75,1,75,168,168,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,57,76,76,1,76,208,208,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,58,77,77,1,77,180,180,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,59,78,78,1,78,198,198,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,60,79,79,1,79,302,302,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,61,80,80,1,80,376,376,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,62,81,81,1,81,262,262,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,63,82,83,2,82 83,276,6,2.1739130434782608,False,1.0,1.0
+bitcoinalpha,add_mean,train,64,84,84,1,84,174,174,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,65,85,86,2,85 86,428,12,2.803738317757009,False,1.0,1.0
+bitcoinalpha,add_mean,train,66,87,87,1,87,116,116,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,67,88,88,1,88,172,172,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,68,89,89,1,89,154,154,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,69,90,90,1,90,278,278,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,70,91,91,1,91,212,212,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,71,92,92,1,92,102,102,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,72,93,93,1,93,156,156,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,train,73,94,94,1,94,180,180,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,74,95,95,1,95,212,212,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,75,96,96,1,96,130,130,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,76,97,97,1,97,154,154,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,77,98,98,1,98,226,226,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,78,99,99,1,99,202,202,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,79,100,100,1,100,154,154,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,80,101,102,2,101 102,238,6,2.5210084033613445,False,1.0,1.0
+bitcoinalpha,add_mean,val,81,103,103,1,103,126,126,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,82,104,105,2,104 105,212,2,0.9433962264150944,False,1.0,1.0
+bitcoinalpha,add_mean,val,83,106,106,1,106,110,110,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,val,84,107,107,1,107,96,96,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,85,108,108,1,108,90,90,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,86,109,109,1,109,44,44,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,87,110,110,1,110,26,26,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,88,111,111,1,111,38,38,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,89,112,112,1,112,20,20,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,90,113,113,1,113,14,14,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,91,114,114,1,114,14,14,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,92,115,115,1,115,24,24,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,93,116,116,1,116,8,8,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,94,117,117,1,117,104,104,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,95,118,118,1,118,38,38,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,96,119,119,1,119,50,50,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,97,120,120,1,120,12,12,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,98,121,121,1,121,38,38,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,99,122,122,1,122,28,28,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,100,123,123,1,123,24,24,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,101,124,124,1,124,22,22,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,102,125,125,1,125,8,8,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,103,126,126,1,126,26,26,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,104,127,127,1,127,22,22,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,105,128,128,1,128,22,22,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,106,129,129,1,129,12,12,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,107,130,130,1,130,22,22,100.0,False,1.0,2.0
+bitcoinalpha,add_mean,test,108,131,131,1,131,4,4,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,109,132,132,1,132,8,8,100.0,False,1.0,1.0
+bitcoinalpha,add_mean,test,110,133,135,3,133 134 135,70,6,8.571428571428571,False,1.0,1.0
+bitcoinalpha,add_mean,test,111,136,136,1,136,24,24,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,0,0,2,3,0 1 2,88,6,6.818181818181818,False,1.0,1.0
+bitcoinalpha,soft_mean,train,1,3,3,1,3,40,40,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,2,4,4,1,4,36,36,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,3,5,6,2,5 6,128,8,6.25,False,1.0,1.0
+bitcoinalpha,soft_mean,train,4,7,8,2,7 8,196,6,3.061224489795918,False,1.0,1.0
+bitcoinalpha,soft_mean,train,5,9,9,1,9,98,98,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,6,10,10,1,10,188,188,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,7,11,11,1,11,288,288,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,8,12,13,2,12 13,1802,26,1.4428412874583796,False,1.0,1.0
+bitcoinalpha,soft_mean,train,9,14,15,2,14 15,2858,30,1.0496850944716585,False,1.0,1.0
+bitcoinalpha,soft_mean,train,10,16,16,1,16,596,596,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,11,17,17,1,17,328,328,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,12,18,18,1,18,252,252,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,13,19,19,1,19,274,274,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,14,20,20,1,20,236,236,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,15,21,21,1,21,222,222,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,16,22,22,1,22,176,176,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,17,23,23,1,23,130,130,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,18,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,19,25,25,1,25,168,168,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,20,26,26,1,26,194,194,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,21,27,27,1,27,162,162,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,22,28,28,1,28,226,226,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,23,29,30,2,29 30,468,12,2.5641025641025643,False,1.0,1.0
+bitcoinalpha,soft_mean,train,24,31,31,1,31,234,234,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,25,32,33,2,32 33,560,14,2.5,False,1.0,1.0
+bitcoinalpha,soft_mean,train,26,34,34,1,34,306,306,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,27,35,35,1,35,368,368,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,28,36,38,3,36 37 38,930,28,3.010752688172043,False,1.0,1.0
+bitcoinalpha,soft_mean,train,29,39,39,1,39,304,304,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,30,40,40,1,40,432,432,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,31,41,42,2,41 42,826,22,2.6634382566585955,False,1.0,1.0
+bitcoinalpha,soft_mean,train,32,43,44,2,43 44,756,8,1.0582010582010581,False,1.0,1.0
+bitcoinalpha,soft_mean,train,33,45,47,3,45 46 47,1064,46,4.323308270676692,False,1.0,1.0
+bitcoinalpha,soft_mean,train,34,48,48,1,48,490,490,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,35,49,50,2,49 50,840,14,1.6666666666666667,False,1.0,1.0
+bitcoinalpha,soft_mean,train,36,51,53,3,51 52 53,1036,62,5.984555984555985,False,1.0,1.0
+bitcoinalpha,soft_mean,train,37,54,54,1,54,492,492,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,38,55,55,1,55,392,392,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,39,56,57,2,56 57,698,14,2.005730659025788,False,1.0,1.0
+bitcoinalpha,soft_mean,train,40,58,58,1,58,328,328,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,41,59,59,1,59,328,328,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,42,60,60,1,60,332,332,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,43,61,61,1,61,374,374,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,44,62,62,1,62,676,676,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,45,63,63,1,63,546,546,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,46,64,64,1,64,414,414,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,47,65,65,1,65,408,408,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,48,66,66,1,66,312,312,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,49,67,68,2,67 68,538,8,1.486988847583643,False,1.0,1.0
+bitcoinalpha,soft_mean,train,50,69,69,1,69,232,232,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,51,70,70,1,70,364,364,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,52,71,72,2,71 72,514,22,4.280155642023346,False,1.0,1.0
+bitcoinalpha,soft_mean,train,53,73,73,1,73,228,228,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,54,74,74,1,74,200,200,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,55,75,75,1,75,168,168,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,56,76,76,1,76,208,208,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,57,77,77,1,77,180,180,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,58,78,78,1,78,198,198,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,59,79,79,1,79,302,302,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,60,80,80,1,80,376,376,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,61,81,81,1,81,262,262,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,62,82,82,1,82,140,140,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,63,83,83,1,83,142,142,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,64,84,84,1,84,174,174,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,65,85,85,1,85,230,230,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,66,86,86,1,86,210,210,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,67,87,87,1,87,116,116,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,68,88,88,1,88,172,172,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,69,89,89,1,89,154,154,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,70,90,90,1,90,278,278,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,71,91,91,1,91,212,212,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,72,92,92,1,92,102,102,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,73,93,93,1,93,156,156,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,train,74,94,94,1,94,180,180,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,val,75,95,95,1,95,212,212,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,val,76,96,96,1,96,130,130,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,val,77,97,97,1,97,154,154,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,val,78,98,98,1,98,226,226,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,val,79,99,99,1,99,202,202,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,val,80,100,100,1,100,154,154,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,val,81,101,102,2,101 102,238,6,2.5210084033613445,False,1.0,1.0
+bitcoinalpha,soft_mean,val,82,103,105,3,103 104 105,328,12,3.658536585365854,False,1.0,1.0
+bitcoinalpha,soft_mean,val,83,106,106,1,106,110,110,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,val,84,107,107,1,107,96,96,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,85,108,108,1,108,90,90,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,86,109,109,1,109,44,44,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,87,110,110,1,110,26,26,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,88,111,111,1,111,38,38,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,89,112,112,1,112,20,20,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,90,113,113,1,113,14,14,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,91,114,114,1,114,14,14,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,92,115,115,1,115,24,24,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,93,116,116,1,116,8,8,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,94,117,117,1,117,104,104,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,95,118,118,1,118,38,38,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,96,119,119,1,119,50,50,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,97,120,120,1,120,12,12,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,98,121,121,1,121,38,38,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,99,122,122,1,122,28,28,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,100,123,123,1,123,24,24,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,101,124,124,1,124,22,22,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,102,125,125,1,125,8,8,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,103,126,126,1,126,26,26,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,104,127,127,1,127,22,22,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,105,128,128,1,128,22,22,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,106,129,129,1,129,12,12,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,107,130,130,1,130,22,22,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,108,131,131,1,131,4,4,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,109,132,132,1,132,8,8,100.0,False,1.0,1.0
+bitcoinalpha,soft_mean,test,110,133,133,1,133,12,12,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,111,134,134,1,134,32,32,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,112,135,135,1,135,32,32,100.0,False,1.0,2.0
+bitcoinalpha,soft_mean,test,113,136,136,1,136,24,24,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,0,0,2,3,0 1 2,88,6,6.818181818181818,False,1.0,1.0
+bitcoinalpha,mult_b32,train,1,3,3,1,3,40,40,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,2,4,4,1,4,36,36,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,3,5,6,2,5 6,128,8,6.25,False,1.0,1.0
+bitcoinalpha,mult_b32,train,4,7,8,2,7 8,196,6,3.061224489795918,False,1.0,1.0
+bitcoinalpha,mult_b32,train,5,9,9,1,9,98,98,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,6,10,10,1,10,188,188,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,7,11,11,1,11,288,288,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,8,12,13,2,12 13,1802,26,1.4428412874583796,False,1.0,1.0
+bitcoinalpha,mult_b32,train,9,14,14,1,14,1202,1202,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,10,15,15,1,15,1686,1686,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,11,16,16,1,16,596,596,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,12,17,17,1,17,328,328,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,13,18,18,1,18,252,252,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,14,19,19,1,19,274,274,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,15,20,20,1,20,236,236,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,16,21,21,1,21,222,222,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,17,22,22,1,22,176,176,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,18,23,23,1,23,130,130,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,19,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,20,25,25,1,25,168,168,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,21,26,26,1,26,194,194,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,22,27,27,1,27,162,162,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,23,28,28,1,28,226,226,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,24,29,30,2,29 30,468,12,2.5641025641025643,False,1.0,1.0
+bitcoinalpha,mult_b32,train,25,31,31,1,31,234,234,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,26,32,32,1,32,266,266,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,27,33,34,2,33 34,608,6,0.9868421052631579,False,1.0,1.0
+bitcoinalpha,mult_b32,train,28,35,35,1,35,368,368,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,29,36,38,3,36 37 38,930,28,3.010752688172043,False,1.0,1.0
+bitcoinalpha,mult_b32,train,30,39,39,1,39,304,304,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,31,40,41,2,40 41,844,6,0.7109004739336493,False,1.0,1.0
+bitcoinalpha,mult_b32,train,32,42,44,3,42 43 44,1170,24,2.051282051282051,False,1.0,1.0
+bitcoinalpha,mult_b32,train,33,45,47,3,45 46 47,1064,46,4.323308270676692,False,1.0,1.0
+bitcoinalpha,mult_b32,train,34,48,48,1,48,490,490,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,35,49,50,2,49 50,840,14,1.6666666666666667,False,1.0,1.0
+bitcoinalpha,mult_b32,train,36,51,53,3,51 52 53,1036,62,5.984555984555985,False,1.0,1.0
+bitcoinalpha,mult_b32,train,37,54,54,1,54,492,492,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,38,55,55,1,55,392,392,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,39,56,56,1,56,368,368,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,40,57,57,1,57,344,344,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,41,58,58,1,58,328,328,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,42,59,59,1,59,328,328,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,43,60,60,1,60,332,332,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,44,61,61,1,61,374,374,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,45,62,62,1,62,676,676,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,46,63,63,1,63,546,546,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,47,64,64,1,64,414,414,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,48,65,65,1,65,408,408,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,49,66,66,1,66,312,312,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,50,67,68,2,67 68,538,8,1.486988847583643,False,1.0,1.0
+bitcoinalpha,mult_b32,train,51,69,69,1,69,232,232,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,52,70,70,1,70,364,364,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,53,71,72,2,71 72,514,22,4.280155642023346,False,1.0,1.0
+bitcoinalpha,mult_b32,train,54,73,73,1,73,228,228,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,55,74,74,1,74,200,200,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,56,75,75,1,75,168,168,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,57,76,76,1,76,208,208,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,58,77,77,1,77,180,180,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,59,78,78,1,78,198,198,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,60,79,79,1,79,302,302,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,61,80,80,1,80,376,376,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,62,81,81,1,81,262,262,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,63,82,82,1,82,140,140,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,64,83,83,1,83,142,142,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,65,84,84,1,84,174,174,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,66,85,86,2,85 86,428,12,2.803738317757009,False,1.0,1.0
+bitcoinalpha,mult_b32,train,67,87,87,1,87,116,116,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,68,88,88,1,88,172,172,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,69,89,89,1,89,154,154,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,70,90,90,1,90,278,278,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,71,91,91,1,91,212,212,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,72,92,92,1,92,102,102,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,73,93,93,1,93,156,156,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,train,74,94,94,1,94,180,180,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,val,75,95,95,1,95,212,212,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,val,76,96,96,1,96,130,130,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,val,77,97,97,1,97,154,154,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,val,78,98,98,1,98,226,226,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,val,79,99,99,1,99,202,202,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,val,80,100,100,1,100,154,154,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,val,81,101,102,2,101 102,238,6,2.5210084033613445,False,1.0,1.0
+bitcoinalpha,mult_b32,val,82,103,105,3,103 104 105,328,12,3.658536585365854,False,1.0,1.0
+bitcoinalpha,mult_b32,val,83,106,106,1,106,110,110,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,val,84,107,107,1,107,96,96,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,85,108,108,1,108,90,90,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,86,109,109,1,109,44,44,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,87,110,110,1,110,26,26,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,88,111,111,1,111,38,38,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,89,112,112,1,112,20,20,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,90,113,113,1,113,14,14,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,91,114,114,1,114,14,14,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,92,115,115,1,115,24,24,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,93,116,116,1,116,8,8,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,94,117,117,1,117,104,104,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,95,118,118,1,118,38,38,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,96,119,119,1,119,50,50,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,97,120,120,1,120,12,12,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,98,121,121,1,121,38,38,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,99,122,122,1,122,28,28,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,100,123,123,1,123,24,24,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,101,124,124,1,124,22,22,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,102,125,125,1,125,8,8,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,103,126,127,2,126 127,48,0,0.0,True,,
+bitcoinalpha,mult_b32,test,104,128,128,1,128,22,22,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,105,129,129,1,129,12,12,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,106,130,130,1,130,22,22,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,107,131,131,1,131,4,4,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,108,132,132,1,132,8,8,100.0,False,1.0,1.0
+bitcoinalpha,mult_b32,test,109,133,133,1,133,12,12,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,110,134,134,1,134,32,32,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,111,135,135,1,135,32,32,100.0,False,1.0,2.0
+bitcoinalpha,mult_b32,test,112,136,136,1,136,24,24,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,0,0,0,1,0,42,42,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,1,1,3,3,1 2 3,86,6,6.976744186046512,False,1.0,1.0
+bitcoinalpha,add_b32,train,2,4,4,1,4,36,36,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,3,5,6,2,5 6,128,8,6.25,False,1.0,1.0
+bitcoinalpha,add_b32,train,4,7,7,1,7,120,120,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,5,8,8,1,8,82,82,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,6,9,9,1,9,98,98,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,7,10,10,1,10,188,188,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,8,11,12,2,11 12,1044,14,1.3409961685823755,False,1.0,1.0
+bitcoinalpha,add_b32,train,9,13,13,1,13,1058,1058,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,10,14,14,1,14,1202,1202,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,11,15,15,1,15,1686,1686,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,12,16,16,1,16,596,596,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,13,17,17,1,17,328,328,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,14,18,18,1,18,252,252,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,15,19,19,1,19,274,274,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,16,20,20,1,20,236,236,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,17,21,21,1,21,222,222,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,18,22,22,1,22,176,176,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,19,23,23,1,23,130,130,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,20,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,21,25,26,2,25 26,350,12,3.4285714285714284,False,1.0,1.0
+bitcoinalpha,add_b32,train,22,27,27,1,27,162,162,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,23,28,28,1,28,226,226,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,24,29,30,2,29 30,468,12,2.5641025641025643,False,1.0,1.0
+bitcoinalpha,add_b32,train,25,31,31,1,31,234,234,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,26,32,32,1,32,266,266,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,27,33,33,1,33,308,308,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,28,34,34,1,34,306,306,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,29,35,35,1,35,368,368,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,30,36,38,3,36 37 38,930,28,3.010752688172043,False,1.0,1.0
+bitcoinalpha,add_b32,train,31,39,39,1,39,304,304,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,32,40,40,1,40,432,432,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,33,41,43,3,41 42 43,1146,44,3.8394415357766145,False,1.0,1.0
+bitcoinalpha,add_b32,train,34,44,44,1,44,422,422,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,35,45,47,3,45 46 47,1064,46,4.323308270676692,False,1.0,1.0
+bitcoinalpha,add_b32,train,36,48,48,1,48,490,490,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,37,49,50,2,49 50,840,14,1.6666666666666667,False,1.0,1.0
+bitcoinalpha,add_b32,train,38,51,53,3,51 52 53,1036,62,5.984555984555985,False,1.0,1.0
+bitcoinalpha,add_b32,train,39,54,54,1,54,492,492,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,40,55,55,1,55,392,392,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,41,56,56,1,56,368,368,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,42,57,57,1,57,344,344,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,43,58,58,1,58,328,328,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,44,59,59,1,59,328,328,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,45,60,60,1,60,332,332,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,46,61,61,1,61,374,374,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,47,62,62,1,62,676,676,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,48,63,64,2,63 64,948,12,1.2658227848101267,False,1.0,1.0
+bitcoinalpha,add_b32,train,49,65,65,1,65,408,408,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,50,66,66,1,66,312,312,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,51,67,68,2,67 68,538,8,1.486988847583643,False,1.0,1.0
+bitcoinalpha,add_b32,train,52,69,70,2,69 70,582,14,2.4054982817869415,False,1.0,1.0
+bitcoinalpha,add_b32,train,53,71,72,2,71 72,514,22,4.280155642023346,False,1.0,1.0
+bitcoinalpha,add_b32,train,54,73,73,1,73,228,228,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,55,74,74,1,74,200,200,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,56,75,75,1,75,168,168,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,57,76,76,1,76,208,208,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,58,77,77,1,77,180,180,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,59,78,78,1,78,198,198,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,60,79,79,1,79,302,302,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,61,80,80,1,80,376,376,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,62,81,81,1,81,262,262,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,63,82,82,1,82,140,140,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,64,83,83,1,83,142,142,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,65,84,84,1,84,174,174,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,66,85,86,2,85 86,428,12,2.803738317757009,False,1.0,1.0
+bitcoinalpha,add_b32,train,67,87,87,1,87,116,116,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,68,88,88,1,88,172,172,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,69,89,89,1,89,154,154,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,70,90,90,1,90,278,278,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,71,91,91,1,91,212,212,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,72,92,92,1,92,102,102,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,73,93,93,1,93,156,156,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,train,74,94,94,1,94,180,180,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,val,75,95,95,1,95,212,212,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,val,76,96,96,1,96,130,130,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,val,77,97,97,1,97,154,154,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,val,78,98,98,1,98,226,226,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,val,79,99,99,1,99,202,202,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,val,80,100,100,1,100,154,154,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,val,81,101,102,2,101 102,238,6,2.5210084033613445,False,1.0,1.0
+bitcoinalpha,add_b32,val,82,103,105,3,103 104 105,328,12,3.658536585365854,False,1.0,1.0
+bitcoinalpha,add_b32,val,83,106,106,1,106,110,110,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,val,84,107,107,1,107,96,96,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,85,108,108,1,108,90,90,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,86,109,109,1,109,44,44,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,87,110,110,1,110,26,26,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,88,111,111,1,111,38,38,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,89,112,112,1,112,20,20,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,90,113,113,1,113,14,14,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,91,114,114,1,114,14,14,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,92,115,116,2,115 116,32,0,0.0,True,,
+bitcoinalpha,add_b32,test,93,117,117,1,117,104,104,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,94,118,118,1,118,38,38,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,95,119,119,1,119,50,50,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,96,120,120,1,120,12,12,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,97,121,121,1,121,38,38,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,98,122,122,1,122,28,28,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,99,123,123,1,123,24,24,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,100,124,124,1,124,22,22,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,101,125,125,1,125,8,8,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,102,126,126,1,126,26,26,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,103,127,127,1,127,22,22,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,104,128,128,1,128,22,22,100.0,False,1.0,1.0
+bitcoinalpha,add_b32,test,105,129,129,1,129,12,12,100.0,False,1.0,2.0
+bitcoinalpha,add_b32,test,106,130,131,2,130 131,26,0,0.0,True,,
+bitcoinalpha,add_b32,test,107,132,133,2,132 133,20,0,0.0,True,,
+bitcoinalpha,add_b32,test,108,134,135,2,134 135,60,4,6.666666666666667,False,1.0,1.0
+bitcoinalpha,add_b32,test,109,136,136,1,136,24,24,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,0,0,2,3,0 1 2,88,6,6.818181818181818,False,1.0,1.0
+bitcoinalpha,soft_b32,train,1,3,3,1,3,40,40,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,2,4,4,1,4,36,36,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,3,5,6,2,5 6,128,8,6.25,False,1.0,1.0
+bitcoinalpha,soft_b32,train,4,7,8,2,7 8,196,6,3.061224489795918,False,1.0,1.0
+bitcoinalpha,soft_b32,train,5,9,9,1,9,98,98,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,6,10,10,1,10,188,188,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,7,11,12,2,11 12,1044,14,1.3409961685823755,False,1.0,1.0
+bitcoinalpha,soft_b32,train,8,13,13,1,13,1058,1058,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,9,14,14,1,14,1202,1202,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,10,15,15,1,15,1686,1686,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,11,16,16,1,16,596,596,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,12,17,17,1,17,328,328,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,13,18,18,1,18,252,252,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,14,19,19,1,19,274,274,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,15,20,20,1,20,236,236,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,16,21,21,1,21,222,222,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,17,22,22,1,22,176,176,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,18,23,23,1,23,130,130,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,19,24,24,1,24,144,144,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,20,25,26,2,25 26,350,12,3.4285714285714284,False,1.0,1.0
+bitcoinalpha,soft_b32,train,21,27,27,1,27,162,162,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,22,28,28,1,28,226,226,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,23,29,30,2,29 30,468,12,2.5641025641025643,False,1.0,1.0
+bitcoinalpha,soft_b32,train,24,31,31,1,31,234,234,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,25,32,32,1,32,266,266,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,26,33,33,1,33,308,308,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,27,34,34,1,34,306,306,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,28,35,35,1,35,368,368,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,29,36,38,3,36 37 38,930,28,3.010752688172043,False,1.0,1.0
+bitcoinalpha,soft_b32,train,30,39,39,1,39,304,304,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,31,40,40,1,40,432,432,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,32,41,43,3,41 42 43,1146,44,3.8394415357766145,False,1.0,1.0
+bitcoinalpha,soft_b32,train,33,44,44,1,44,422,422,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,34,45,47,3,45 46 47,1064,46,4.323308270676692,False,1.0,1.0
+bitcoinalpha,soft_b32,train,35,48,48,1,48,490,490,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,36,49,50,2,49 50,840,14,1.6666666666666667,False,1.0,1.0
+bitcoinalpha,soft_b32,train,37,51,53,3,51 52 53,1036,62,5.984555984555985,False,1.0,1.0
+bitcoinalpha,soft_b32,train,38,54,54,1,54,492,492,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,39,55,55,1,55,392,392,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,40,56,56,1,56,368,368,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,41,57,57,1,57,344,344,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,42,58,58,1,58,328,328,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,43,59,59,1,59,328,328,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,44,60,60,1,60,332,332,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,45,61,61,1,61,374,374,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,46,62,62,1,62,676,676,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,47,63,63,1,63,546,546,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,48,64,64,1,64,414,414,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,49,65,65,1,65,408,408,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,50,66,66,1,66,312,312,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,51,67,68,2,67 68,538,8,1.486988847583643,False,1.0,1.0
+bitcoinalpha,soft_b32,train,52,69,70,2,69 70,582,14,2.4054982817869415,False,1.0,1.0
+bitcoinalpha,soft_b32,train,53,71,72,2,71 72,514,22,4.280155642023346,False,1.0,1.0
+bitcoinalpha,soft_b32,train,54,73,73,1,73,228,228,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,55,74,74,1,74,200,200,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,56,75,75,1,75,168,168,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,57,76,76,1,76,208,208,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,58,77,77,1,77,180,180,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,59,78,78,1,78,198,198,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,60,79,79,1,79,302,302,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,61,80,80,1,80,376,376,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,62,81,81,1,81,262,262,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,63,82,82,1,82,140,140,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,64,83,83,1,83,142,142,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,65,84,84,1,84,174,174,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,66,85,86,2,85 86,428,12,2.803738317757009,False,1.0,1.0
+bitcoinalpha,soft_b32,train,67,87,87,1,87,116,116,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,68,88,88,1,88,172,172,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,69,89,89,1,89,154,154,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,70,90,90,1,90,278,278,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,71,91,91,1,91,212,212,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,72,92,92,1,92,102,102,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,73,93,93,1,93,156,156,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,train,74,94,94,1,94,180,180,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,val,75,95,95,1,95,212,212,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,val,76,96,96,1,96,130,130,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,val,77,97,97,1,97,154,154,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,val,78,98,98,1,98,226,226,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,val,79,99,99,1,99,202,202,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,val,80,100,100,1,100,154,154,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,val,81,101,102,2,101 102,238,6,2.5210084033613445,False,1.0,1.0
+bitcoinalpha,soft_b32,val,82,103,105,3,103 104 105,328,12,3.658536585365854,False,1.0,1.0
+bitcoinalpha,soft_b32,val,83,106,106,1,106,110,110,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,val,84,107,107,1,107,96,96,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,85,108,108,1,108,90,90,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,86,109,109,1,109,44,44,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,87,110,110,1,110,26,26,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,88,111,111,1,111,38,38,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,89,112,112,1,112,20,20,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,90,113,113,1,113,14,14,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,91,114,114,1,114,14,14,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,92,115,115,1,115,24,24,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,93,116,116,1,116,8,8,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,94,117,117,1,117,104,104,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,95,118,118,1,118,38,38,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,96,119,119,1,119,50,50,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,97,120,120,1,120,12,12,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,98,121,121,1,121,38,38,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,99,122,122,1,122,28,28,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,100,123,123,1,123,24,24,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,101,124,124,1,124,22,22,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,102,125,125,1,125,8,8,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,103,126,126,1,126,26,26,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,104,127,127,1,127,22,22,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,105,128,128,1,128,22,22,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,106,129,129,1,129,12,12,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,107,130,130,1,130,22,22,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,108,131,131,1,131,4,4,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,109,132,132,1,132,8,8,100.0,False,1.0,1.0
+bitcoinalpha,soft_b32,test,110,133,133,1,133,12,12,100.0,False,1.0,2.0
+bitcoinalpha,soft_b32,test,111,134,135,2,134 135,60,4,6.666666666666667,False,1.0,1.0
+bitcoinalpha,soft_b32,test,112,136,136,1,136,24,24,100.0,False,1.0,2.0
+uc_irv_mess,mult_mean,train,0,0,0,1,0,4,4,100.0,False,1.0,1.0
+uc_irv_mess,mult_mean,train,1,1,1,1,1,2,2,100.0,False,1.0,1.0
+uc_irv_mess,mult_mean,train,2,2,2,1,2,168,168,100.0,False,1.0,6.0
+uc_irv_mess,mult_mean,train,3,3,3,1,3,528,528,100.0,False,1.0,31.0
+uc_irv_mess,mult_mean,train,4,4,4,1,4,642,642,100.0,False,1.0,40.0
+uc_irv_mess,mult_mean,train,5,5,5,1,5,960,960,100.0,False,1.0,63.0
+uc_irv_mess,mult_mean,train,6,6,7,2,6 7,2302,216,9.383145091225021,False,1.0,23.5
+uc_irv_mess,mult_mean,train,7,8,10,3,8 9 10,5746,940,16.359206404455275,False,1.0,46.5
+uc_irv_mess,mult_mean,train,8,11,12,2,11 12,2940,446,15.170068027210885,False,1.0,19.0
+uc_irv_mess,mult_mean,train,9,13,14,2,13 14,3048,356,11.67979002624672,False,1.0,27.5
+uc_irv_mess,mult_mean,train,10,15,17,3,15 16 17,5074,792,15.60898699251084,False,1.0,42.0
+uc_irv_mess,mult_mean,train,11,18,19,2,18 19,4062,450,11.078286558345642,False,1.0,44.0
+uc_irv_mess,mult_mean,train,12,20,20,1,20,796,796,100.0,False,1.0,41.0
+uc_irv_mess,mult_mean,train,13,21,22,2,21 22,2262,250,11.052166224580018,False,1.0,8.5
+uc_irv_mess,mult_mean,train,14,23,24,2,23 24,1432,194,13.547486033519553,False,1.0,11.0
+uc_irv_mess,mult_mean,train,15,25,25,1,25,794,794,100.0,False,1.0,59.0
+uc_irv_mess,mult_mean,train,16,26,26,1,26,604,604,100.0,False,1.0,26.0
+uc_irv_mess,mult_mean,train,17,27,27,1,27,524,524,100.0,False,1.0,30.0
+uc_irv_mess,mult_mean,train,18,28,28,1,28,46,46,100.0,False,1.0,2.0
+uc_irv_mess,mult_mean,train,19,29,29,1,29,24,24,100.0,False,1.0,2.0
+uc_irv_mess,mult_mean,train,20,30,30,1,30,16,16,100.0,False,1.0,1.0
+uc_irv_mess,mult_mean,train,21,31,31,1,31,54,54,100.0,False,1.0,2.0
+uc_irv_mess,mult_mean,train,22,32,32,1,32,22,22,100.0,False,1.0,2.0
+uc_irv_mess,mult_mean,train,23,33,33,1,33,374,374,100.0,False,1.0,35.0
+uc_irv_mess,mult_mean,train,24,34,34,1,34,370,370,100.0,False,1.0,32.0
+uc_irv_mess,mult_mean,train,25,35,35,1,35,368,368,100.0,False,1.0,16.0
+uc_irv_mess,mult_mean,train,26,36,36,1,36,368,368,100.0,False,1.0,11.0
+uc_irv_mess,mult_mean,train,27,37,37,1,37,362,362,100.0,False,1.0,12.0
+uc_irv_mess,mult_mean,train,28,38,38,1,38,274,274,100.0,False,1.0,21.0
+uc_irv_mess,mult_mean,train,29,39,39,1,39,408,408,100.0,False,1.0,13.0
+uc_irv_mess,mult_mean,train,30,40,41,2,40 41,300,76,25.333333333333332,False,1.0,8.0
+uc_irv_mess,mult_mean,train,31,42,42,1,42,68,68,100.0,False,1.0,4.0
+uc_irv_mess,mult_mean,train,32,43,43,1,43,216,216,100.0,False,1.0,17.0
+uc_irv_mess,mult_mean,train,33,44,44,1,44,190,190,100.0,False,1.0,22.0
+uc_irv_mess,mult_mean,train,34,45,45,1,45,128,128,100.0,False,1.0,9.0
+uc_irv_mess,mult_mean,train,35,46,46,1,46,230,230,100.0,False,1.0,22.0
+uc_irv_mess,mult_mean,train,36,47,47,1,47,228,228,100.0,False,1.0,10.0
+uc_irv_mess,mult_mean,train,37,48,48,1,48,156,156,100.0,False,1.0,13.0
+uc_irv_mess,mult_mean,train,38,49,49,1,49,162,162,100.0,False,1.0,11.0
+uc_irv_mess,mult_mean,train,39,50,50,1,50,182,182,100.0,False,1.0,17.0
+uc_irv_mess,mult_mean,train,40,51,51,1,51,118,118,100.0,False,1.0,10.0
+uc_irv_mess,mult_mean,train,41,52,52,1,52,124,124,100.0,False,1.0,7.0
+uc_irv_mess,mult_mean,train,42,53,53,1,53,168,168,100.0,False,1.0,9.0
+uc_irv_mess,mult_mean,train,43,54,54,1,54,178,178,100.0,False,1.0,11.0
+uc_irv_mess,mult_mean,train,44,55,55,1,55,128,128,100.0,False,1.0,7.0
+uc_irv_mess,mult_mean,train,45,56,56,1,56,256,256,100.0,False,1.0,11.0
+uc_irv_mess,mult_mean,train,46,57,57,1,57,166,166,100.0,False,1.0,29.0
+uc_irv_mess,mult_mean,train,47,58,58,1,58,156,156,100.0,False,1.0,27.0
+uc_irv_mess,mult_mean,train,48,59,59,1,59,172,172,100.0,False,1.0,18.0
+uc_irv_mess,mult_mean,train,49,60,60,1,60,140,140,100.0,False,1.0,45.0
+uc_irv_mess,mult_mean,train,50,61,61,1,61,230,230,100.0,False,1.0,14.0
+uc_irv_mess,mult_mean,val,51,62,62,1,62,150,150,100.0,False,1.0,35.0
+uc_irv_mess,mult_mean,val,52,63,63,1,63,148,148,100.0,False,1.0,12.0
+uc_irv_mess,mult_mean,val,53,64,64,1,64,84,84,100.0,False,1.0,8.0
+uc_irv_mess,mult_mean,val,54,65,65,1,65,106,106,100.0,False,1.0,7.0
+uc_irv_mess,mult_mean,val,55,66,66,1,66,110,110,100.0,False,1.0,7.0
+uc_irv_mess,mult_mean,val,56,67,67,1,67,128,128,100.0,False,1.0,12.0
+uc_irv_mess,mult_mean,val,57,68,69,2,68 69,308,82,26.623376623376622,False,1.0,18.0
+uc_irv_mess,mult_mean,val,58,70,70,1,70,148,148,100.0,False,1.0,41.0
+uc_irv_mess,mult_mean,test,59,71,71,1,71,98,98,100.0,False,1.0,53.0
+uc_irv_mess,mult_mean,test,60,72,72,1,72,112,112,100.0,False,1.0,9.0
+uc_irv_mess,mult_mean,test,61,73,73,1,73,148,148,100.0,False,1.0,91.0
+uc_irv_mess,mult_mean,test,62,74,74,1,74,108,108,100.0,False,1.0,39.0
+uc_irv_mess,mult_mean,test,63,75,75,1,75,110,110,100.0,False,1.0,7.0
+uc_irv_mess,mult_mean,test,64,76,76,1,76,106,106,100.0,False,1.0,11.0
+uc_irv_mess,mult_mean,test,65,77,77,1,77,78,78,100.0,False,1.0,4.0
+uc_irv_mess,mult_mean,test,66,78,78,1,78,84,84,100.0,False,1.0,38.0
+uc_irv_mess,mult_mean,test,67,79,79,1,79,62,62,100.0,False,1.0,27.0
+uc_irv_mess,mult_mean,test,68,80,80,1,80,60,60,100.0,False,1.0,3.0
+uc_irv_mess,mult_mean,test,69,81,81,1,81,72,72,100.0,False,1.0,8.0
+uc_irv_mess,mult_mean,test,70,82,82,1,82,82,82,100.0,False,1.0,6.0
+uc_irv_mess,mult_mean,test,71,83,83,1,83,116,116,100.0,False,1.0,4.0
+uc_irv_mess,mult_mean,test,72,84,84,1,84,50,50,100.0,False,1.0,4.0
+uc_irv_mess,mult_mean,test,73,85,85,1,85,52,52,100.0,False,1.0,9.0
+uc_irv_mess,mult_mean,test,74,86,86,1,86,42,42,100.0,False,1.0,8.0
+uc_irv_mess,mult_mean,test,75,87,87,1,87,50,50,100.0,False,1.0,5.0
+uc_irv_mess,mult_mean,test,76,88,88,1,88,60,60,100.0,False,1.0,2.0
+uc_irv_mess,add_mean,train,0,0,0,1,0,4,4,100.0,False,1.0,1.0
+uc_irv_mess,add_mean,train,1,1,1,1,1,2,2,100.0,False,1.0,1.0
+uc_irv_mess,add_mean,train,2,2,2,1,2,168,168,100.0,False,1.0,6.0
+uc_irv_mess,add_mean,train,3,3,3,1,3,528,528,100.0,False,1.0,31.0
+uc_irv_mess,add_mean,train,4,4,4,1,4,642,642,100.0,False,1.0,40.0
+uc_irv_mess,add_mean,train,5,5,5,1,5,960,960,100.0,False,1.0,63.0
+uc_irv_mess,add_mean,train,6,6,6,1,6,1486,1486,100.0,False,1.0,32.0
+uc_irv_mess,add_mean,train,7,7,7,1,7,1032,1032,100.0,False,1.0,45.0
+uc_irv_mess,add_mean,train,8,8,9,2,8 9,4364,504,11.54903758020165,False,1.0,41.5
+uc_irv_mess,add_mean,train,9,10,10,1,10,1950,1950,100.0,False,1.0,59.0
+uc_irv_mess,add_mean,train,10,11,12,2,11 12,2940,446,15.170068027210885,False,1.0,19.0
+uc_irv_mess,add_mean,train,11,13,14,2,13 14,3048,356,11.67979002624672,False,1.0,27.5
+uc_irv_mess,add_mean,train,12,15,17,3,15 16 17,5074,792,15.60898699251084,False,1.0,42.0
+uc_irv_mess,add_mean,train,13,18,18,1,18,2834,2834,100.0,False,1.0,95.0
+uc_irv_mess,add_mean,train,14,19,19,1,19,1678,1678,100.0,False,1.0,37.0
+uc_irv_mess,add_mean,train,15,20,20,1,20,796,796,100.0,False,1.0,41.0
+uc_irv_mess,add_mean,train,16,21,21,1,21,1232,1232,100.0,False,1.0,14.0
+uc_irv_mess,add_mean,train,17,22,22,1,22,1280,1280,100.0,False,1.0,15.0
+uc_irv_mess,add_mean,train,18,23,23,1,23,708,708,100.0,False,1.0,11.0
+uc_irv_mess,add_mean,train,19,24,24,1,24,918,918,100.0,False,1.0,21.0
+uc_irv_mess,add_mean,train,20,25,25,1,25,794,794,100.0,False,1.0,59.0
+uc_irv_mess,add_mean,train,21,26,26,1,26,604,604,100.0,False,1.0,26.0
+uc_irv_mess,add_mean,train,22,27,27,1,27,524,524,100.0,False,1.0,30.0
+uc_irv_mess,add_mean,train,23,28,28,1,28,46,46,100.0,False,1.0,2.0
+uc_irv_mess,add_mean,train,24,29,29,1,29,24,24,100.0,False,1.0,2.0
+uc_irv_mess,add_mean,train,25,30,30,1,30,16,16,100.0,False,1.0,1.0
+uc_irv_mess,add_mean,train,26,31,31,1,31,54,54,100.0,False,1.0,2.0
+uc_irv_mess,add_mean,train,27,32,32,1,32,22,22,100.0,False,1.0,2.0
+uc_irv_mess,add_mean,train,28,33,33,1,33,374,374,100.0,False,1.0,35.0
+uc_irv_mess,add_mean,train,29,34,34,1,34,370,370,100.0,False,1.0,32.0
+uc_irv_mess,add_mean,train,30,35,35,1,35,368,368,100.0,False,1.0,16.0
+uc_irv_mess,add_mean,train,31,36,36,1,36,368,368,100.0,False,1.0,11.0
+uc_irv_mess,add_mean,train,32,37,37,1,37,362,362,100.0,False,1.0,12.0
+uc_irv_mess,add_mean,train,33,38,38,1,38,274,274,100.0,False,1.0,21.0
+uc_irv_mess,add_mean,train,34,39,39,1,39,408,408,100.0,False,1.0,13.0
+uc_irv_mess,add_mean,train,35,40,41,2,40 41,300,76,25.333333333333332,False,1.0,8.0
+uc_irv_mess,add_mean,train,36,42,42,1,42,68,68,100.0,False,1.0,4.0
+uc_irv_mess,add_mean,train,37,43,43,1,43,216,216,100.0,False,1.0,17.0
+uc_irv_mess,add_mean,train,38,44,45,2,44 45,262,56,21.374045801526716,False,1.0,12.5
+uc_irv_mess,add_mean,train,39,46,47,2,46 47,378,80,21.164021164021165,False,1.0,10.5
+uc_irv_mess,add_mean,train,40,48,48,1,48,156,156,100.0,False,1.0,13.0
+uc_irv_mess,add_mean,train,41,49,49,1,49,162,162,100.0,False,1.0,11.0
+uc_irv_mess,add_mean,train,42,50,51,2,50 51,242,58,23.96694214876033,False,1.0,9.0
+uc_irv_mess,add_mean,train,43,52,53,2,52 53,240,52,21.666666666666668,False,1.0,5.0
+uc_irv_mess,add_mean,train,44,54,54,1,54,178,178,100.0,False,1.0,11.0
+uc_irv_mess,add_mean,train,45,55,56,2,55 56,314,70,22.29299363057325,False,1.0,7.5
+uc_irv_mess,add_mean,train,46,57,58,2,57 58,272,50,18.38235294117647,False,1.0,21.0
+uc_irv_mess,add_mean,train,47,59,59,1,59,172,172,100.0,False,1.0,18.0
+uc_irv_mess,add_mean,train,48,60,60,1,60,140,140,100.0,False,1.0,45.0
+uc_irv_mess,add_mean,train,49,61,61,1,61,230,230,100.0,False,1.0,14.0
+uc_irv_mess,add_mean,val,50,62,63,2,62 63,252,46,18.253968253968253,False,1.0,13.5
+uc_irv_mess,add_mean,val,51,64,64,1,64,84,84,100.0,False,1.0,8.0
+uc_irv_mess,add_mean,val,52,65,65,1,65,106,106,100.0,False,1.0,7.0
+uc_irv_mess,add_mean,val,53,66,66,1,66,110,110,100.0,False,1.0,7.0
+uc_irv_mess,add_mean,val,54,67,67,1,67,128,128,100.0,False,1.0,12.0
+uc_irv_mess,add_mean,val,55,68,69,2,68 69,308,82,26.623376623376622,False,1.0,18.0
+uc_irv_mess,add_mean,val,56,70,70,1,70,148,148,100.0,False,1.0,41.0
+uc_irv_mess,add_mean,test,57,71,71,1,71,98,98,100.0,False,1.0,53.0
+uc_irv_mess,add_mean,test,58,72,72,1,72,112,112,100.0,False,1.0,9.0
+uc_irv_mess,add_mean,test,59,73,73,1,73,148,148,100.0,False,1.0,91.0
+uc_irv_mess,add_mean,test,60,74,74,1,74,108,108,100.0,False,1.0,39.0
+uc_irv_mess,add_mean,test,61,75,76,2,75 76,186,30,16.129032258064516,False,1.0,4.0
+uc_irv_mess,add_mean,test,62,77,78,2,77 78,134,28,20.895522388059703,False,1.0,4.5
+uc_irv_mess,add_mean,test,63,79,79,1,79,62,62,100.0,False,1.0,27.0
+uc_irv_mess,add_mean,test,64,80,80,1,80,60,60,100.0,False,1.0,3.0
+uc_irv_mess,add_mean,test,65,81,82,2,81 82,128,26,20.3125,False,1.0,5.0
+uc_irv_mess,add_mean,test,66,83,83,1,83,116,116,100.0,False,1.0,4.0
+uc_irv_mess,add_mean,test,67,84,85,2,84 85,86,16,18.6046511627907,False,1.0,6.5
+uc_irv_mess,add_mean,test,68,86,86,1,86,42,42,100.0,False,1.0,8.0
+uc_irv_mess,add_mean,test,69,87,87,1,87,50,50,100.0,False,1.0,5.0
+uc_irv_mess,add_mean,test,70,88,88,1,88,60,60,100.0,False,1.0,2.0
+uc_irv_mess,soft_mean,train,0,0,0,1,0,4,4,100.0,False,1.0,1.0
+uc_irv_mess,soft_mean,train,1,1,1,1,1,2,2,100.0,False,1.0,1.0
+uc_irv_mess,soft_mean,train,2,2,2,1,2,168,168,100.0,False,1.0,6.0
+uc_irv_mess,soft_mean,train,3,3,3,1,3,528,528,100.0,False,1.0,31.0
+uc_irv_mess,soft_mean,train,4,4,4,1,4,642,642,100.0,False,1.0,40.0
+uc_irv_mess,soft_mean,train,5,5,5,1,5,960,960,100.0,False,1.0,63.0
+uc_irv_mess,soft_mean,train,6,6,7,2,6 7,2302,216,9.383145091225021,False,1.0,23.5
+uc_irv_mess,soft_mean,train,7,8,10,3,8 9 10,5746,940,16.359206404455275,False,1.0,46.5
+uc_irv_mess,soft_mean,train,8,11,12,2,11 12,2940,446,15.170068027210885,False,1.0,19.0
+uc_irv_mess,soft_mean,train,9,13,14,2,13 14,3048,356,11.67979002624672,False,1.0,27.5
+uc_irv_mess,soft_mean,train,10,15,17,3,15 16 17,5074,792,15.60898699251084,False,1.0,42.0
+uc_irv_mess,soft_mean,train,11,18,19,2,18 19,4062,450,11.078286558345642,False,1.0,44.0
+uc_irv_mess,soft_mean,train,12,20,20,1,20,796,796,100.0,False,1.0,41.0
+uc_irv_mess,soft_mean,train,13,21,21,1,21,1232,1232,100.0,False,1.0,14.0
+uc_irv_mess,soft_mean,train,14,22,22,1,22,1280,1280,100.0,False,1.0,15.0
+uc_irv_mess,soft_mean,train,15,23,23,1,23,708,708,100.0,False,1.0,11.0
+uc_irv_mess,soft_mean,train,16,24,24,1,24,918,918,100.0,False,1.0,21.0
+uc_irv_mess,soft_mean,train,17,25,25,1,25,794,794,100.0,False,1.0,59.0
+uc_irv_mess,soft_mean,train,18,26,26,1,26,604,604,100.0,False,1.0,26.0
+uc_irv_mess,soft_mean,train,19,27,27,1,27,524,524,100.0,False,1.0,30.0
+uc_irv_mess,soft_mean,train,20,28,28,1,28,46,46,100.0,False,1.0,2.0
+uc_irv_mess,soft_mean,train,21,29,29,1,29,24,24,100.0,False,1.0,2.0
+uc_irv_mess,soft_mean,train,22,30,30,1,30,16,16,100.0,False,1.0,1.0
+uc_irv_mess,soft_mean,train,23,31,31,1,31,54,54,100.0,False,1.0,2.0
+uc_irv_mess,soft_mean,train,24,32,32,1,32,22,22,100.0,False,1.0,2.0
+uc_irv_mess,soft_mean,train,25,33,33,1,33,374,374,100.0,False,1.0,35.0
+uc_irv_mess,soft_mean,train,26,34,34,1,34,370,370,100.0,False,1.0,32.0
+uc_irv_mess,soft_mean,train,27,35,35,1,35,368,368,100.0,False,1.0,16.0
+uc_irv_mess,soft_mean,train,28,36,36,1,36,368,368,100.0,False,1.0,11.0
+uc_irv_mess,soft_mean,train,29,37,37,1,37,362,362,100.0,False,1.0,12.0
+uc_irv_mess,soft_mean,train,30,38,38,1,38,274,274,100.0,False,1.0,21.0
+uc_irv_mess,soft_mean,train,31,39,39,1,39,408,408,100.0,False,1.0,13.0
+uc_irv_mess,soft_mean,train,32,40,41,2,40 41,300,76,25.333333333333332,False,1.0,8.0
+uc_irv_mess,soft_mean,train,33,42,42,1,42,68,68,100.0,False,1.0,4.0
+uc_irv_mess,soft_mean,train,34,43,43,1,43,216,216,100.0,False,1.0,17.0
+uc_irv_mess,soft_mean,train,35,44,44,1,44,190,190,100.0,False,1.0,22.0
+uc_irv_mess,soft_mean,train,36,45,45,1,45,128,128,100.0,False,1.0,9.0
+uc_irv_mess,soft_mean,train,37,46,46,1,46,230,230,100.0,False,1.0,22.0
+uc_irv_mess,soft_mean,train,38,47,47,1,47,228,228,100.0,False,1.0,10.0
+uc_irv_mess,soft_mean,train,39,48,48,1,48,156,156,100.0,False,1.0,13.0
+uc_irv_mess,soft_mean,train,40,49,49,1,49,162,162,100.0,False,1.0,11.0
+uc_irv_mess,soft_mean,train,41,50,50,1,50,182,182,100.0,False,1.0,17.0
+uc_irv_mess,soft_mean,train,42,51,51,1,51,118,118,100.0,False,1.0,10.0
+uc_irv_mess,soft_mean,train,43,52,53,2,52 53,240,52,21.666666666666668,False,1.0,5.0
+uc_irv_mess,soft_mean,train,44,54,54,1,54,178,178,100.0,False,1.0,11.0
+uc_irv_mess,soft_mean,train,45,55,56,2,55 56,314,70,22.29299363057325,False,1.0,7.5
+uc_irv_mess,soft_mean,train,46,57,57,1,57,166,166,100.0,False,1.0,29.0
+uc_irv_mess,soft_mean,train,47,58,58,1,58,156,156,100.0,False,1.0,27.0
+uc_irv_mess,soft_mean,train,48,59,59,1,59,172,172,100.0,False,1.0,18.0
+uc_irv_mess,soft_mean,train,49,60,60,1,60,140,140,100.0,False,1.0,45.0
+uc_irv_mess,soft_mean,train,50,61,61,1,61,230,230,100.0,False,1.0,14.0
+uc_irv_mess,soft_mean,val,51,62,62,1,62,150,150,100.0,False,1.0,35.0
+uc_irv_mess,soft_mean,val,52,63,63,1,63,148,148,100.0,False,1.0,12.0
+uc_irv_mess,soft_mean,val,53,64,64,1,64,84,84,100.0,False,1.0,8.0
+uc_irv_mess,soft_mean,val,54,65,65,1,65,106,106,100.0,False,1.0,7.0
+uc_irv_mess,soft_mean,val,55,66,66,1,66,110,110,100.0,False,1.0,7.0
+uc_irv_mess,soft_mean,val,56,67,67,1,67,128,128,100.0,False,1.0,12.0
+uc_irv_mess,soft_mean,val,57,68,69,2,68 69,308,82,26.623376623376622,False,1.0,18.0
+uc_irv_mess,soft_mean,val,58,70,70,1,70,148,148,100.0,False,1.0,41.0
+uc_irv_mess,soft_mean,test,59,71,71,1,71,98,98,100.0,False,1.0,53.0
+uc_irv_mess,soft_mean,test,60,72,72,1,72,112,112,100.0,False,1.0,9.0
+uc_irv_mess,soft_mean,test,61,73,73,1,73,148,148,100.0,False,1.0,91.0
+uc_irv_mess,soft_mean,test,62,74,74,1,74,108,108,100.0,False,1.0,39.0
+uc_irv_mess,soft_mean,test,63,75,75,1,75,110,110,100.0,False,1.0,7.0
+uc_irv_mess,soft_mean,test,64,76,76,1,76,106,106,100.0,False,1.0,11.0
+uc_irv_mess,soft_mean,test,65,77,77,1,77,78,78,100.0,False,1.0,4.0
+uc_irv_mess,soft_mean,test,66,78,78,1,78,84,84,100.0,False,1.0,38.0
+uc_irv_mess,soft_mean,test,67,79,79,1,79,62,62,100.0,False,1.0,27.0
+uc_irv_mess,soft_mean,test,68,80,80,1,80,60,60,100.0,False,1.0,3.0
+uc_irv_mess,soft_mean,test,69,81,81,1,81,72,72,100.0,False,1.0,8.0
+uc_irv_mess,soft_mean,test,70,82,82,1,82,82,82,100.0,False,1.0,6.0
+uc_irv_mess,soft_mean,test,71,83,83,1,83,116,116,100.0,False,1.0,4.0
+uc_irv_mess,soft_mean,test,72,84,84,1,84,50,50,100.0,False,1.0,4.0
+uc_irv_mess,soft_mean,test,73,85,85,1,85,52,52,100.0,False,1.0,9.0
+uc_irv_mess,soft_mean,test,74,86,86,1,86,42,42,100.0,False,1.0,8.0
+uc_irv_mess,soft_mean,test,75,87,87,1,87,50,50,100.0,False,1.0,5.0
+uc_irv_mess,soft_mean,test,76,88,88,1,88,60,60,100.0,False,1.0,2.0
+uc_irv_mess,mult_b32,train,0,0,0,1,0,4,4,100.0,False,1.0,1.0
+uc_irv_mess,mult_b32,train,1,1,1,1,1,2,2,100.0,False,1.0,1.0
+uc_irv_mess,mult_b32,train,2,2,2,1,2,168,168,100.0,False,1.0,6.0
+uc_irv_mess,mult_b32,train,3,3,3,1,3,528,528,100.0,False,1.0,31.0
+uc_irv_mess,mult_b32,train,4,4,4,1,4,642,642,100.0,False,1.0,40.0
+uc_irv_mess,mult_b32,train,5,5,5,1,5,960,960,100.0,False,1.0,63.0
+uc_irv_mess,mult_b32,train,6,6,7,2,6 7,2302,216,9.383145091225021,False,1.0,23.5
+uc_irv_mess,mult_b32,train,7,8,10,3,8 9 10,5746,940,16.359206404455275,False,1.0,46.5
+uc_irv_mess,mult_b32,train,8,11,12,2,11 12,2940,446,15.170068027210885,False,1.0,19.0
+uc_irv_mess,mult_b32,train,9,13,14,2,13 14,3048,356,11.67979002624672,False,1.0,27.5
+uc_irv_mess,mult_b32,train,10,15,17,3,15 16 17,5074,792,15.60898699251084,False,1.0,42.0
+uc_irv_mess,mult_b32,train,11,18,19,2,18 19,4062,450,11.078286558345642,False,1.0,44.0
+uc_irv_mess,mult_b32,train,12,20,20,1,20,796,796,100.0,False,1.0,41.0
+uc_irv_mess,mult_b32,train,13,21,21,1,21,1232,1232,100.0,False,1.0,14.0
+uc_irv_mess,mult_b32,train,14,22,22,1,22,1280,1280,100.0,False,1.0,15.0
+uc_irv_mess,mult_b32,train,15,23,23,1,23,708,708,100.0,False,1.0,11.0
+uc_irv_mess,mult_b32,train,16,24,24,1,24,918,918,100.0,False,1.0,21.0
+uc_irv_mess,mult_b32,train,17,25,25,1,25,794,794,100.0,False,1.0,59.0
+uc_irv_mess,mult_b32,train,18,26,26,1,26,604,604,100.0,False,1.0,26.0
+uc_irv_mess,mult_b32,train,19,27,27,1,27,524,524,100.0,False,1.0,30.0
+uc_irv_mess,mult_b32,train,20,28,28,1,28,46,46,100.0,False,1.0,2.0
+uc_irv_mess,mult_b32,train,21,29,29,1,29,24,24,100.0,False,1.0,2.0
+uc_irv_mess,mult_b32,train,22,30,30,1,30,16,16,100.0,False,1.0,1.0
+uc_irv_mess,mult_b32,train,23,31,31,1,31,54,54,100.0,False,1.0,2.0
+uc_irv_mess,mult_b32,train,24,32,32,1,32,22,22,100.0,False,1.0,2.0
+uc_irv_mess,mult_b32,train,25,33,33,1,33,374,374,100.0,False,1.0,35.0
+uc_irv_mess,mult_b32,train,26,34,34,1,34,370,370,100.0,False,1.0,32.0
+uc_irv_mess,mult_b32,train,27,35,35,1,35,368,368,100.0,False,1.0,16.0
+uc_irv_mess,mult_b32,train,28,36,36,1,36,368,368,100.0,False,1.0,11.0
+uc_irv_mess,mult_b32,train,29,37,37,1,37,362,362,100.0,False,1.0,12.0
+uc_irv_mess,mult_b32,train,30,38,38,1,38,274,274,100.0,False,1.0,21.0
+uc_irv_mess,mult_b32,train,31,39,39,1,39,408,408,100.0,False,1.0,13.0
+uc_irv_mess,mult_b32,train,32,40,41,2,40 41,300,76,25.333333333333332,False,1.0,8.0
+uc_irv_mess,mult_b32,train,33,42,42,1,42,68,68,100.0,False,1.0,4.0
+uc_irv_mess,mult_b32,train,34,43,43,1,43,216,216,100.0,False,1.0,17.0
+uc_irv_mess,mult_b32,train,35,44,44,1,44,190,190,100.0,False,1.0,22.0
+uc_irv_mess,mult_b32,train,36,45,45,1,45,128,128,100.0,False,1.0,9.0
+uc_irv_mess,mult_b32,train,37,46,47,2,46 47,378,80,21.164021164021165,False,1.0,10.5
+uc_irv_mess,mult_b32,train,38,48,48,1,48,156,156,100.0,False,1.0,13.0
+uc_irv_mess,mult_b32,train,39,49,49,1,49,162,162,100.0,False,1.0,11.0
+uc_irv_mess,mult_b32,train,40,50,50,1,50,182,182,100.0,False,1.0,17.0
+uc_irv_mess,mult_b32,train,41,51,51,1,51,118,118,100.0,False,1.0,10.0
+uc_irv_mess,mult_b32,train,42,52,52,1,52,124,124,100.0,False,1.0,7.0
+uc_irv_mess,mult_b32,train,43,53,53,1,53,168,168,100.0,False,1.0,9.0
+uc_irv_mess,mult_b32,train,44,54,54,1,54,178,178,100.0,False,1.0,11.0
+uc_irv_mess,mult_b32,train,45,55,56,2,55 56,314,70,22.29299363057325,False,1.0,7.5
+uc_irv_mess,mult_b32,train,46,57,57,1,57,166,166,100.0,False,1.0,29.0
+uc_irv_mess,mult_b32,train,47,58,58,1,58,156,156,100.0,False,1.0,27.0
+uc_irv_mess,mult_b32,train,48,59,59,1,59,172,172,100.0,False,1.0,18.0
+uc_irv_mess,mult_b32,train,49,60,60,1,60,140,140,100.0,False,1.0,45.0
+uc_irv_mess,mult_b32,train,50,61,61,1,61,230,230,100.0,False,1.0,14.0
+uc_irv_mess,mult_b32,val,51,62,62,1,62,150,150,100.0,False,1.0,35.0
+uc_irv_mess,mult_b32,val,52,63,63,1,63,148,148,100.0,False,1.0,12.0
+uc_irv_mess,mult_b32,val,53,64,64,1,64,84,84,100.0,False,1.0,8.0
+uc_irv_mess,mult_b32,val,54,65,65,1,65,106,106,100.0,False,1.0,7.0
+uc_irv_mess,mult_b32,val,55,66,66,1,66,110,110,100.0,False,1.0,7.0
+uc_irv_mess,mult_b32,val,56,67,67,1,67,128,128,100.0,False,1.0,12.0
+uc_irv_mess,mult_b32,val,57,68,69,2,68 69,308,82,26.623376623376622,False,1.0,18.0
+uc_irv_mess,mult_b32,val,58,70,70,1,70,148,148,100.0,False,1.0,41.0
+uc_irv_mess,mult_b32,test,59,71,71,1,71,98,98,100.0,False,1.0,53.0
+uc_irv_mess,mult_b32,test,60,72,72,1,72,112,112,100.0,False,1.0,9.0
+uc_irv_mess,mult_b32,test,61,73,73,1,73,148,148,100.0,False,1.0,91.0
+uc_irv_mess,mult_b32,test,62,74,74,1,74,108,108,100.0,False,1.0,39.0
+uc_irv_mess,mult_b32,test,63,75,75,1,75,110,110,100.0,False,1.0,7.0
+uc_irv_mess,mult_b32,test,64,76,76,1,76,106,106,100.0,False,1.0,11.0
+uc_irv_mess,mult_b32,test,65,77,77,1,77,78,78,100.0,False,1.0,4.0
+uc_irv_mess,mult_b32,test,66,78,78,1,78,84,84,100.0,False,1.0,38.0
+uc_irv_mess,mult_b32,test,67,79,79,1,79,62,62,100.0,False,1.0,27.0
+uc_irv_mess,mult_b32,test,68,80,80,1,80,60,60,100.0,False,1.0,3.0
+uc_irv_mess,mult_b32,test,69,81,81,1,81,72,72,100.0,False,1.0,8.0
+uc_irv_mess,mult_b32,test,70,82,82,1,82,82,82,100.0,False,1.0,6.0
+uc_irv_mess,mult_b32,test,71,83,83,1,83,116,116,100.0,False,1.0,4.0
+uc_irv_mess,mult_b32,test,72,84,84,1,84,50,50,100.0,False,1.0,4.0
+uc_irv_mess,mult_b32,test,73,85,85,1,85,52,52,100.0,False,1.0,9.0
+uc_irv_mess,mult_b32,test,74,86,86,1,86,42,42,100.0,False,1.0,8.0
+uc_irv_mess,mult_b32,test,75,87,87,1,87,50,50,100.0,False,1.0,5.0
+uc_irv_mess,mult_b32,test,76,88,88,1,88,60,60,100.0,False,1.0,2.0
+uc_irv_mess,add_b32,train,0,0,0,1,0,4,4,100.0,False,1.0,1.0
+uc_irv_mess,add_b32,train,1,1,1,1,1,2,2,100.0,False,1.0,1.0
+uc_irv_mess,add_b32,train,2,2,2,1,2,168,168,100.0,False,1.0,6.0
+uc_irv_mess,add_b32,train,3,3,3,1,3,528,528,100.0,False,1.0,31.0
+uc_irv_mess,add_b32,train,4,4,4,1,4,642,642,100.0,False,1.0,40.0
+uc_irv_mess,add_b32,train,5,5,5,1,5,960,960,100.0,False,1.0,63.0
+uc_irv_mess,add_b32,train,6,6,6,1,6,1486,1486,100.0,False,1.0,32.0
+uc_irv_mess,add_b32,train,7,7,7,1,7,1032,1032,100.0,False,1.0,45.0
+uc_irv_mess,add_b32,train,8,8,9,2,8 9,4364,504,11.54903758020165,False,1.0,41.5
+uc_irv_mess,add_b32,train,9,10,10,1,10,1950,1950,100.0,False,1.0,59.0
+uc_irv_mess,add_b32,train,10,11,13,3,11 12 13,3930,760,19.338422391857506,False,1.0,35.0
+uc_irv_mess,add_b32,train,11,14,14,1,14,1972,1972,100.0,False,1.0,48.0
+uc_irv_mess,add_b32,train,12,15,17,3,15 16 17,5074,792,15.60898699251084,False,1.0,42.0
+uc_irv_mess,add_b32,train,13,18,18,1,18,2834,2834,100.0,False,1.0,95.0
+uc_irv_mess,add_b32,train,14,19,19,1,19,1678,1678,100.0,False,1.0,37.0
+uc_irv_mess,add_b32,train,15,20,20,1,20,796,796,100.0,False,1.0,41.0
+uc_irv_mess,add_b32,train,16,21,21,1,21,1232,1232,100.0,False,1.0,14.0
+uc_irv_mess,add_b32,train,17,22,22,1,22,1280,1280,100.0,False,1.0,15.0
+uc_irv_mess,add_b32,train,18,23,23,1,23,708,708,100.0,False,1.0,11.0
+uc_irv_mess,add_b32,train,19,24,24,1,24,918,918,100.0,False,1.0,21.0
+uc_irv_mess,add_b32,train,20,25,25,1,25,794,794,100.0,False,1.0,59.0
+uc_irv_mess,add_b32,train,21,26,26,1,26,604,604,100.0,False,1.0,26.0
+uc_irv_mess,add_b32,train,22,27,27,1,27,524,524,100.0,False,1.0,30.0
+uc_irv_mess,add_b32,train,23,28,28,1,28,46,46,100.0,False,1.0,2.0
+uc_irv_mess,add_b32,train,24,29,29,1,29,24,24,100.0,False,1.0,2.0
+uc_irv_mess,add_b32,train,25,30,30,1,30,16,16,100.0,False,1.0,1.0
+uc_irv_mess,add_b32,train,26,31,31,1,31,54,54,100.0,False,1.0,2.0
+uc_irv_mess,add_b32,train,27,32,32,1,32,22,22,100.0,False,1.0,2.0
+uc_irv_mess,add_b32,train,28,33,33,1,33,374,374,100.0,False,1.0,35.0
+uc_irv_mess,add_b32,train,29,34,34,1,34,370,370,100.0,False,1.0,32.0
+uc_irv_mess,add_b32,train,30,35,35,1,35,368,368,100.0,False,1.0,16.0
+uc_irv_mess,add_b32,train,31,36,36,1,36,368,368,100.0,False,1.0,11.0
+uc_irv_mess,add_b32,train,32,37,37,1,37,362,362,100.0,False,1.0,12.0
+uc_irv_mess,add_b32,train,33,38,38,1,38,274,274,100.0,False,1.0,21.0
+uc_irv_mess,add_b32,train,34,39,39,1,39,408,408,100.0,False,1.0,13.0
+uc_irv_mess,add_b32,train,35,40,41,2,40 41,300,76,25.333333333333332,False,1.0,8.0
+uc_irv_mess,add_b32,train,36,42,42,1,42,68,68,100.0,False,1.0,4.0
+uc_irv_mess,add_b32,train,37,43,43,1,43,216,216,100.0,False,1.0,17.0
+uc_irv_mess,add_b32,train,38,44,44,1,44,190,190,100.0,False,1.0,22.0
+uc_irv_mess,add_b32,train,39,45,47,3,45 46 47,444,114,25.675675675675677,False,1.0,13.5
+uc_irv_mess,add_b32,train,40,48,48,1,48,156,156,100.0,False,1.0,13.0
+uc_irv_mess,add_b32,train,41,49,49,1,49,162,162,100.0,False,1.0,11.0
+uc_irv_mess,add_b32,train,42,50,51,2,50 51,242,58,23.96694214876033,False,1.0,9.0
+uc_irv_mess,add_b32,train,43,52,53,2,52 53,240,52,21.666666666666668,False,1.0,5.0
+uc_irv_mess,add_b32,train,44,54,54,1,54,178,178,100.0,False,1.0,11.0
+uc_irv_mess,add_b32,train,45,55,56,2,55 56,314,70,22.29299363057325,False,1.0,7.5
+uc_irv_mess,add_b32,train,46,57,58,2,57 58,272,50,18.38235294117647,False,1.0,21.0
+uc_irv_mess,add_b32,train,47,59,59,1,59,172,172,100.0,False,1.0,18.0
+uc_irv_mess,add_b32,train,48,60,60,1,60,140,140,100.0,False,1.0,45.0
+uc_irv_mess,add_b32,train,49,61,61,1,61,230,230,100.0,False,1.0,14.0
+uc_irv_mess,add_b32,val,50,62,63,2,62 63,252,46,18.253968253968253,False,1.0,13.5
+uc_irv_mess,add_b32,val,51,64,64,1,64,84,84,100.0,False,1.0,8.0
+uc_irv_mess,add_b32,val,52,65,65,1,65,106,106,100.0,False,1.0,7.0
+uc_irv_mess,add_b32,val,53,66,66,1,66,110,110,100.0,False,1.0,7.0
+uc_irv_mess,add_b32,val,54,67,67,1,67,128,128,100.0,False,1.0,12.0
+uc_irv_mess,add_b32,val,55,68,69,2,68 69,308,82,26.623376623376622,False,1.0,18.0
+uc_irv_mess,add_b32,val,56,70,70,1,70,148,148,100.0,False,1.0,41.0
+uc_irv_mess,add_b32,test,57,71,71,1,71,98,98,100.0,False,1.0,53.0
+uc_irv_mess,add_b32,test,58,72,72,1,72,112,112,100.0,False,1.0,9.0
+uc_irv_mess,add_b32,test,59,73,73,1,73,148,148,100.0,False,1.0,91.0
+uc_irv_mess,add_b32,test,60,74,74,1,74,108,108,100.0,False,1.0,39.0
+uc_irv_mess,add_b32,test,61,75,76,2,75 76,186,30,16.129032258064516,False,1.0,4.0
+uc_irv_mess,add_b32,test,62,77,78,2,77 78,134,28,20.895522388059703,False,1.0,4.5
+uc_irv_mess,add_b32,test,63,79,79,1,79,62,62,100.0,False,1.0,27.0
+uc_irv_mess,add_b32,test,64,80,80,1,80,60,60,100.0,False,1.0,3.0
+uc_irv_mess,add_b32,test,65,81,83,3,81 82 83,224,42,18.75,False,1.0,5.0
+uc_irv_mess,add_b32,test,66,84,86,3,84 85 86,112,28,25.0,False,1.0,4.666666507720947
+uc_irv_mess,add_b32,test,67,87,87,1,87,50,50,100.0,False,1.0,5.0
+uc_irv_mess,add_b32,test,68,88,88,1,88,60,60,100.0,False,1.0,2.0
+uc_irv_mess,soft_b32,train,0,0,0,1,0,4,4,100.0,False,1.0,1.0
+uc_irv_mess,soft_b32,train,1,1,1,1,1,2,2,100.0,False,1.0,1.0
+uc_irv_mess,soft_b32,train,2,2,2,1,2,168,168,100.0,False,1.0,6.0
+uc_irv_mess,soft_b32,train,3,3,3,1,3,528,528,100.0,False,1.0,31.0
+uc_irv_mess,soft_b32,train,4,4,4,1,4,642,642,100.0,False,1.0,40.0
+uc_irv_mess,soft_b32,train,5,5,5,1,5,960,960,100.0,False,1.0,63.0
+uc_irv_mess,soft_b32,train,6,6,7,2,6 7,2302,216,9.383145091225021,False,1.0,23.5
+uc_irv_mess,soft_b32,train,7,8,9,2,8 9,4364,504,11.54903758020165,False,1.0,41.5
+uc_irv_mess,soft_b32,train,8,10,12,3,10 11 12,4354,844,19.38447404685347,False,1.0,19.0
+uc_irv_mess,soft_b32,train,9,13,14,2,13 14,3048,356,11.67979002624672,False,1.0,27.5
+uc_irv_mess,soft_b32,train,10,15,17,3,15 16 17,5074,792,15.60898699251084,False,1.0,42.0
+uc_irv_mess,soft_b32,train,11,18,19,2,18 19,4062,450,11.078286558345642,False,1.0,44.0
+uc_irv_mess,soft_b32,train,12,20,20,1,20,796,796,100.0,False,1.0,41.0
+uc_irv_mess,soft_b32,train,13,21,21,1,21,1232,1232,100.0,False,1.0,14.0
+uc_irv_mess,soft_b32,train,14,22,22,1,22,1280,1280,100.0,False,1.0,15.0
+uc_irv_mess,soft_b32,train,15,23,23,1,23,708,708,100.0,False,1.0,11.0
+uc_irv_mess,soft_b32,train,16,24,24,1,24,918,918,100.0,False,1.0,21.0
+uc_irv_mess,soft_b32,train,17,25,25,1,25,794,794,100.0,False,1.0,59.0
+uc_irv_mess,soft_b32,train,18,26,26,1,26,604,604,100.0,False,1.0,26.0
+uc_irv_mess,soft_b32,train,19,27,27,1,27,524,524,100.0,False,1.0,30.0
+uc_irv_mess,soft_b32,train,20,28,28,1,28,46,46,100.0,False,1.0,2.0
+uc_irv_mess,soft_b32,train,21,29,29,1,29,24,24,100.0,False,1.0,2.0
+uc_irv_mess,soft_b32,train,22,30,30,1,30,16,16,100.0,False,1.0,1.0
+uc_irv_mess,soft_b32,train,23,31,31,1,31,54,54,100.0,False,1.0,2.0
+uc_irv_mess,soft_b32,train,24,32,32,1,32,22,22,100.0,False,1.0,2.0
+uc_irv_mess,soft_b32,train,25,33,33,1,33,374,374,100.0,False,1.0,35.0
+uc_irv_mess,soft_b32,train,26,34,34,1,34,370,370,100.0,False,1.0,32.0
+uc_irv_mess,soft_b32,train,27,35,35,1,35,368,368,100.0,False,1.0,16.0
+uc_irv_mess,soft_b32,train,28,36,36,1,36,368,368,100.0,False,1.0,11.0
+uc_irv_mess,soft_b32,train,29,37,37,1,37,362,362,100.0,False,1.0,12.0
+uc_irv_mess,soft_b32,train,30,38,38,1,38,274,274,100.0,False,1.0,21.0
+uc_irv_mess,soft_b32,train,31,39,39,1,39,408,408,100.0,False,1.0,13.0
+uc_irv_mess,soft_b32,train,32,40,41,2,40 41,300,76,25.333333333333332,False,1.0,8.0
+uc_irv_mess,soft_b32,train,33,42,42,1,42,68,68,100.0,False,1.0,4.0
+uc_irv_mess,soft_b32,train,34,43,43,1,43,216,216,100.0,False,1.0,17.0
+uc_irv_mess,soft_b32,train,35,44,44,1,44,190,190,100.0,False,1.0,22.0
+uc_irv_mess,soft_b32,train,36,45,45,1,45,128,128,100.0,False,1.0,9.0
+uc_irv_mess,soft_b32,train,37,46,47,2,46 47,378,80,21.164021164021165,False,1.0,10.5
+uc_irv_mess,soft_b32,train,38,48,48,1,48,156,156,100.0,False,1.0,13.0
+uc_irv_mess,soft_b32,train,39,49,49,1,49,162,162,100.0,False,1.0,11.0
+uc_irv_mess,soft_b32,train,40,50,50,1,50,182,182,100.0,False,1.0,17.0
+uc_irv_mess,soft_b32,train,41,51,51,1,51,118,118,100.0,False,1.0,10.0
+uc_irv_mess,soft_b32,train,42,52,53,2,52 53,240,52,21.666666666666668,False,1.0,5.0
+uc_irv_mess,soft_b32,train,43,54,54,1,54,178,178,100.0,False,1.0,11.0
+uc_irv_mess,soft_b32,train,44,55,55,1,55,128,128,100.0,False,1.0,7.0
+uc_irv_mess,soft_b32,train,45,56,56,1,56,256,256,100.0,False,1.0,11.0
+uc_irv_mess,soft_b32,train,46,57,57,1,57,166,166,100.0,False,1.0,29.0
+uc_irv_mess,soft_b32,train,47,58,58,1,58,156,156,100.0,False,1.0,27.0
+uc_irv_mess,soft_b32,train,48,59,59,1,59,172,172,100.0,False,1.0,18.0
+uc_irv_mess,soft_b32,train,49,60,60,1,60,140,140,100.0,False,1.0,45.0
+uc_irv_mess,soft_b32,train,50,61,61,1,61,230,230,100.0,False,1.0,14.0
+uc_irv_mess,soft_b32,val,51,62,62,1,62,150,150,100.0,False,1.0,35.0
+uc_irv_mess,soft_b32,val,52,63,63,1,63,148,148,100.0,False,1.0,12.0
+uc_irv_mess,soft_b32,val,53,64,64,1,64,84,84,100.0,False,1.0,8.0
+uc_irv_mess,soft_b32,val,54,65,65,1,65,106,106,100.0,False,1.0,7.0
+uc_irv_mess,soft_b32,val,55,66,66,1,66,110,110,100.0,False,1.0,7.0
+uc_irv_mess,soft_b32,val,56,67,67,1,67,128,128,100.0,False,1.0,12.0
+uc_irv_mess,soft_b32,val,57,68,69,2,68 69,308,82,26.623376623376622,False,1.0,18.0
+uc_irv_mess,soft_b32,val,58,70,70,1,70,148,148,100.0,False,1.0,41.0
+uc_irv_mess,soft_b32,test,59,71,71,1,71,98,98,100.0,False,1.0,53.0
+uc_irv_mess,soft_b32,test,60,72,72,1,72,112,112,100.0,False,1.0,9.0
+uc_irv_mess,soft_b32,test,61,73,73,1,73,148,148,100.0,False,1.0,91.0
+uc_irv_mess,soft_b32,test,62,74,74,1,74,108,108,100.0,False,1.0,39.0
+uc_irv_mess,soft_b32,test,63,75,75,1,75,110,110,100.0,False,1.0,7.0
+uc_irv_mess,soft_b32,test,64,76,76,1,76,106,106,100.0,False,1.0,11.0
+uc_irv_mess,soft_b32,test,65,77,77,1,77,78,78,100.0,False,1.0,4.0
+uc_irv_mess,soft_b32,test,66,78,78,1,78,84,84,100.0,False,1.0,38.0
+uc_irv_mess,soft_b32,test,67,79,79,1,79,62,62,100.0,False,1.0,27.0
+uc_irv_mess,soft_b32,test,68,80,80,1,80,60,60,100.0,False,1.0,3.0
+uc_irv_mess,soft_b32,test,69,81,81,1,81,72,72,100.0,False,1.0,8.0
+uc_irv_mess,soft_b32,test,70,82,82,1,82,82,82,100.0,False,1.0,6.0
+uc_irv_mess,soft_b32,test,71,83,83,1,83,116,116,100.0,False,1.0,4.0
+uc_irv_mess,soft_b32,test,72,84,84,1,84,50,50,100.0,False,1.0,4.0
+uc_irv_mess,soft_b32,test,73,85,85,1,85,52,52,100.0,False,1.0,9.0
+uc_irv_mess,soft_b32,test,74,86,86,1,86,42,42,100.0,False,1.0,8.0
+uc_irv_mess,soft_b32,test,75,87,87,1,87,50,50,100.0,False,1.0,5.0
+uc_irv_mess,soft_b32,test,76,88,88,1,88,60,60,100.0,False,1.0,2.0
+autonomous_syst,mult_mean,train,0,0,1,2,0 1,10768,10614,98.56983655274888,False,2.0,2.0
+autonomous_syst,mult_mean,train,1,2,2,1,2,10773,10773,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,2,3,3,1,3,10736,10736,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,3,4,4,1,4,10782,10782,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,4,5,5,1,5,10631,10631,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,5,6,6,1,6,10799,10799,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,6,7,7,1,7,10723,10723,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,7,8,8,1,8,10813,10813,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,8,9,9,1,9,10809,10809,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,9,10,10,1,10,10866,10866,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,10,11,11,1,11,10867,10867,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,11,12,12,1,12,10925,10925,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,12,13,13,1,13,10949,10949,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,13,14,14,1,14,10919,10919,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,14,15,15,1,15,10881,10881,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,15,16,16,1,16,10913,10913,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,16,17,17,1,17,10926,10926,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,17,18,18,1,18,10968,10968,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,18,19,19,1,19,11066,11066,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,19,20,20,1,20,11089,11089,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,20,21,23,3,21 22 23,11246,11090,98.61284012093189,False,2.0,2.0
+autonomous_syst,mult_mean,train,21,24,24,1,24,10924,10924,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,22,25,25,1,25,11153,11153,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,23,26,26,1,26,11133,11133,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,24,27,27,1,27,11548,11548,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,25,28,30,3,28 29 30,11782,11591,98.37888304192836,False,2.0,2.0
+autonomous_syst,mult_mean,train,26,31,31,1,31,11597,11597,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,27,32,32,1,32,11639,11639,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,28,33,33,1,33,11671,11671,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,29,34,34,1,34,11750,11750,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,30,35,37,3,35 36 37,11874,11746,98.92201448543035,False,2.0,2.0
+autonomous_syst,mult_mean,train,31,38,38,1,38,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,32,39,40,2,39 40,11898,11676,98.13414019162884,False,2.0,2.0
+autonomous_syst,mult_mean,train,33,41,41,1,41,11764,11764,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,34,42,44,3,42 43 44,11929,11793,98.8599212004359,False,2.0,2.0
+autonomous_syst,mult_mean,train,35,45,45,1,45,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,36,46,46,1,46,11851,11851,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,37,47,48,2,47 48,11957,11791,98.61169189596052,False,2.0,2.0
+autonomous_syst,mult_mean,train,38,49,51,3,49 50 51,12024,11902,98.9853626081171,False,2.0,2.0
+autonomous_syst,mult_mean,train,39,52,52,1,52,11848,11848,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,40,53,53,1,53,11834,11834,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,41,54,55,2,54 55,11931,11655,97.6866985164697,False,2.0,2.0
+autonomous_syst,mult_mean,train,42,56,57,2,56 57,11946,11808,98.84480160723254,False,2.0,2.0
+autonomous_syst,mult_mean,train,43,58,58,1,58,11756,11756,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,44,59,60,2,59 60,12084,11813,97.75736511089043,False,2.0,2.0
+autonomous_syst,mult_mean,train,45,61,61,1,61,11807,11807,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,46,62,62,1,62,11752,11752,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,47,63,63,1,63,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,48,64,64,1,64,11772,11772,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,49,65,65,1,65,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,50,66,66,1,66,11869,11869,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,51,67,67,1,67,11895,11895,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,train,52,68,68,1,68,11893,11893,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,val,53,69,70,2,69 70,11991,11832,98.67400550412809,False,2.0,2.0
+autonomous_syst,mult_mean,val,54,71,72,2,71 72,12020,11796,98.13643926788686,False,2.0,2.0
+autonomous_syst,mult_mean,val,55,73,73,1,73,11922,11922,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,val,56,74,74,1,74,12000,12000,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,val,57,75,75,1,75,12043,12043,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,val,58,76,76,1,76,12073,12073,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,val,59,77,78,2,77 78,12151,11984,98.6256275203687,False,2.0,2.0
+autonomous_syst,mult_mean,test,60,79,80,2,79 80,12277,12034,98.02068909342674,False,2.0,2.0
+autonomous_syst,mult_mean,test,61,81,81,1,81,12289,12289,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,62,82,83,2,82 83,12497,12048,96.40713771305113,False,2.0,2.0
+autonomous_syst,mult_mean,test,63,84,85,2,84 85,12376,12163,98.27892695539754,False,2.0,2.0
+autonomous_syst,mult_mean,test,64,86,86,1,86,12158,12158,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,65,87,87,1,87,12296,12296,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,66,88,88,1,88,12223,12223,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,67,89,89,1,89,12400,12400,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,68,90,90,1,90,12371,12371,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,69,91,92,2,91 92,12475,12314,98.70941883767534,False,2.0,2.0
+autonomous_syst,mult_mean,test,70,93,93,1,93,12429,12429,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,71,94,94,1,94,12418,12418,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,72,95,95,1,95,12465,12465,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,73,96,96,1,96,12510,12510,100.0,False,2.0,2.0
+autonomous_syst,mult_mean,test,74,97,98,2,97 98,12406,12127,97.75108818313718,False,2.0,2.0
+autonomous_syst,mult_mean,test,75,99,99,1,99,12655,12655,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,0,0,1,2,0 1,10768,10614,98.56983655274888,False,2.0,2.0
+autonomous_syst,add_mean,train,1,2,2,1,2,10773,10773,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,2,3,3,1,3,10736,10736,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,3,4,4,1,4,10782,10782,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,4,5,5,1,5,10631,10631,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,5,6,6,1,6,10799,10799,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,6,7,7,1,7,10723,10723,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,7,8,8,1,8,10813,10813,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,8,9,9,1,9,10809,10809,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,9,10,10,1,10,10866,10866,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,10,11,11,1,11,10867,10867,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,11,12,12,1,12,10925,10925,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,12,13,13,1,13,10949,10949,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,13,14,14,1,14,10919,10919,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,14,15,15,1,15,10881,10881,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,15,16,16,1,16,10913,10913,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,16,17,17,1,17,10926,10926,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,17,18,18,1,18,10968,10968,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,18,19,19,1,19,11066,11066,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,19,20,20,1,20,11089,11089,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,20,21,23,3,21 22 23,11246,11090,98.61284012093189,False,2.0,2.0
+autonomous_syst,add_mean,train,21,24,24,1,24,10924,10924,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,22,25,25,1,25,11153,11153,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,23,26,26,1,26,11133,11133,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,24,27,27,1,27,11548,11548,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,25,28,30,3,28 29 30,11782,11591,98.37888304192836,False,2.0,2.0
+autonomous_syst,add_mean,train,26,31,31,1,31,11597,11597,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,27,32,32,1,32,11639,11639,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,28,33,33,1,33,11671,11671,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,29,34,34,1,34,11750,11750,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,30,35,37,3,35 36 37,11874,11746,98.92201448543035,False,2.0,2.0
+autonomous_syst,add_mean,train,31,38,38,1,38,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,32,39,40,2,39 40,11898,11676,98.13414019162884,False,2.0,2.0
+autonomous_syst,add_mean,train,33,41,41,1,41,11764,11764,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,34,42,44,3,42 43 44,11929,11793,98.8599212004359,False,2.0,2.0
+autonomous_syst,add_mean,train,35,45,45,1,45,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,36,46,46,1,46,11851,11851,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,37,47,48,2,47 48,11957,11791,98.61169189596052,False,2.0,2.0
+autonomous_syst,add_mean,train,38,49,51,3,49 50 51,12024,11902,98.9853626081171,False,2.0,2.0
+autonomous_syst,add_mean,train,39,52,52,1,52,11848,11848,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,40,53,53,1,53,11834,11834,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,41,54,55,2,54 55,11931,11655,97.6866985164697,False,2.0,2.0
+autonomous_syst,add_mean,train,42,56,57,2,56 57,11946,11808,98.84480160723254,False,2.0,2.0
+autonomous_syst,add_mean,train,43,58,58,1,58,11756,11756,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,44,59,60,2,59 60,12084,11813,97.75736511089043,False,2.0,2.0
+autonomous_syst,add_mean,train,45,61,61,1,61,11807,11807,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,46,62,62,1,62,11752,11752,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,47,63,63,1,63,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,48,64,64,1,64,11772,11772,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,49,65,65,1,65,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,50,66,66,1,66,11869,11869,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,51,67,67,1,67,11895,11895,100.0,False,2.0,2.0
+autonomous_syst,add_mean,train,52,68,68,1,68,11893,11893,100.0,False,2.0,2.0
+autonomous_syst,add_mean,val,53,69,70,2,69 70,11991,11832,98.67400550412809,False,2.0,2.0
+autonomous_syst,add_mean,val,54,71,72,2,71 72,12020,11796,98.13643926788686,False,2.0,2.0
+autonomous_syst,add_mean,val,55,73,73,1,73,11922,11922,100.0,False,2.0,2.0
+autonomous_syst,add_mean,val,56,74,74,1,74,12000,12000,100.0,False,2.0,2.0
+autonomous_syst,add_mean,val,57,75,75,1,75,12043,12043,100.0,False,2.0,2.0
+autonomous_syst,add_mean,val,58,76,76,1,76,12073,12073,100.0,False,2.0,2.0
+autonomous_syst,add_mean,val,59,77,78,2,77 78,12151,11984,98.6256275203687,False,2.0,2.0
+autonomous_syst,add_mean,test,60,79,80,2,79 80,12277,12034,98.02068909342674,False,2.0,2.0
+autonomous_syst,add_mean,test,61,81,81,1,81,12289,12289,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,62,82,83,2,82 83,12497,12048,96.40713771305113,False,2.0,2.0
+autonomous_syst,add_mean,test,63,84,85,2,84 85,12376,12163,98.27892695539754,False,2.0,2.0
+autonomous_syst,add_mean,test,64,86,86,1,86,12158,12158,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,65,87,87,1,87,12296,12296,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,66,88,88,1,88,12223,12223,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,67,89,89,1,89,12400,12400,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,68,90,90,1,90,12371,12371,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,69,91,92,2,91 92,12475,12314,98.70941883767534,False,2.0,2.0
+autonomous_syst,add_mean,test,70,93,93,1,93,12429,12429,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,71,94,94,1,94,12418,12418,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,72,95,95,1,95,12465,12465,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,73,96,96,1,96,12510,12510,100.0,False,2.0,2.0
+autonomous_syst,add_mean,test,74,97,98,2,97 98,12406,12127,97.75108818313718,False,2.0,2.0
+autonomous_syst,add_mean,test,75,99,99,1,99,12655,12655,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,0,0,1,2,0 1,10768,10614,98.56983655274888,False,2.0,2.0
+autonomous_syst,soft_mean,train,1,2,2,1,2,10773,10773,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,2,3,3,1,3,10736,10736,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,3,4,4,1,4,10782,10782,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,4,5,5,1,5,10631,10631,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,5,6,6,1,6,10799,10799,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,6,7,7,1,7,10723,10723,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,7,8,8,1,8,10813,10813,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,8,9,9,1,9,10809,10809,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,9,10,10,1,10,10866,10866,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,10,11,11,1,11,10867,10867,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,11,12,12,1,12,10925,10925,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,12,13,13,1,13,10949,10949,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,13,14,14,1,14,10919,10919,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,14,15,15,1,15,10881,10881,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,15,16,16,1,16,10913,10913,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,16,17,17,1,17,10926,10926,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,17,18,18,1,18,10968,10968,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,18,19,19,1,19,11066,11066,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,19,20,20,1,20,11089,11089,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,20,21,23,3,21 22 23,11246,11090,98.61284012093189,False,2.0,2.0
+autonomous_syst,soft_mean,train,21,24,24,1,24,10924,10924,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,22,25,25,1,25,11153,11153,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,23,26,26,1,26,11133,11133,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,24,27,27,1,27,11548,11548,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,25,28,30,3,28 29 30,11782,11591,98.37888304192836,False,2.0,2.0
+autonomous_syst,soft_mean,train,26,31,31,1,31,11597,11597,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,27,32,32,1,32,11639,11639,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,28,33,33,1,33,11671,11671,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,29,34,34,1,34,11750,11750,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,30,35,37,3,35 36 37,11874,11746,98.92201448543035,False,2.0,2.0
+autonomous_syst,soft_mean,train,31,38,38,1,38,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,32,39,40,2,39 40,11898,11676,98.13414019162884,False,2.0,2.0
+autonomous_syst,soft_mean,train,33,41,41,1,41,11764,11764,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,34,42,44,3,42 43 44,11929,11793,98.8599212004359,False,2.0,2.0
+autonomous_syst,soft_mean,train,35,45,45,1,45,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,36,46,46,1,46,11851,11851,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,37,47,48,2,47 48,11957,11791,98.61169189596052,False,2.0,2.0
+autonomous_syst,soft_mean,train,38,49,51,3,49 50 51,12024,11902,98.9853626081171,False,2.0,2.0
+autonomous_syst,soft_mean,train,39,52,52,1,52,11848,11848,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,40,53,53,1,53,11834,11834,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,41,54,55,2,54 55,11931,11655,97.6866985164697,False,2.0,2.0
+autonomous_syst,soft_mean,train,42,56,57,2,56 57,11946,11808,98.84480160723254,False,2.0,2.0
+autonomous_syst,soft_mean,train,43,58,58,1,58,11756,11756,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,44,59,60,2,59 60,12084,11813,97.75736511089043,False,2.0,2.0
+autonomous_syst,soft_mean,train,45,61,61,1,61,11807,11807,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,46,62,62,1,62,11752,11752,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,47,63,63,1,63,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,48,64,64,1,64,11772,11772,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,49,65,65,1,65,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,50,66,66,1,66,11869,11869,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,51,67,67,1,67,11895,11895,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,train,52,68,68,1,68,11893,11893,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,val,53,69,70,2,69 70,11991,11832,98.67400550412809,False,2.0,2.0
+autonomous_syst,soft_mean,val,54,71,72,2,71 72,12020,11796,98.13643926788686,False,2.0,2.0
+autonomous_syst,soft_mean,val,55,73,73,1,73,11922,11922,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,val,56,74,74,1,74,12000,12000,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,val,57,75,75,1,75,12043,12043,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,val,58,76,76,1,76,12073,12073,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,val,59,77,78,2,77 78,12151,11984,98.6256275203687,False,2.0,2.0
+autonomous_syst,soft_mean,test,60,79,80,2,79 80,12277,12034,98.02068909342674,False,2.0,2.0
+autonomous_syst,soft_mean,test,61,81,81,1,81,12289,12289,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,62,82,83,2,82 83,12497,12048,96.40713771305113,False,2.0,2.0
+autonomous_syst,soft_mean,test,63,84,85,2,84 85,12376,12163,98.27892695539754,False,2.0,2.0
+autonomous_syst,soft_mean,test,64,86,86,1,86,12158,12158,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,65,87,87,1,87,12296,12296,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,66,88,88,1,88,12223,12223,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,67,89,89,1,89,12400,12400,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,68,90,90,1,90,12371,12371,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,69,91,92,2,91 92,12475,12314,98.70941883767534,False,2.0,2.0
+autonomous_syst,soft_mean,test,70,93,93,1,93,12429,12429,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,71,94,94,1,94,12418,12418,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,72,95,95,1,95,12465,12465,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,73,96,96,1,96,12510,12510,100.0,False,2.0,2.0
+autonomous_syst,soft_mean,test,74,97,98,2,97 98,12406,12127,97.75108818313718,False,2.0,2.0
+autonomous_syst,soft_mean,test,75,99,99,1,99,12655,12655,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,0,0,1,2,0 1,10768,10614,98.56983655274888,False,2.0,2.0
+autonomous_syst,mult_b32,train,1,2,2,1,2,10773,10773,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,2,3,3,1,3,10736,10736,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,3,4,4,1,4,10782,10782,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,4,5,5,1,5,10631,10631,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,5,6,6,1,6,10799,10799,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,6,7,7,1,7,10723,10723,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,7,8,8,1,8,10813,10813,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,8,9,9,1,9,10809,10809,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,9,10,10,1,10,10866,10866,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,10,11,11,1,11,10867,10867,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,11,12,12,1,12,10925,10925,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,12,13,13,1,13,10949,10949,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,13,14,14,1,14,10919,10919,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,14,15,15,1,15,10881,10881,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,15,16,16,1,16,10913,10913,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,16,17,17,1,17,10926,10926,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,17,18,18,1,18,10968,10968,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,18,19,19,1,19,11066,11066,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,19,20,20,1,20,11089,11089,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,20,21,23,3,21 22 23,11246,11090,98.61284012093189,False,2.0,2.0
+autonomous_syst,mult_b32,train,21,24,24,1,24,10924,10924,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,22,25,25,1,25,11153,11153,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,23,26,26,1,26,11133,11133,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,24,27,27,1,27,11548,11548,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,25,28,30,3,28 29 30,11782,11591,98.37888304192836,False,2.0,2.0
+autonomous_syst,mult_b32,train,26,31,31,1,31,11597,11597,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,27,32,32,1,32,11639,11639,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,28,33,33,1,33,11671,11671,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,29,34,34,1,34,11750,11750,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,30,35,37,3,35 36 37,11874,11746,98.92201448543035,False,2.0,2.0
+autonomous_syst,mult_b32,train,31,38,38,1,38,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,32,39,40,2,39 40,11898,11676,98.13414019162884,False,2.0,2.0
+autonomous_syst,mult_b32,train,33,41,41,1,41,11764,11764,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,34,42,44,3,42 43 44,11929,11793,98.8599212004359,False,2.0,2.0
+autonomous_syst,mult_b32,train,35,45,45,1,45,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,36,46,46,1,46,11851,11851,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,37,47,48,2,47 48,11957,11791,98.61169189596052,False,2.0,2.0
+autonomous_syst,mult_b32,train,38,49,51,3,49 50 51,12024,11902,98.9853626081171,False,2.0,2.0
+autonomous_syst,mult_b32,train,39,52,52,1,52,11848,11848,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,40,53,53,1,53,11834,11834,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,41,54,55,2,54 55,11931,11655,97.6866985164697,False,2.0,2.0
+autonomous_syst,mult_b32,train,42,56,57,2,56 57,11946,11808,98.84480160723254,False,2.0,2.0
+autonomous_syst,mult_b32,train,43,58,58,1,58,11756,11756,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,44,59,60,2,59 60,12084,11813,97.75736511089043,False,2.0,2.0
+autonomous_syst,mult_b32,train,45,61,61,1,61,11807,11807,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,46,62,62,1,62,11752,11752,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,47,63,63,1,63,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,48,64,64,1,64,11772,11772,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,49,65,65,1,65,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,50,66,66,1,66,11869,11869,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,51,67,67,1,67,11895,11895,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,train,52,68,68,1,68,11893,11893,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,val,53,69,70,2,69 70,11991,11832,98.67400550412809,False,2.0,2.0
+autonomous_syst,mult_b32,val,54,71,72,2,71 72,12020,11796,98.13643926788686,False,2.0,2.0
+autonomous_syst,mult_b32,val,55,73,73,1,73,11922,11922,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,val,56,74,74,1,74,12000,12000,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,val,57,75,75,1,75,12043,12043,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,val,58,76,76,1,76,12073,12073,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,val,59,77,78,2,77 78,12151,11984,98.6256275203687,False,2.0,2.0
+autonomous_syst,mult_b32,test,60,79,80,2,79 80,12277,12034,98.02068909342674,False,2.0,2.0
+autonomous_syst,mult_b32,test,61,81,81,1,81,12289,12289,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,62,82,83,2,82 83,12497,12048,96.40713771305113,False,2.0,2.0
+autonomous_syst,mult_b32,test,63,84,85,2,84 85,12376,12163,98.27892695539754,False,2.0,2.0
+autonomous_syst,mult_b32,test,64,86,86,1,86,12158,12158,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,65,87,87,1,87,12296,12296,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,66,88,88,1,88,12223,12223,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,67,89,89,1,89,12400,12400,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,68,90,90,1,90,12371,12371,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,69,91,92,2,91 92,12475,12314,98.70941883767534,False,2.0,2.0
+autonomous_syst,mult_b32,test,70,93,93,1,93,12429,12429,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,71,94,94,1,94,12418,12418,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,72,95,95,1,95,12465,12465,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,73,96,96,1,96,12510,12510,100.0,False,2.0,2.0
+autonomous_syst,mult_b32,test,74,97,98,2,97 98,12406,12127,97.75108818313718,False,2.0,2.0
+autonomous_syst,mult_b32,test,75,99,99,1,99,12655,12655,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,0,0,1,2,0 1,10768,10614,98.56983655274888,False,2.0,2.0
+autonomous_syst,add_b32,train,1,2,2,1,2,10773,10773,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,2,3,3,1,3,10736,10736,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,3,4,4,1,4,10782,10782,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,4,5,5,1,5,10631,10631,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,5,6,6,1,6,10799,10799,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,6,7,7,1,7,10723,10723,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,7,8,8,1,8,10813,10813,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,8,9,9,1,9,10809,10809,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,9,10,10,1,10,10866,10866,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,10,11,11,1,11,10867,10867,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,11,12,12,1,12,10925,10925,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,12,13,13,1,13,10949,10949,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,13,14,14,1,14,10919,10919,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,14,15,15,1,15,10881,10881,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,15,16,16,1,16,10913,10913,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,16,17,17,1,17,10926,10926,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,17,18,18,1,18,10968,10968,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,18,19,19,1,19,11066,11066,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,19,20,20,1,20,11089,11089,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,20,21,23,3,21 22 23,11246,11090,98.61284012093189,False,2.0,2.0
+autonomous_syst,add_b32,train,21,24,24,1,24,10924,10924,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,22,25,25,1,25,11153,11153,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,23,26,26,1,26,11133,11133,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,24,27,27,1,27,11548,11548,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,25,28,30,3,28 29 30,11782,11591,98.37888304192836,False,2.0,2.0
+autonomous_syst,add_b32,train,26,31,31,1,31,11597,11597,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,27,32,32,1,32,11639,11639,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,28,33,33,1,33,11671,11671,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,29,34,34,1,34,11750,11750,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,30,35,37,3,35 36 37,11874,11746,98.92201448543035,False,2.0,2.0
+autonomous_syst,add_b32,train,31,38,38,1,38,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,32,39,40,2,39 40,11898,11676,98.13414019162884,False,2.0,2.0
+autonomous_syst,add_b32,train,33,41,41,1,41,11764,11764,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,34,42,44,3,42 43 44,11929,11793,98.8599212004359,False,2.0,2.0
+autonomous_syst,add_b32,train,35,45,45,1,45,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,36,46,46,1,46,11851,11851,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,37,47,48,2,47 48,11957,11791,98.61169189596052,False,2.0,2.0
+autonomous_syst,add_b32,train,38,49,51,3,49 50 51,12024,11902,98.9853626081171,False,2.0,2.0
+autonomous_syst,add_b32,train,39,52,52,1,52,11848,11848,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,40,53,53,1,53,11834,11834,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,41,54,54,1,54,11710,11710,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,42,55,57,3,55 56 57,12000,11887,99.05833333333334,False,2.0,2.0
+autonomous_syst,add_b32,train,43,58,58,1,58,11756,11756,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,44,59,60,2,59 60,12084,11813,97.75736511089043,False,2.0,2.0
+autonomous_syst,add_b32,train,45,61,61,1,61,11807,11807,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,46,62,62,1,62,11752,11752,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,47,63,63,1,63,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,48,64,64,1,64,11772,11772,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,49,65,65,1,65,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,50,66,66,1,66,11869,11869,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,51,67,67,1,67,11895,11895,100.0,False,2.0,2.0
+autonomous_syst,add_b32,train,52,68,68,1,68,11893,11893,100.0,False,2.0,2.0
+autonomous_syst,add_b32,val,53,69,70,2,69 70,11991,11832,98.67400550412809,False,2.0,2.0
+autonomous_syst,add_b32,val,54,71,72,2,71 72,12020,11796,98.13643926788686,False,2.0,2.0
+autonomous_syst,add_b32,val,55,73,73,1,73,11922,11922,100.0,False,2.0,2.0
+autonomous_syst,add_b32,val,56,74,74,1,74,12000,12000,100.0,False,2.0,2.0
+autonomous_syst,add_b32,val,57,75,75,1,75,12043,12043,100.0,False,2.0,2.0
+autonomous_syst,add_b32,val,58,76,76,1,76,12073,12073,100.0,False,2.0,2.0
+autonomous_syst,add_b32,val,59,77,78,2,77 78,12151,11984,98.6256275203687,False,2.0,2.0
+autonomous_syst,add_b32,test,60,79,80,2,79 80,12277,12034,98.02068909342674,False,2.0,2.0
+autonomous_syst,add_b32,test,61,81,81,1,81,12289,12289,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,62,82,82,1,82,12309,12309,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,63,83,83,1,83,12236,12236,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,64,84,85,2,84 85,12376,12163,98.27892695539754,False,2.0,2.0
+autonomous_syst,add_b32,test,65,86,86,1,86,12158,12158,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,66,87,87,1,87,12296,12296,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,67,88,88,1,88,12223,12223,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,68,89,89,1,89,12400,12400,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,69,90,90,1,90,12371,12371,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,70,91,92,2,91 92,12475,12314,98.70941883767534,False,2.0,2.0
+autonomous_syst,add_b32,test,71,93,93,1,93,12429,12429,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,72,94,94,1,94,12418,12418,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,73,95,95,1,95,12465,12465,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,74,96,96,1,96,12510,12510,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,75,97,97,1,97,12319,12319,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,76,98,98,1,98,12214,12214,100.0,False,2.0,2.0
+autonomous_syst,add_b32,test,77,99,99,1,99,12655,12655,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,0,0,1,2,0 1,10768,10614,98.56983655274888,False,2.0,2.0
+autonomous_syst,soft_b32,train,1,2,2,1,2,10773,10773,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,2,3,3,1,3,10736,10736,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,3,4,4,1,4,10782,10782,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,4,5,5,1,5,10631,10631,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,5,6,6,1,6,10799,10799,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,6,7,7,1,7,10723,10723,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,7,8,8,1,8,10813,10813,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,8,9,9,1,9,10809,10809,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,9,10,10,1,10,10866,10866,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,10,11,11,1,11,10867,10867,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,11,12,12,1,12,10925,10925,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,12,13,13,1,13,10949,10949,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,13,14,14,1,14,10919,10919,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,14,15,15,1,15,10881,10881,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,15,16,16,1,16,10913,10913,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,16,17,17,1,17,10926,10926,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,17,18,18,1,18,10968,10968,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,18,19,19,1,19,11066,11066,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,19,20,20,1,20,11089,11089,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,20,21,23,3,21 22 23,11246,11090,98.61284012093189,False,2.0,2.0
+autonomous_syst,soft_b32,train,21,24,24,1,24,10924,10924,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,22,25,25,1,25,11153,11153,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,23,26,26,1,26,11133,11133,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,24,27,27,1,27,11548,11548,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,25,28,30,3,28 29 30,11782,11591,98.37888304192836,False,2.0,2.0
+autonomous_syst,soft_b32,train,26,31,31,1,31,11597,11597,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,27,32,32,1,32,11639,11639,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,28,33,33,1,33,11671,11671,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,29,34,34,1,34,11750,11750,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,30,35,37,3,35 36 37,11874,11746,98.92201448543035,False,2.0,2.0
+autonomous_syst,soft_b32,train,31,38,38,1,38,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,32,39,40,2,39 40,11898,11676,98.13414019162884,False,2.0,2.0
+autonomous_syst,soft_b32,train,33,41,41,1,41,11764,11764,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,34,42,44,3,42 43 44,11929,11793,98.8599212004359,False,2.0,2.0
+autonomous_syst,soft_b32,train,35,45,45,1,45,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,36,46,46,1,46,11851,11851,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,37,47,48,2,47 48,11957,11791,98.61169189596052,False,2.0,2.0
+autonomous_syst,soft_b32,train,38,49,51,3,49 50 51,12024,11902,98.9853626081171,False,2.0,2.0
+autonomous_syst,soft_b32,train,39,52,52,1,52,11848,11848,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,40,53,53,1,53,11834,11834,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,41,54,55,2,54 55,11931,11655,97.6866985164697,False,2.0,2.0
+autonomous_syst,soft_b32,train,42,56,57,2,56 57,11946,11808,98.84480160723254,False,2.0,2.0
+autonomous_syst,soft_b32,train,43,58,58,1,58,11756,11756,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,44,59,60,2,59 60,12084,11813,97.75736511089043,False,2.0,2.0
+autonomous_syst,soft_b32,train,45,61,61,1,61,11807,11807,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,46,62,62,1,62,11752,11752,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,47,63,63,1,63,11711,11711,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,48,64,64,1,64,11772,11772,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,49,65,65,1,65,11823,11823,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,50,66,66,1,66,11869,11869,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,51,67,67,1,67,11895,11895,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,train,52,68,68,1,68,11893,11893,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,val,53,69,70,2,69 70,11991,11832,98.67400550412809,False,2.0,2.0
+autonomous_syst,soft_b32,val,54,71,72,2,71 72,12020,11796,98.13643926788686,False,2.0,2.0
+autonomous_syst,soft_b32,val,55,73,73,1,73,11922,11922,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,val,56,74,74,1,74,12000,12000,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,val,57,75,75,1,75,12043,12043,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,val,58,76,76,1,76,12073,12073,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,val,59,77,78,2,77 78,12151,11984,98.6256275203687,False,2.0,2.0
+autonomous_syst,soft_b32,test,60,79,80,2,79 80,12277,12034,98.02068909342674,False,2.0,2.0
+autonomous_syst,soft_b32,test,61,81,81,1,81,12289,12289,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,62,82,83,2,82 83,12497,12048,96.40713771305113,False,2.0,2.0
+autonomous_syst,soft_b32,test,63,84,85,2,84 85,12376,12163,98.27892695539754,False,2.0,2.0
+autonomous_syst,soft_b32,test,64,86,86,1,86,12158,12158,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,65,87,87,1,87,12296,12296,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,66,88,88,1,88,12223,12223,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,67,89,89,1,89,12400,12400,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,68,90,90,1,90,12371,12371,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,69,91,92,2,91 92,12475,12314,98.70941883767534,False,2.0,2.0
+autonomous_syst,soft_b32,test,70,93,93,1,93,12429,12429,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,71,94,94,1,94,12418,12418,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,72,95,95,1,95,12465,12465,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,73,96,96,1,96,12510,12510,100.0,False,2.0,2.0
+autonomous_syst,soft_b32,test,74,97,98,2,97 98,12406,12127,97.75108818313718,False,2.0,2.0
+autonomous_syst,soft_b32,test,75,99,99,1,99,12655,12655,100.0,False,2.0,2.0

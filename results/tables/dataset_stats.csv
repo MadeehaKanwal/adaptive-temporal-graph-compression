@@ -1,0 +1,6 @@
+Dataset,#Snapshots,#Nodes (total),#Nodes ever active,"#Edges (total, temporal)","#Unique edges (u,v)",Avg nodes / snapshot,Avg edges / snapshot,Node features,Edge features,Persistent nodes / pair (mean ± std),% of V_t persisting,Births / pair (mean ± std),Deaths / pair (mean ± std),Node Jaccard (mean ± std),Node Jaccard (min / max),#Empty snapshots
+sbm50,50,1000,1000,4870863,130415,1000.0,97417.3,1-hot out-degree (dim 162),"None (unweighted, all 1)",1000.0 ± 0.0,100.0%,0.0 ± 0.0,0.0 ± 0.0,1.000 ± 0.000,1.000 / 1.000,0
+bitcoinotc,138,5881,5881,47424,42984,146.8,343.7,1-hot out-degree (dim 145),"Scalar weight = #ratings per (u,v,t) (1-2); rating sign kept as label, not input",56.3 ± 41.6,37.4%,91.4 ± 69.5,91.5 ± 71.5,0.227 ± 0.052,0.080 / 0.367,0
+bitcoinalpha,137,3783,3783,31792,28248,106.7,232.1,1-hot out-degree (dim 67),"Scalar weight = #ratings per (u,v,t) (1-2); rating sign kept as label, not input",43.1 ± 34.6,39.5%,64.3 ± 50.8,64.3 ± 53.7,0.238 ± 0.057,0.059 / 0.348,0
+uc_irv_mess,89,1899,1899,119670,27676,178.2,505.6,1-hot out-degree (dim 167),"None (unweighted, all 1)",102.1 ± 115.2,47.4%,78.1 ± 60.1,77.8 ± 63.5,0.318 ± 0.129,0.000 / 0.546,0
+autonomous_syst,100,7716,3569,2335784,15592,3196.3,11678.9,1-hot out-degree (dim 691),"None (unweighted, all 1)",3183.5 ± 102.2,99.7%,14.7 ± 10.4,11.1 ± 9.2,0.992 ± 0.005,0.963 / 0.997,0

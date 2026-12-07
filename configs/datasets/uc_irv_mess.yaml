@@ -1,0 +1,4 @@
+name: uc_irv_mess
+original_yaml: {egcn_o: parameters_uc_irv_mess_egcn_o.yaml, egcn_h: parameters_uc_irv_mess_egcn_h.yaml}
+overrides:
+  uc_irc_args: {folder: data/raw}

@@ -1,0 +1,11 @@
+dataset,config,group_size,present_in,edges,pct_of_union
+autonomous_syst,mult_b32,3,3,57272,97.31033896865178
+autonomous_syst,mult_b32,3,2,850,1.4442273383739699
+autonomous_syst,mult_b32,3,1,733,1.2454336929742589
+autonomous_syst,mult_b32,2,2,165655,98.15022189042345
+autonomous_syst,mult_b32,2,1,3122,1.8497781095765418
+bitcoinotc,mult_b32,3,3,0,0.0
+bitcoinotc,mult_b32,3,2,142,2.6681698609545283
+bitcoinotc,mult_b32,3,1,5180,97.33183013904546
+bitcoinotc,mult_b32,2,2,234,1.9581589958158996
+bitcoinotc,mult_b32,2,1,11716,98.0418410041841

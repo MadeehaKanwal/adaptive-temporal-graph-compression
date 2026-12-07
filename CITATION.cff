@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below. This is a graduate course project, not a peer-reviewed publication."
+title: "Temporal Graph Learning via Adaptive Snapshot Compression"
+type: software
+authors:
+  - family-names: Kanwal
+    given-names: Madeeha
+repository-code: "https://github.com/MadeehaKanwal/adaptive-temporal-graph-compression"
+date-released: "2026-12-07"
+version: "1.0.0"
+keywords:
+  - temporal graphs
+  - dynamic graph neural networks
+  - EvolveGCN
+  - BGRL
+  - link prediction
+  - graph compression
+references:
+  - type: conference-paper
+    title: "EvolveGCN: Evolving Graph Convolutional Networks for Dynamic Graphs"
+    authors:
+      - family-names: Pareja
+        given-names: Aldo
+      - name: "et al."
+    conference:
+      name: "AAAI Conference on Artificial Intelligence"
+    year: 2020
+  - type: conference-paper
+    title: "Large-Scale Representation Learning on Graphs via Bootstrapping"
+    authors:
+      - family-names: Thakoor
+        given-names: Shantanu
+      - name: "et al."
+    conference:
+      name: "International Conference on Learning Representations"
+    year: 2022

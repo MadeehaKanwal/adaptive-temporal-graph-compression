@@ -1,0 +1,6 @@
+# Original configs are consumed verbatim; only the overrides below differ.
+name: bitcoinotc
+original_yaml: {egcn_o: parameters_bitcoin_otc_linkpred_egcn_o.yaml, egcn_h: parameters_bitcoin_otc_linkpred_egcn_h.yaml}
+overrides:
+  data: bitcoinotc            # the shipped YAMLs say `data: bitcoinalpha` but only define bitcoinotc_args: upstream typo
+  bitcoinotc_args: {folder: data/raw}

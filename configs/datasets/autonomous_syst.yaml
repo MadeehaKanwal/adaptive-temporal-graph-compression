@@ -1,0 +1,4 @@
+name: autonomous_syst
+original_yaml: {egcn_o: parameters_auto_syst_egcn_o.yaml, egcn_h: parameters_auto_syst_egcn_h.yaml}
+overrides:
+  aut_sys_args: {folder: data/raw}

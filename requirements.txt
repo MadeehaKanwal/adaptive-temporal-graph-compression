@@ -1,0 +1,12 @@
+# Versions of the environment that produced the reported results
+# (Python 3.10.12, Ubuntu 22.04, CUDA 12.4 wheels, NVIDIA L40S). Install PyTorch first, see README.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+torch-geometric==2.8.0
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+PyYAML==6.0.2   # research env used the Ubuntu system package 5.4.1, which pip can no longer build; only yaml.safe_load is used
+pytest==9.2.0

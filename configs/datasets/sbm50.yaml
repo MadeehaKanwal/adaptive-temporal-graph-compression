@@ -1,0 +1,4 @@
+name: sbm50
+original_yaml: {egcn_o: parameters_sbm_egcn_o.yaml, egcn_h: parameters_sbm_egcn_h.yaml}
+overrides:
+  sbm50_args: {folder: data/raw}

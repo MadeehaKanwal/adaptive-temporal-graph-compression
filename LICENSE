@@ -1,0 +1,26 @@
+Copyright (c) 2026 Madeeha Kanwal. All rights reserved.
+
+This repository contains material under two different terms.
+
+1. ORIGINAL WORK OF MADEEHA KANWAL -- ALL RIGHTS RESERVED
+
+   Everything not listed in section 2, including bgrl/, compression/, windowing/, data/, evaluation/,
+   models/trainer.py, scripts/, tests/, run_experiments.py, paths.py, configs/datasets/,
+   configs/published_baselines.yaml, the documentation, and the files in reference/ and results/.
+
+   No license is granted for this material. It is made publicly visible so that the results of the
+   course project "Temporal Graph Learning via Adaptive Snapshot Compression" (CSC 8851, Fall 2026)
+   can be inspected and verified. GitHub's Terms of Service allow viewing and forking this public
+   repository on GitHub; any other copying, modification or redistribution requires the author's
+   written permission. The same applies to the BGRL checkpoint files published as release assets.
+
+2. THIRD-PARTY MATERIAL -- APACHE LICENSE 2.0
+
+   Files copied, with or without modification, from EvolveGCN (Pareja et al., AAAI 2020;
+   https://github.com/IBM/EvolveGCN, commit 9086906) remain under the Apache License, Version 2.0:
+
+     original/*.py, models/egcn_o.py, models/egcn_h.py, models/classifier.py,
+     configs/original_yaml/*.yaml, and the SBM50 data archive published as a release asset.
+
+   The full license text is in original/LICENSE. Modifications are stated in each modified file and in
+   NOTICE. Nothing in section 1 restricts the rights granted by the Apache License for these files.

@@ -1,0 +1,7 @@
+dataset,config,operator,union_edges,edges_kept,pct_dropped,mean_abs_weight_kept,rare_edges,mean_abs_weight_rare
+autonomous_syst,mult_b32,B,227632,223777,1.6935228790328272,2.0,3855,
+autonomous_syst,mult_b32,C,227632,227632,0.0,2.0,3855,2.0
+autonomous_syst,mult_b32,D,227632,227632,0.0,1.9795020034456463,3855,0.9366191131595508
+bitcoinotc,mult_b32,B,17272,376,97.82306623436776,1.0,16896,
+bitcoinotc,mult_b32,C,17272,17272,0.0,1.566350162112089,16896,1.5789535984848484
+bitcoinotc,mult_b32,D,17272,17272,0.0,0.7098965620645332,16896,0.7062421135470327

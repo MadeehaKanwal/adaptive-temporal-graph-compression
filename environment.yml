@@ -1,0 +1,9 @@
+# Conda alternative to requirements.txt (same pinned versions; pip installs the CUDA 12.4 PyTorch wheels).
+name: atgc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -r requirements.txt

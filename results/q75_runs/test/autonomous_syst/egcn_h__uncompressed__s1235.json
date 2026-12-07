@@ -1,0 +1,12 @@
+{
+ "test_map": 0.2092454911182912,
+ "test_mrr": 0.3398048710597449,
+ "best_epoch": 19,
+ "stage": "test",
+ "dataset": "autonomous_syst",
+ "variant": "egcn_h",
+ "recon": "none",
+ "sim": "-",
+ "seed": 1235,
+ "feats_per_node": 691
+}

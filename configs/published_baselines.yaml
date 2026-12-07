@@ -1,0 +1,8 @@
+# External reference only. Copied from Table 2 of Pareja et al., EvolveGCN, AAAI 2020 (arXiv:1902.10191).
+# The paper has no link-prediction value for Reddit. Its protocol is not identical to this project's:
+# see ORIGINAL_CONFIG_AUDIT.md section 6.
+sbm50:           {egcn_h: {map: 0.1947, mrr: 0.0141}, egcn_o: {map: 0.1989, mrr: 0.0138}}
+bitcoinotc:      {egcn_h: {map: 0.0026, mrr: 0.0690}, egcn_o: {map: 0.0028, mrr: 0.0968}}
+bitcoinalpha:    {egcn_h: {map: 0.0049, mrr: 0.1104}, egcn_o: {map: 0.0036, mrr: 0.1185}}
+uc_irv_mess:     {egcn_h: {map: 0.0126, mrr: 0.0899}, egcn_o: {map: 0.0270, mrr: 0.1379}}
+autonomous_syst: {egcn_h: {map: 0.1534, mrr: 0.3632}, egcn_o: {map: 0.1139, mrr: 0.2746}}

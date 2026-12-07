@@ -1,0 +1,271 @@
+{
+ "sbm50": {
+  "dataset": "sbm50",
+  "original_width": 162,
+  "original_max_out_degree": 161,
+  "CD_width": 162,
+  "CD_max_out_degree": {
+   "train": 159,
+   "val": 157,
+   "test": 161
+  },
+  "CD_max_out_degree_per_sim": {
+   "mult_mean": {
+    "train": 157,
+    "val": 157,
+    "test": 161
+   },
+   "add_mean": {
+    "train": 157,
+    "val": 157,
+    "test": 161
+   },
+   "soft_mean": {
+    "train": 157,
+    "val": 157,
+    "test": 161
+   },
+   "mult_b32": {
+    "train": 159,
+    "val": 0,
+    "test": 0
+   },
+   "add_b32": {
+    "train": 159,
+    "val": 0,
+    "test": 0
+   },
+   "soft_b32": {
+    "train": 159,
+    "val": 0,
+    "test": 0
+   }
+  },
+  "CD_widened": false,
+  "CD_heldout_fits": true,
+  "B_width": 162,
+  "B_max_out_degree": {
+   "train": 153,
+   "val": 157,
+   "test": 161
+  },
+  "B_fits": true,
+  "parameters": {
+   "egcn_o_original": 276062,
+   "egcn_o_CD": 276062,
+   "egcn_h_original": 225378,
+   "egcn_h_CD": 225378
+  }
+ },
+ "bitcoinotc": {
+  "dataset": "bitcoinotc",
+  "original_width": 145,
+  "original_max_out_degree": 144,
+  "CD_width": 145,
+  "CD_max_out_degree": {
+   "train": 93,
+   "val": 12,
+   "test": 35
+  },
+  "CD_max_out_degree_per_sim": {
+   "mult_mean": {
+    "train": 93,
+    "val": 12,
+    "test": 8
+   },
+   "add_mean": {
+    "train": 93,
+    "val": 10,
+    "test": 35
+   },
+   "soft_mean": {
+    "train": 93,
+    "val": 10,
+    "test": 8
+   },
+   "mult_b32": {
+    "train": 93,
+    "val": 10,
+    "test": 8
+   },
+   "add_b32": {
+    "train": 84,
+    "val": 10,
+    "test": 11
+   },
+   "soft_b32": {
+    "train": 93,
+    "val": 10,
+    "test": 10
+   }
+  },
+  "CD_widened": false,
+  "CD_heldout_fits": true,
+  "parameters": {
+   "egcn_o_original": 365597,
+   "egcn_o_CD": 365597,
+   "egcn_h_original": 183960,
+   "egcn_h_CD": 183960
+  }
+ },
+ "bitcoinalpha": {
+  "dataset": "bitcoinalpha",
+  "original_width": 67,
+  "original_max_out_degree": 66,
+  "CD_width": 86,
+  "CD_max_out_degree": {
+   "train": 85,
+   "val": 12,
+   "test": 12
+  },
+  "CD_max_out_degree_per_sim": {
+   "mult_mean": {
+    "train": 85,
+    "val": 12,
+    "test": 0
+   },
+   "add_mean": {
+    "train": 85,
+    "val": 9,
+    "test": 12
+   },
+   "soft_mean": {
+    "train": 85,
+    "val": 12,
+    "test": 0
+   },
+   "mult_b32": {
+    "train": 85,
+    "val": 12,
+    "test": 5
+   },
+   "add_b32": {
+    "train": 52,
+    "val": 12,
+    "test": 11
+   },
+   "soft_b32": {
+    "train": 51,
+    "val": 12,
+    "test": 11
+   }
+  },
+  "CD_widened": true,
+  "CD_heldout_fits": true,
+  "parameters": {
+   "egcn_o_original": 235103,
+   "egcn_o_CD": 260164,
+   "egcn_h_original": 75753,
+   "egcn_h_CD": 97014
+  }
+ },
+ "uc_irv_mess": {
+  "dataset": "uc_irv_mess",
+  "original_width": 167,
+  "original_max_out_degree": 166,
+  "CD_width": 192,
+  "CD_max_out_degree": {
+   "train": 191,
+   "val": 21,
+   "test": 37
+  },
+  "CD_max_out_degree_per_sim": {
+   "mult_mean": {
+    "train": 191,
+    "val": 21,
+    "test": 0
+   },
+   "add_mean": {
+    "train": 117,
+    "val": 21,
+    "test": 16
+   },
+   "soft_mean": {
+    "train": 191,
+    "val": 21,
+    "test": 0
+   },
+   "mult_b32": {
+    "train": 191,
+    "val": 21,
+    "test": 0
+   },
+   "add_b32": {
+    "train": 117,
+    "val": 21,
+    "test": 37
+   },
+   "soft_b32": {
+    "train": 173,
+    "val": 21,
+    "test": 0
+   }
+  },
+  "CD_widened": true,
+  "CD_heldout_fits": true,
+  "parameters": {
+   "egcn_o_original": 354703,
+   "egcn_o_CD": 418578,
+   "egcn_h_original": 354703,
+   "egcn_h_CD": 418578
+  }
+ },
+ "autonomous_syst": {
+  "dataset": "autonomous_syst",
+  "original_width": 691,
+  "original_max_out_degree": 690,
+  "CD_width": 691,
+  "CD_max_out_degree": {
+   "train": 649,
+   "val": 671,
+   "test": 688
+  },
+  "CD_max_out_degree_per_sim": {
+   "mult_mean": {
+    "train": 649,
+    "val": 671,
+    "test": 688
+   },
+   "add_mean": {
+    "train": 649,
+    "val": 671,
+    "test": 688
+   },
+   "soft_mean": {
+    "train": 649,
+    "val": 671,
+    "test": 688
+   },
+   "mult_b32": {
+    "train": 649,
+    "val": 671,
+    "test": 688
+   },
+   "add_b32": {
+    "train": 649,
+    "val": 671,
+    "test": 681
+   },
+   "soft_b32": {
+    "train": 649,
+    "val": 671,
+    "test": 688
+   }
+  },
+  "CD_widened": false,
+  "CD_heldout_fits": true,
+  "B_width": 691,
+  "B_max_out_degree": {
+   "train": 644,
+   "val": 669,
+   "test": 678
+  },
+  "B_fits": true,
+  "parameters": {
+   "egcn_o_original": 2963829,
+   "egcn_o_CD": 2963829,
+   "egcn_h_original": 3669789,
+   "egcn_h_CD": 3669789
+  }
+ }
+}
